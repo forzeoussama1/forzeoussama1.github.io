@@ -80,7 +80,8 @@
     "Ba9i katbda f gaming"
    ],
    "battery": "B lkhit",
-   "brand": "MSI"
+   "brand": "MSI",
+   "level": 2
   },
   "g102": {
    "name": "Logitech G102 Lightsync",
@@ -161,7 +162,8 @@
     "Katl3ab chwiya mn kolchi"
    ],
    "battery": "B lkhit",
-   "brand": "Logitech"
+   "brand": "Logitech",
+   "level": 3
   },
   "dae": {
    "name": "Razer DeathAdder Essential",
@@ -313,7 +315,8 @@
     "Ma bghitich tcharji: pile AA"
    ],
    "battery": "Pile AA",
-   "brand": "Razer"
+   "brand": "Razer",
+   "level": 4
   },
   "dav3": {
    "name": "Razer DeathAdder V3",
@@ -468,7 +471,8 @@
    ],
    "battery": "Katcharji (~95 h)",
    "brand": "Logitech",
-   "bat_h": 95
+   "bat_h": 95,
+   "level": 5
   },
   "dav4p": {
    "name": "Razer DeathAdder V4 Pro",
@@ -548,7 +552,8 @@
     "Katl3ab compétition"
    ],
    "battery": "Katcharji",
-   "brand": "Razer"
+   "brand": "Razer",
+   "level": 5
   },
   "hmini": {
    "name": "Razer Huntsman Mini",
@@ -1048,7 +1053,8 @@
    ],
    "battery": "Katcharji (~65 h)",
    "brand": "Attack Shark (chinoise)",
-   "bat_h": 65
+   "bat_h": 65,
+   "level": 3
   },
   "g305": {
    "name": "Logitech G305 Lightspeed",
@@ -1184,7 +1190,8 @@
    ],
    "battery": "Pile AA (~250 h)",
    "brand": "Logitech",
-   "bat_h": 250
+   "bat_h": 250,
+   "level": 3.5
   },
   "g502h": {
    "name": "Logitech G502 Hero",
@@ -1318,7 +1325,8 @@
     "Bghiti bzaf dyal les boutons"
    ],
    "battery": "B lkhit",
-   "brand": "Logitech"
+   "brand": "Logitech",
+   "level": 3.5
   },
   "sl1": {
    "name": "Logitech G Pro X Superlight",
@@ -1388,7 +1396,8 @@
    ],
    "battery": "Katcharji (~70 h)",
    "brand": "Logitech",
-   "bat_h": 70
+   "bat_h": 70,
+   "level": 4.5
   },
   "dav3hs": {
    "name": "Razer DeathAdder V3 HyperSpeed",
@@ -1486,7 +1495,8 @@
     "Bghiti bla khit w khfifa bzaf"
    ],
    "battery": "Katcharji",
-   "brand": "Razer"
+   "brand": "Razer",
+   "level": 4.5
   },
   "gm300": {
    "name": "MSI Forge GM300",
