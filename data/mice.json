@@ -1,21 +1,21 @@
 {
  "site": "Setup Motafar",
  "checked": "2026-12-06",
- "checked_label": "6 دجنبر 2026",
+ "checked_label": "6 décembre 2026",
  "instagram": "forze.oussama",
- "category": "سوري",
+ "category": "souris",
  "tiers": [
   {
    "id": "150",
-   "label": "تحت 150 درهم",
+   "label": "Ta7t 150 DH",
    "name": "MSI Forge GM100",
    "key": "gm100",
    "specs": [
-    "بالخيط",
+    "B lkhit",
     "6400 DPI",
     "RGB"
    ],
-   "why": "أرخص سوري ڭيمينڭ ديال بصح فاللائحة. مزيانة باش تبدا.",
+   "why": "Ar5es souris gaming b sa7 f la liste. Mzyana bach tbda.",
    "backup": {
     "name": "MSI Forge GM320",
     "key": "gm320",
@@ -60,15 +60,15 @@
   },
   {
    "id": "200",
-   "label": "تحت 200 درهم",
+   "label": "Ta7t 200 DH",
    "name": "Logitech G102 Lightsync",
    "key": "g102",
    "specs": [
-    "بالخيط",
+    "B lkhit",
     "8000 DPI",
-    "85 غرام"
+    "85 g"
    ],
-   "why": "المرجع: خفيفة، صحيحة، وكاينة تقريبا فكل بوتيك فالمغرب.",
+   "why": "La référence: khfifa, s7i7a, w kayna ta9riban f kol boutique f lMaghrib.",
    "stores_in_stock": 21,
    "offers": [
     {
@@ -91,15 +91,15 @@
   },
   {
    "id": "300",
-   "label": "تحت 300 درهم",
+   "label": "Ta7t 300 DH",
    "name": "Razer DeathAdder Essential",
    "key": "dae",
    "specs": [
-    "بالخيط",
+    "B lkhit",
     "6400 DPI",
-    "شكل مريح (لليد اليمنى)"
+    "Chkel mri7 (l yed limna)"
    ],
-   "why": "شكلها مريح للسيشنات الطوال، ومن ماركة كبيرة.",
+   "why": "Chkelha mri7 l les sessions twal, w men marque kbira.",
    "stores_in_stock": 17,
    "offers": [
     {
@@ -122,15 +122,15 @@
   },
   {
    "id": "500",
-   "label": "تحت 500 درهم",
+   "label": "Ta7t 500 DH",
    "name": "Razer Basilisk V3",
    "key": "basv3",
    "specs": [
-    "بالخيط",
+    "B lkhit",
     "26000 DPI",
-    "11 بوطون تقدر تبرمجهم"
+    "11 bouton t9der tprogrammihom"
    ],
-   "why": "بزاف ديال البوطونات وروليط حرة: مزيانة للـ MMO، الشورتكات والمونتاج.",
+   "why": "Bzaf dyal les boutons w molette 7orra: mzyana l MMO, raccourcis w montage.",
    "stores_in_stock": 17,
    "offers": [
     {
@@ -153,15 +153,15 @@
   },
   {
    "id": "700",
-   "label": "تحت 700 درهم",
+   "label": "Ta7t 700 DH",
    "name": "Razer Viper V3 HyperSpeed",
    "key": "viper",
    "specs": [
-    "بلا خيط",
+    "Bla khit",
     "30000 DPI",
-    "82 غرام"
+    "82 g"
    ],
-   "why": "أرخص سوري بلا خيط فاللائحة، خفيفة وسريعة للـ FPS.",
+   "why": "Ar5es souris bla khit f la liste, khfifa w sri3a l FPS.",
    "stores_in_stock": 10,
    "offers": [
     {
@@ -185,11 +185,11 @@
  ],
  "coming": [
   {
-   "name": "الكلافيات ديال الڭيمينڭ",
+   "name": "Les claviers gaming",
    "emoji": "⌨️"
   },
   {
-   "name": "الكاسكات ديال الڭيمينڭ",
+   "name": "Les casques gaming",
    "emoji": "🎧"
   }
  ],
