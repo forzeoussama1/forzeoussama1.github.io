@@ -21,19 +21,19 @@
     "key": "gm320",
     "offers": [
      {
+      "shop": "UltraPC",
+      "price": 119,
+      "url": "https://www.ultrapc.ma/souris/12365-msi-forge-gm320-noir.html"
+     },
+     {
       "shop": "SetupGame",
       "price": 119,
       "url": "https://setupgame.ma/produit/gm320/"
      },
      {
-      "shop": "Techspace",
+      "shop": "NextLevel PC",
       "price": 119,
-      "url": "https://techspace.ma/products/msi-forge-gm320"
-     },
-     {
-      "shop": "Asus Store",
-      "price": 149,
-      "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir"
+      "url": "https://nextlevelpc.ma/souris-gamer/98379-msi-forge-gm320.html"
      }
     ],
     "from": 119
@@ -41,14 +41,14 @@
    "stores_in_stock": 4,
    "offers": [
     {
-     "shop": "Asus Store",
+     "shop": "UltraPC",
      "price": 129,
-     "url": "https://www.asus-store.ma/products/msi-forge-gm100"
+     "url": "https://www.ultrapc.ma/souris/10213-msi-forge-gm100.html"
     },
     {
-     "shop": "Bestmark",
+     "shop": "NextLevel PC",
      "price": 129,
-     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html"
+     "url": "https://nextlevelpc.ma/souris-gamer/95001-msi-forge-gm100.html"
     },
     {
      "shop": "Techspace",
@@ -77,14 +77,14 @@
      "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/"
     },
     {
-     "shop": "Africa Gaming",
+     "shop": "UltraPC",
      "price": 199,
-     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/"
+     "url": "https://www.ultrapc.ma/souris/4358-logitech-g102-lightsync-rgb-noir.html"
     },
     {
-     "shop": "Asus Store",
+     "shop": "SetupGame",
      "price": 199,
-     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir"
+     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/"
     }
    ],
    "from": 190
@@ -103,19 +103,19 @@
    "stores_in_stock": 15,
    "offers": [
     {
-     "shop": "Africa Gaming",
+     "shop": "UltraPC",
      "price": 249,
-     "url": "https://africagaming.ma/razer-deathadder-essential-noir/"
+     "url": "https://www.ultrapc.ma/souris/1880-razer-deathadder-essential-noir.html"
     },
     {
-     "shop": "AgaGaming",
+     "shop": "SetupGame",
      "price": 249,
-     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir"
+     "url": "https://setupgame.ma/produit/razer-deathadder-essential/"
     },
     {
-     "shop": "Asus Store",
+     "shop": "NextLevel PC",
      "price": 249,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir"
+     "url": "https://nextlevelpc.ma/souris/4633-razer-deathadder-essential-noir.html"
     }
    ],
    "from": 249
@@ -134,19 +134,19 @@
    "stores_in_stock": 15,
    "offers": [
     {
+     "shop": "NextLevel PC",
+     "price": 449,
+     "url": "https://nextlevelpc.ma/souris/15338-razer-basilisk-v3.html"
+    },
+    {
      "shop": "Techspace",
      "price": 449,
      "url": "https://techspace.ma/products/razer-basilisk-v3"
     },
     {
-     "shop": "Africa Gaming",
+     "shop": "UltraPC",
      "price": 499,
-     "url": "https://africagaming.ma/razer-basilisk-v3/"
-    },
-    {
-     "shop": "AgaGaming",
-     "price": 499,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc"
+     "url": "https://www.ultrapc.ma/souris/4456-razer-basilisk-v3.html"
     }
    ],
    "from": 449
@@ -165,19 +165,19 @@
    "stores_in_stock": 8,
    "offers": [
     {
-     "shop": "Africa Gaming",
+     "shop": "UltraPC",
      "price": 639,
-     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/"
-    },
-    {
-     "shop": "Asus Store",
-     "price": 639,
-     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir"
+     "url": "https://www.ultrapc.ma/souris/9292-razer-viper-v3-hyperspeed-noir.html"
     },
     {
      "shop": "SetupGame",
      "price": 639,
      "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/"
+    },
+    {
+     "shop": "NextLevel PC",
+     "price": 639,
+     "url": "https://nextlevelpc.ma/souris-gamer/93938-razer-viper-v3-hyperspeed-noir.html"
     }
    ],
    "from": 639
@@ -192,5 +192,13 @@
    "name": "الكاسكات ديال الڭيمينڭ",
    "emoji": "🎧"
   }
+ ],
+ "trusted_shops": [
+  "ultrapc.ma",
+  "setupgame.ma",
+  "nextlevelpc.ma",
+  "techspace.ma",
+  "gamerstoremaroc.com",
+  "pcgeant.ma"
  ]
 }
