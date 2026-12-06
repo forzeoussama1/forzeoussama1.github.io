@@ -2067,6 +2067,6 @@
  ],
  "setup_live": false,
  "setup_note": "Setup items picked from the 2026-12-06 database audit; verify live prices/stock and add images before setup_live=true.",
- "api": "",
- "cf_beacon": ""
+ "api": "https://setupmotafar-api.forzedude.workers.dev",
+ "cf_beacon": "335218ee5b574f17b78972612ecb7b27"
 }
