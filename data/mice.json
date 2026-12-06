@@ -1,21 +1,21 @@
 {
  "site": "Setup Motafar",
  "checked": "2026-12-06",
- "checked_label": "6 décembre 2026",
+ "checked_label": "6 دجنبر 2026",
  "instagram": "forze.oussama",
- "category": "souris",
+ "category": "سوري",
  "tiers": [
   {
    "id": "150",
-   "label": "Moins de 150 DH",
+   "label": "تحت 150 درهم",
    "name": "MSI Forge GM100",
    "key": "gm100",
    "specs": [
-    "Filaire",
-    "6 400 DPI",
+    "بالخيط",
+    "6400 DPI",
     "RGB"
    ],
-   "why": "La vraie souris gaming la moins chère de la liste. Parfaite pour débuter.",
+   "why": "أرخص سوري ڭيمينڭ ديال بصح فاللائحة. مزيانة باش تبدا.",
    "backup": {
     "name": "MSI Forge GM320",
     "key": "gm320",
@@ -60,15 +60,15 @@
   },
   {
    "id": "200",
-   "label": "Moins de 200 DH",
+   "label": "تحت 200 درهم",
    "name": "Logitech G102 Lightsync",
    "key": "g102",
    "specs": [
-    "Filaire",
-    "8 000 DPI",
-    "85 g"
+    "بالخيط",
+    "8000 DPI",
+    "85 غرام"
    ],
-   "why": "La référence : légère, solide, et vendue presque partout au Maroc.",
+   "why": "المرجع: خفيفة، صحيحة، وكاينة تقريبا فكل بوتيك فالمغرب.",
    "stores_in_stock": 19,
    "offers": [
     {
@@ -91,15 +91,15 @@
   },
   {
    "id": "300",
-   "label": "Moins de 300 DH",
+   "label": "تحت 300 درهم",
    "name": "Razer DeathAdder Essential",
    "key": "dae",
    "specs": [
-    "Filaire",
-    "6 400 DPI",
-    "Forme ergonomique (droitiers)"
+    "بالخيط",
+    "6400 DPI",
+    "شكل مريح (لليد اليمنى)"
    ],
-   "why": "Une forme confortable pour les longues sessions, par une grande marque.",
+   "why": "شكلها مريح للسيشنات الطوال، ومن ماركة كبيرة.",
    "stores_in_stock": 15,
    "offers": [
     {
@@ -122,15 +122,15 @@
   },
   {
    "id": "500",
-   "label": "Moins de 500 DH",
+   "label": "تحت 500 درهم",
    "name": "Razer Basilisk V3",
    "key": "basv3",
    "specs": [
-    "Filaire",
-    "26 000 DPI",
-    "11 boutons programmables"
+    "بالخيط",
+    "26000 DPI",
+    "11 بوطون تقدر تبرمجهم"
    ],
-   "why": "Plein de boutons et une molette libre : idéal pour MMO, raccourcis et montage.",
+   "why": "بزاف ديال البوطونات وروليط حرة: مزيانة للـ MMO، الشورتكات والمونتاج.",
    "stores_in_stock": 15,
    "offers": [
     {
@@ -153,15 +153,15 @@
   },
   {
    "id": "700",
-   "label": "Moins de 700 DH",
+   "label": "تحت 700 درهم",
    "name": "Razer Viper V3 HyperSpeed",
    "key": "viper",
    "specs": [
-    "Sans fil",
-    "30 000 DPI",
-    "82 g"
+    "بلا خيط",
+    "30000 DPI",
+    "82 غرام"
    ],
-   "why": "Le sans-fil le moins cher de la liste, léger et rapide pour les FPS.",
+   "why": "أرخص سوري بلا خيط فاللائحة، خفيفة وسريعة للـ FPS.",
    "stores_in_stock": 8,
    "offers": [
     {
@@ -185,11 +185,11 @@
  ],
  "coming": [
   {
-   "name": "Claviers gaming",
+   "name": "الكلافيات ديال الڭيمينڭ",
    "emoji": "⌨️"
   },
   {
-   "name": "Casques gaming",
+   "name": "الكاسكات ديال الڭيمينڭ",
    "emoji": "🎧"
   }
  ]
