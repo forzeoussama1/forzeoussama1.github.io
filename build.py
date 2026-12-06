@@ -223,6 +223,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .cvv{margin:14px 0 0;background:var(--card);border-radius:12px;padding:10px 14px;font-size:14px}
 .cmpt th small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);margin-top:2px}
 .cmpt td.win{color:var(--text);font-weight:800}
+.stars{color:var(--y);letter-spacing:1px}.stars i{font-style:normal;color:#444}
 .cmpt .ok{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#06210d;font-size:12px;font-weight:900}
 /* setups */
 .setup{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:16px}
@@ -371,16 +372,25 @@ if(bar){bar.querySelector('.x').addEventListener('click',function(){sel=[];d.que
   function cell(p,win,txt){return '<td class="'+(win?'win':'')+'">'+(win?'<span class="ok">✓</span> ':'')+txt+'</td>'}
   function r(label,hint,fa,fb,wa,wb){return '<tr><th>'+label+(hint?'<small>'+hint+'</small>':'')+'</th>'+cell(A,wa,fa)+cell(B,wb,fb)+'</tr>'}
   var cheap=A.pnum<B.pnum?A:(B.pnum<A.pnum?B:null),diff=Math.abs(A.pnum-B.pnum);
-  var light=A.wnum&&B.wnum?(A.wnum<B.wnum?A:(B.wnum<A.wnum?B:null)):null;
+  var light=(A.wnum&&B.wnum&&Math.abs(A.wnum-B.wnum)>=10)?(A.wnum<B.wnum?A:B):null;
+  var batw=(A.bh&&B.bh&&Math.max(A.bh,B.bh)>=1.3*Math.min(A.bh,B.bh))?(A.bh>B.bh?A:B):null;
+  var better=A.lv>B.lv?A:(B.lv>A.lv?B:null);
   var dpiOk=A.dnum>=8000&&B.dnum>=8000;
+  function stars(v){var f=Math.floor(v),h=v-f>=.5;return '<span class="stars">'+'★'.repeat(f)+(h?'⯪':'')+'<i>'+'★'.repeat(5-f-(h?1:0))+'</i></span> '+String(v).replace('.',',')+'/5'}
+  var verdict;
+  if(better&&cheap&&better!==cheap){verdict='<b>'+better.name+'</b> a7san (niveau '+String(better.lv).replace('.',',')+'/5). <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>.<br>3andek l budget → <b>'+better.name+'</b>. Bghiti tw9er flous → <b>'+cheap.name+'</b>.'}
+  else if(better){verdict='<b>'+better.name+'</b> a7san'+(cheap===better?' w ar5es b <b>'+diff+' DH</b>. Khoudha bla tfkir.':', w b nafs taman.')}
+  else if(cheap){verdict='Jouj f nafs niveau. <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>, khtar 3la 7sab chno katl3ab (chouf lfo9).'}
+  else{verdict='Jouj f nafs niveau w nafs taman: khtar 3la 7sab chno katl3ab (chouf lfo9).'}
   var h='<div class="cvh">'+L.map(function(p){return '<div><img src="'+p.img+'" alt="" referrerpolicy="no-referrer"><b>'+p.name+'</b><span class="pr">'+p.price+'</span><small>'+p.shop+' · '+p.tier+'</small></div>'}).join('')+'</div>'
   +'<h4 class="cvt">Chkoun nchri?</h4><div class="cvp">'+L.map(function(p){return '<div><p>Khoud <b>'+p.name+'</b> ila:</p><ul>'+p.pick.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>'
-  +(cheap?'<p class="cvv">💡 <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>. Ila budget dyalek '+Math.max(A.budget,B.budget)+' DH, jouj kaydkhlo, khtar 3la 7sab chno katl3ab (chouf lfo9).</p>':'')
+  +'<p class="cvv">💡 '+verdict+'</p>'
   +'<h4 class="cvt">L far9 b sor3a</h4><table class="cmpt"><tbody>'
+  +r('Niveau','Ch7al mzyana f kolchi',stars(A.lv),stars(B.lv),better===A,better===B)
   +r('Prix','',A.price,B.price,cheap===A,cheap===B)
-  +r('Wazn','Khfif = ahsan f FPS',A.weight||'—',B.weight||'—',light===A,light===B)
+  +r('Wazn',light?'Khfif = ahsan f FPS':'Far9 sghir, ma kaybanch',A.weight||'—',B.weight||'—',light===A,light===B)
   +r('Khit','',A.wireless?'Bla khit':'B lkhit',B.wireless?'Bla khit':'B lkhit',false,false)
-  +r('Batterie','',A.bat||'—',B.bat||'—',A.bh&&B.bh&&A.bh>B.bh,A.bh&&B.bh&&B.bh>A.bh)
+  +r('Batterie','',A.bat||'—',B.bat||'—',batw===A,batw===B)
   +r('Marque','',A.brand||'—',B.brand||'—',false,false)
   +r('Capteur',dpiOk?'Jouj mzyanin, l far9 ma kaybanch f l3ab':'',A.dpi+' DPI',B.dpi+' DPI',!dpiOk&&A.dnum>B.dnum,!dpiOk&&B.dnum>A.dnum)
   +r('Machi mzyan','',A.cons.join('<br>'),B.cons.join('<br>'),false,false)
@@ -586,7 +596,7 @@ for i, t in enumerate(tiers, 1):
               "wireless": p.get("wireless"), "dpi": f'{int(p["dpi"]):,}'.replace(",", " "), "weight": p.get("weight"),
               "for": p["for_"], "pros": p["pros"], "cons": p["cons"],
               "pnum": o[0]["price"], "wnum": int("".join(c for c in (p.get("weight") or "0") if c.isdigit()) or 0),
-              "dnum": int(p["dpi"]), "pick": p.get("pick_if", []), "bat": p.get("battery", ""), "bh": p.get("bat_h", 0), "brand": p.get("brand", "")}
+              "dnum": int(p["dpi"]), "pick": p.get("pick_if", []), "bat": p.get("battery", ""), "bh": p.get("bat_h", 0), "lv": p.get("level", 0), "brand": p.get("brand", "")}
     ld_items.append({"@type": "ListItem", "position": i, "item": {
         "@type": "Product", "name": p["name"], "image": SITE_URL + src if src.startswith("assets/") else src,
         "description": p["why"],
