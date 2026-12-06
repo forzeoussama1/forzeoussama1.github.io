@@ -432,8 +432,10 @@ IMG_DIR = ROOT / "assets" / "img"
 
 
 def img_src(k):
-    local = IMG_DIR / f"{k}.jpg"
-    return f"assets/img/{k}.jpg" if local.exists() else P[k]["img"]
+    for x in ("png", "jpg", "webp"):
+        if (IMG_DIR / f"{k}.{x}").exists():
+            return f"assets/img/{k}.{x}"
+    return P[k]["img"]
 
 
 def ph(src, alt, eager=False):
@@ -680,7 +682,7 @@ privacy = f"""{head("Confidentialité | Setup Motafar", noindex=True)}
 <p><b>Hébergement:</b> site héberger 3and GitHub Pages (GitHub, Inc.). Bhal ay hébergeur, GitHub kaysajel l adresse IP dyal les visiteurs bach ykhdem service w y7mih. <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="nofollow noopener" style="color:var(--y)">Politique dyal GitHub</a>.</p>
 <p><b>Statistiques:</b> kankhdmo b Cloudflare Web Analytics bach n3erfo ch7al men wa7d dkhel l site. Bla cookies, w ma kayt3e9belch 3lik men site l site. <a href="https://www.cloudflare.com/fr-fr/privacypolicy/" target="_blank" rel="nofollow noopener" style="color:var(--y)">Politique dyal Cloudflare</a>.</p>
 <p><b>Vote w clicks:</b> mli katvoti, kansajlo l khtiyar dyalek w wa7d l numéro 3chwa2i li kaytsajel f l navigateur dyalek (bach ma tvotich jouj merrat). L adresse IP katt7wel l code ma kayt9rach (hash) w kankhdmo biha ghir bach nw9fo l spam; ma kansajlouhach kif ma hiya. Mli katclicki 3la boutique, kan7esbo l click (souris + boutique) bla ma n3erfo chkoun nta. Had les données kaytsajlo 3and Cloudflare.</p>
-<p><b>Tsawer:</b> tswira dyal ForZe Oussama katchargaw men YouTube (Google){'' if all((IMG_DIR / f"{t['product']}.jpg").exists() for t in tiers) else ', w chi tsawer dyal les produits men sites dyal les boutiques'}.</p>
+<p><b>Tsawer:</b> tswira dyal ForZe Oussama katchargaw men YouTube (Google){'' if all(img_src(t['product']).startswith('assets/') for t in tiers) else ', w chi tsawer dyal les produits men sites dyal les boutiques'}.</p>
 <p>Les boutons dyal les boutiques, Instagram w WhatsApp kaydiwk l les sites dyalhom. Temma, les règles dyalhom homa li kaytab9o.</p>
 <p>3andek chi so2al? Kteb l <a href="{IG_URL}" target="_blank" rel="noopener" style="color:var(--y)">@{e(IG)}</a> f Instagram.</p>
 </div>
