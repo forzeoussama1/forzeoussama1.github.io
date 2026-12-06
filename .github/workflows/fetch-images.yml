@@ -1,0 +1,25 @@
+name: Fetch images
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch_images.py
+      - run: python build.py
+      - run: |
+          git config user.name "setupmotafar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/img index.html setup.html confidentialite.html 404.html sitemap.xml stats.html
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Self-hosted product photos"
+          git push
