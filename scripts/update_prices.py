@@ -1,10 +1,12 @@
-"""Daily price + stock refresh for data/site.json (run by GitHub Actions).
+"""Daily price + stock CHECK for data/site.json (run by GitHub Actions).
 
-For every stored shop link it reads the shop page, takes the price and the stock state,
-then updates the offer. Out-of-stock offers are hidden, offers are re-sorted with the
-trusted-first rule, and the previous best price is kept for the "price drop" badge.
-If a shop can't be read (blocked, timeout, layout change), the old data for it is kept.
-Only the Python standard library is used.
+It never changes the site by itself. It reads each stored shop link and writes
+data/price_report.json listing what looks different (price moved, out of stock,
+page unreadable). A person confirms those changes before they go live.
+
+A reading only counts when the page's own product data agrees with itself
+(the main product price from meta/JSON-LD), so numbers from "related products"
+or WhatsApp links on the page are ignored. Only the Python standard library is used.
 """
 import json
 import re
@@ -17,13 +19,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "site.json"
-MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
-          "septembre", "octobre", "novembre", "décembre"]
+REPORT = ROOT / "data" / "price_report.json"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
-OUT_WORDS = ["rupture de stock", "en rupture", "indisponible", "out of stock", "épuisé",
-             "outofstock", "plus disponible", "sold out"]
-IN_WORDS = ["produit en stock", "en stock", "instock", "disponible", "in stock"]
+SKIP_DOMAINS = {"electrostore.ma"}            # prices in its pages are placeholders
+BIG_MOVE = 0.15                               # flag anything that moved more than 15 %
 
 
 def fetch(url):
@@ -47,105 +47,80 @@ def num(s):
     return int(round(v)) if 10 <= v <= 200000 else None
 
 
-def jsonld_offers(page):
-    out = []
+def product_jsonld(page):
+    """Offers that belong to the page's main Product only."""
     for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
         try:
             data = json.loads(block.strip())
         except Exception:
             continue
-        stack = [data]
-        while stack:
-            x = stack.pop()
-            if isinstance(x, list):
-                stack.extend(x)
-            elif isinstance(x, dict):
-                if "price" in x or "lowPrice" in x:
-                    out.append(x)
-                stack.extend(v for v in x.values() if isinstance(v, (dict, list)))
-    return out
+        items = data if isinstance(data, list) else data.get("@graph", [data]) if isinstance(data, dict) else []
+        for it in items:
+            if isinstance(it, dict) and "Product" in str(it.get("@type", "")):
+                off = it.get("offers")
+                off = off[0] if isinstance(off, list) and off else off
+                if isinstance(off, dict):
+                    return num(off.get("price") or off.get("lowPrice")), str(off.get("availability", "")).lower()
+    return None, ""
 
 
 def read_offer(page):
-    """Returns (price or None, in_stock True/False/None)."""
-    price, stock = None, None
-    for o in jsonld_offers(page):
-        p = num(o.get("price") or o.get("lowPrice"))
-        if p:
-            price = price or p
-        av = str(o.get("availability", "")).lower()
-        if av:
-            stock = "instock" in av or "preorder" in av
-            if stock is False and "outofstock" not in av and "soldout" not in av:
-                stock = None
-    if not price:
-        m = (re.search(r'property=["\'](?:product|og):price:amount["\'][^>]*content=["\']([^"\']+)', page, re.I)
-             or re.search(r'itemprop=["\']price["\'][^>]*content=["\']([^"\']+)', page, re.I)
-             or re.search(r'data-price-amount=["\']([\d.]+)', page))
-        if m:
-            price = num(m.group(1))
+    """(price or None, in_stock True/False/None, how)."""
+    lp, av = product_jsonld(page)
+    m = re.search(r'property=["\'](?:product|og):price:amount["\'][^>]*content=["\']([^"\']+)', page, re.I)
+    mp = num(m.group(1)) if m else None
+    price = None
+    if lp and mp:
+        price = lp if lp == mp else None          # two sources disagree: don't trust either
+    else:
+        price = lp or mp
+    stock = None
+    if av:
+        stock = True if ("instock" in av or "limitedavailability" in av) else (False if ("outofstock" in av or "soldout" in av) else None)
     if stock is None:
-        text = re.sub(r"<[^>]+>", " ", page[:1_500_000]).lower()
-        main = text
-        if any(w in main for w in OUT_WORDS) and not any(w in main for w in ("produit en stock",)):
+        if re.search(r'class="[^"]*nl-stock-text[^"]*"[^>]*>\s*EN STOCK', page):
+            stock = True
+        elif re.search(r'id="product-availability"[^>]*>[\s\S]{0,200}?Rupture de stock', page):
             stock = False
-        elif any(w in main for w in IN_WORDS):
+        elif re.search(r'id="product-availability"[^>]*>[\s\S]{0,200}?Produit en stock', page, re.I):
             stock = True
     return price, stock
 
 
-def sort_offers(offers, trusted):
-    rank = {s: i for i, s in enumerate(trusted)}
-    return sorted(offers, key=lambda o: (o["price"], rank.get(o.get("domain", ""), 99)))
-
-
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
-    trusted = d["trusted_shops"]
-    changed = False
-    checked = failed = 0
+    report = {"date": date.today().isoformat(), "changes": [], "unreadable": [], "checked": 0}
     for key, p in d["products"].items():
-        pool = p.get("all_offers") or p["offers"]
-        old_best = p["offers"][0]["price"] if p["offers"] else None
-        live = []
-        for o in pool:
-            checked += 1
+        for o in p.get("offers", [])[:4]:                 # the shops visitors actually see
+            dom = o.get("domain") or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", o["url"])
+            if dom in SKIP_DOMAINS:
+                continue
+            report["checked"] += 1
             try:
-                page = fetch(o["url"])
-                price, stock = read_offer(page)
+                price, stock = read_offer(fetch(o["url"]))
             except Exception as ex:
-                failed += 1
-                print(f"  ! {key} {o['shop']}: {ex.__class__.__name__}", file=sys.stderr)
-                price, stock = None, None
-            o = dict(o)
-            if price and abs(price - o["price"]) / o["price"] < 0.6:
-                if price != o["price"]:
-                    print(f"  {key} {o['shop']}: {o['price']} -> {price}")
-                    o["price"] = price
-            if stock is not None:
-                o["in_stock"] = stock
-            live.append(o)
+                report["unreadable"].append({"product": key, "shop": o["shop"], "why": ex.__class__.__name__})
+                continue
+            item = {"product": key, "name": p["name"], "shop": o["shop"], "url": o["url"], "site_price": o["price"]}
+            if stock is False:
+                report["changes"].append({**item, "what": "out of stock"})
+            elif price and price != o["price"]:
+                move = (price - o["price"]) / o["price"]
+                report["changes"].append({**item, "what": "price", "shop_price": price,
+                                          "move_pct": round(move * 100, 1), "big": abs(move) > BIG_MOVE})
+            elif price is None and stock is None:
+                report["unreadable"].append({"product": key, "shop": o["shop"], "why": "no product data on page"})
             time.sleep(0.4)
-        p["all_offers"] = live
-        shown = sort_offers([o for o in live if o.get("in_stock", True)], trusted)
-        if shown:
-            if shown != p["offers"]:
-                changed = True
-            p["offers"] = shown
-            p["stores_in_stock"] = max(p.get("stores_in_stock", 0) - (len(pool) - len(shown)), len(shown))
-            new_best = shown[0]["price"]
-            if old_best and new_best < old_best:
-                p["prev_price"] = old_best
-            elif old_best and new_best > old_best:
-                p.pop("prev_price", None)
-        else:
-            print(f"  ! {key}: no shop in stock among stored links, keeping old list", file=sys.stderr)
-    t = date.today()
-    d["checked"] = t.isoformat()
-    d["checked_label"] = f"{t.day} {MONTHS[t.month - 1]} {t.year}"
-    DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"checked {checked} links, {failed} could not be read, list changed: {changed}")
+    REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"checked {report['checked']} links: {len(report['changes'])} to confirm, {len(report['unreadable'])} unreadable")
+    for c in report["changes"]:
+        print("  CONFIRM:", c["name"], "@", c["shop"], c["what"], c.get("site_price"), "->", c.get("shop_price", ""))
+    summary = Path(__import__("os").environ.get("GITHUB_STEP_SUMMARY", "/dev/null"))
+    with summary.open("a") as f:
+        f.write(f"### Price check {report['date']}\n\n{report['checked']} links checked. Nothing on the site was changed.\n\n")
+        for c in report["changes"]:
+            f.write(f"- **{c['name']}** at {c['shop']}: {c['what']} {c.get('site_price','')} → {c.get('shop_price','')}\n")
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
