@@ -1,12 +1,14 @@
 // Setup Motafar counter — Cloudflare Worker + D1 (free plan).
 // Routes: POST /vote, GET /results, POST /click, POST /visit, GET /stats?key=...
-// Bindings: DB (D1 database), STATS_KEY (secret text), SALT (secret text).
+// Binding: DB (D1 database). The worker makes its own random salt and stats key on first use
+// (table config); read the stats key in the D1 console: SELECT v FROM config WHERE k = 'stats_key';
 //
 // D1 schema (run once in the D1 console):
 // CREATE TABLE IF NOT EXISTS votes (device TEXT PRIMARY KEY, choice TEXT NOT NULL, iph TEXT NOT NULL, ts INTEGER NOT NULL);
 // CREATE INDEX IF NOT EXISTS votes_ip ON votes (iph, ts);
 // CREATE TABLE IF NOT EXISTS clicks (day TEXT, p TEXT, s TEXT, r TEXT, n INTEGER, PRIMARY KEY (day, p, s, r));
 // CREATE TABLE IF NOT EXISTS visits (day TEXT, r TEXT, n INTEGER, PRIMARY KEY (day, r));
+// CREATE TABLE IF NOT EXISTS config (k TEXT PRIMARY KEY, v TEXT);
 
 const ORIGINS = ["https://forzeoussama1.github.io"];
 const CHOICES = ["setup", "clavier", "casque", "ecran", "tapis"];
@@ -29,6 +31,15 @@ const clean = (v, n) => String(v ?? "").replace(/[^\w .@+\-éèàç]/gi, "").sli
 async function hashIp(ip, salt) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(salt + "|" + ip));
   return [...new Uint8Array(buf)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function conf(env, k) {
+  let row = await env.DB.prepare("SELECT v FROM config WHERE k = ?").bind(k).first();
+  if (!row) {
+    await env.DB.prepare("INSERT OR IGNORE INTO config (k, v) VALUES (?, ?)").bind(k, crypto.randomUUID().replace(/-/g, "")).run();
+    row = await env.DB.prepare("SELECT v FROM config WHERE k = ?").bind(k).first();
+  }
+  return row.v;
 }
 
 async function counts(env) {
@@ -59,7 +70,7 @@ export default {
         if (!CHOICES.includes(choice) || device.length < 8) return json(req, { error: "bad request" }, 400);
         const prev = await env.DB.prepare("SELECT choice FROM votes WHERE device = ?").bind(device).first();
         if (prev) return json(req, { counts: await counts(env), mine: prev.choice, already: true });
-        const iph = await hashIp(req.headers.get("CF-Connecting-IP") || "", env.SALT || "sm");
+        const iph = await hashIp(req.headers.get("CF-Connecting-IP") || "", await conf(env, "salt"));
         const since = Date.now() - 864e5;
         const ipv = await env.DB.prepare("SELECT COUNT(*) AS n FROM votes WHERE iph = ? AND ts > ?").bind(iph, since).first();
         if (ipv && ipv.n >= MAX_VOTES_PER_IP_PER_DAY) return json(req, { counts: await counts(env), error: "limit" }, 429);
@@ -85,7 +96,8 @@ export default {
       }
 
       if (url.pathname === "/stats" && req.method === "GET") {
-        if (!env.STATS_KEY || url.searchParams.get("key") !== env.STATS_KEY) return json(req, { error: "no" }, 403);
+        const key = await conf(env, "stats_key");
+        if (url.searchParams.get("key") !== key) return json(req, { error: "no" }, 403);
         const q = (sql) => env.DB.prepare(sql).all().then((x) => x.results);
         return json(req, {
           votes: await counts(env),
