@@ -82,12 +82,14 @@ h1 em{font-style:italic;color:var(--y)}
 .facts li{font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px}
 .facts b{color:var(--y);font-family:"Brand",sans-serif;font-weight:900;font-size:16px;margin-right:3px}
 .side{position:relative;display:grid;gap:14px}
-.collage{position:relative;height:220px;border-radius:24px;background:radial-gradient(circle at 50% 55%,var(--y) 0,var(--y) 38%,rgba(255,212,0,.15) 39%,transparent 62%);overflow:hidden}
-.collage img{position:absolute;width:44%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
-.collage .a{left:4%;top:18%;transform:rotate(-14deg)}
-.collage .b{left:30%;top:6%;width:48%;transform:rotate(6deg);z-index:2}
-.collage .c{right:2%;top:24%;transform:rotate(16deg)}
-.collage .pricebadge{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;background:var(--ink);color:var(--y);font-family:"Brand",sans-serif;font-weight:900;font-size:18px;padding:8px 16px;border-radius:999px;white-space:nowrap;border:2px solid var(--y)}
+.collage{position:relative;height:250px;display:flex;justify-content:center;align-items:center}
+.collage .pc3{position:absolute;width:42%;max-width:200px;background:#fff;border-radius:18px;padding:10px 10px 12px;box-shadow:0 24px 50px -18px rgba(0,0,0,.85);transition:transform .3s}
+.collage .pc3 img{width:100%;aspect-ratio:1;object-fit:contain;padding:6%}
+.collage .pc3 span{display:block;text-align:center;font-family:"Brand",sans-serif;font-weight:900;font-size:16px;color:var(--ink);background:var(--y);border-radius:8px;padding:5px 6px;margin-top:4px;white-space:nowrap}
+.collage .a{left:2%;transform:rotate(-8deg) translateY(14px)}
+.collage .b{z-index:2;width:46%;max-width:220px;transform:translateY(-6px)}
+.collage .c{right:2%;transform:rotate(8deg) translateY(14px)}
+.collage:hover .a{transform:rotate(-11deg) translate(-8px,14px)}.collage:hover .c{transform:rotate(11deg) translate(8px,14px)}
 .creator{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
 .creator img{width:60px;height:60px;border-radius:50%;border:3px solid var(--y);object-fit:cover}
 .creator p{margin:0}
@@ -98,7 +100,7 @@ h1 em{font-style:italic;color:var(--y)}
 .creator .links{margin-left:auto;display:flex;gap:6px}
 .iconbtn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;font-size:19px}
 .iconbtn:hover{border-color:var(--y);color:var(--y)}
-@media (min-width:600px){.collage{height:280px}}@media (min-width:980px){.hero{grid-template-columns:1.25fr 1fr;padding:56px 0 40px}.collage{height:330px}}
+@media (min-width:600px){.collage{height:290px}}@media (min-width:980px){.hero{grid-template-columns:1.25fr 1fr;padding:56px 0 40px}.collage{height:320px}}
 /* sections */
 section{margin:0 0 56px}
 h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;margin:0 0 6px;line-height:1.1}
@@ -411,7 +413,7 @@ filters = ('<span class="sep fsep" hidden></span>'
            '<button class="chip" type="button" data-filter="mmo" aria-pressed="false" hidden>MMO</button>'
            '<button class="chip" type="button" data-filter="debutant" aria-pressed="false" hidden>Débutant</button>')
 collage_keys = ["g102", "viper", "basv3"]
-collage = "".join(f'<img class="{c}" src="{e(P[k]["img"])}" alt="" referrerpolicy="no-referrer">' for c, k in zip("bac", collage_keys))
+collage = "".join(f'<div class="pc3 {c}"><img src="{e(P[k]["img"])}" alt="" referrerpolicy="no-referrer"><span>{dh(best(k))}</span></div>' for c, k in [("a", "gm100"), ("b", "g102"), ("c", "viper")])
 vote = "".join(f'<a href="{DM_URL}">{e(v["label"])} <b>{e(v["kw"])}</b></a>' for v in d["vote"])
 coming = "".join(f'<div><span aria-hidden="true">{c["emoji"]}</span>{e(c["name"])}<em>9rib</em></div>' for c in d["coming"])
 reel = ""
@@ -433,7 +435,7 @@ index = f"""{head(title, desc, og_tags('Ahsan souris gaming l kol budget f lMagh
     <ul class="facts"><li><b>{d['stores_checked']}</b> boutique checkina</li><li><b>{N}</b> budgets</li><li><b>0</b> lien sponsorisé</li></ul>
   </div>
   <div class="side">
-    <div class="collage" aria-hidden="true">{collage}<span class="pricebadge">men {dh(lo)}</span></div>
+    <div class="collage" aria-hidden="true">{collage}</div>
     <aside class="creator">
       <img src="{e(C['avatar'])}" alt="{e(C['name'])}" width="60" height="60" referrerpolicy="no-referrer">
       <div><p class="who">Khtiyar dyal</p><p class="name">{e(C['name'])} ✔</p><p class="stats"><b>{e(C['subs'])}</b> abonné f YouTube · <b>{e(C['videos'])}</b> video</p></div>
