@@ -208,6 +208,22 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .cmpt th{width:16%;color:var(--muted);font-weight:700;font-size:13px}
 .cmpt img{background:#fff;border-radius:10px;width:100%;max-width:200px;aspect-ratio:1;object-fit:contain;padding:6%}
 .cmpt .pr{font-family:"Brand",sans-serif;font-weight:900;font-size:22px;color:var(--y)}
+.dlg-b{padding:16px 18px 20px}
+.cvh{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cvh>div{display:grid;justify-items:center;text-align:center;gap:4px}
+.cvh img{background:#fff;border-radius:14px;width:100%;max-width:180px;aspect-ratio:1;object-fit:contain;padding:6%}
+.cvh b{font-size:16px;line-height:1.2}
+.cvh .pr{font-family:"Brand",sans-serif;font-weight:900;font-size:26px;color:var(--y)}
+.cvh small{color:var(--muted);font-size:12.5px}
+.cvt{font-family:"Brand",sans-serif;font-weight:900;font-size:19px;margin:18px 0 10px}
+.cvp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cvp>div{border:1px solid rgba(255,212,0,.45);background:rgba(255,212,0,.07);border-radius:14px;padding:12px 14px}
+.cvp p{margin:0 0 6px;font-size:14px}
+.cvp ul{margin:0;padding-left:18px;font-size:14px;display:grid;gap:4px}
+.cvv{margin:14px 0 0;background:var(--card);border-radius:12px;padding:10px 14px;font-size:14px}
+.cmpt th small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);margin-top:2px}
+.cmpt td.win{color:var(--text);font-weight:800}
+.cmpt .ok{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#06210d;font-size:12px;font-weight:900}
 /* setups */
 .setup{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:16px}
 .setup-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px}
@@ -351,7 +367,24 @@ d.querySelectorAll('.cmpbtn').forEach(function(b){b.hidden=false;b.addEventListe
 function upd(){if(!bar)return;bar.classList.toggle('on',sel.length>0);bar.querySelector('.cnt').textContent=sel.length===1?'Khtar souris akhra':'2 souris m5tarin';bar.querySelector('.go').disabled=sel.length<2}
 function row(l,f){return '<tr><th>'+l+'</th>'+sel.map(function(k){return '<td>'+f(data[k])+'</td>'}).join('')+'</tr>'}
 if(bar){bar.querySelector('.x').addEventListener('click',function(){sel=[];d.querySelectorAll('.cmpbtn').forEach(function(b){b.setAttribute('aria-pressed','false')});upd()});
- bar.querySelector('.go').addEventListener('click',function(){var h='<table class="cmpt">'+row('',function(p){return '<img src="'+p.img+'" alt="" referrerpolicy="no-referrer">'})+row('Souris',function(p){return '<b>'+p.name+'</b>'})+row('Prix',function(p){return '<span class="pr">'+p.price+'</span><br><small>'+p.shop+'</small>'})+row('Budget',function(p){return p.tier})+row('Khit',function(p){return p.wireless?'Bla khit':'B lkhit'})+row('Capteur',function(p){return p.dpi+' DPI'})+row('Wazn',function(p){return p.weight||'—'})+row('Mzyana l',function(p){return p.for})+row('Mzyan',function(p){return p.pros.join('<br>')})+row('Machi mzyan',function(p){return p.cons.join('<br>')})+'</table>';
+ bar.querySelector('.go').addEventListener('click',function(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];
+  function cell(p,win,txt){return '<td class="'+(win?'win':'')+'">'+(win?'<span class="ok">✓</span> ':'')+txt+'</td>'}
+  function r(label,hint,fa,fb,wa,wb){return '<tr><th>'+label+(hint?'<small>'+hint+'</small>':'')+'</th>'+cell(A,wa,fa)+cell(B,wb,fb)+'</tr>'}
+  var cheap=A.pnum<B.pnum?A:(B.pnum<A.pnum?B:null),diff=Math.abs(A.pnum-B.pnum);
+  var light=A.wnum&&B.wnum?(A.wnum<B.wnum?A:(B.wnum<A.wnum?B:null)):null;
+  var dpiOk=A.dnum>=8000&&B.dnum>=8000;
+  var h='<div class="cvh">'+L.map(function(p){return '<div><img src="'+p.img+'" alt="" referrerpolicy="no-referrer"><b>'+p.name+'</b><span class="pr">'+p.price+'</span><small>'+p.shop+' · '+p.tier+'</small></div>'}).join('')+'</div>'
+  +'<h4 class="cvt">Chkoun nchri?</h4><div class="cvp">'+L.map(function(p){return '<div><p>Khoud <b>'+p.name+'</b> ila:</p><ul>'+p.pick.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>'
+  +(cheap?'<p class="cvv">💡 <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>. Ila budget dyalek '+Math.max(A.budget,B.budget)+' DH, jouj kaydkhlo, khtar 3la 7sab chno katl3ab (chouf lfo9).</p>':'')
+  +'<h4 class="cvt">L far9 b sor3a</h4><table class="cmpt"><tbody>'
+  +r('Prix','',A.price,B.price,cheap===A,cheap===B)
+  +r('Wazn','Khfif = ahsan f FPS',A.weight||'—',B.weight||'—',light===A,light===B)
+  +r('Khit','',A.wireless?'Bla khit':'B lkhit',B.wireless?'Bla khit':'B lkhit',false,false)
+  +r('Batterie','',A.bat||'—',B.bat||'—',A.bh&&B.bh&&A.bh>B.bh,A.bh&&B.bh&&B.bh>A.bh)
+  +r('Marque','',A.brand||'—',B.brand||'—',false,false)
+  +r('Capteur',dpiOk?'Jouj mzyanin, l far9 ma kaybanch f l3ab':'',A.dpi+' DPI',B.dpi+' DPI',!dpiOk&&A.dnum>B.dnum,!dpiOk&&B.dnum>A.dnum)
+  +r('Machi mzyan','',A.cons.join('<br>'),B.cons.join('<br>'),false,false)
+  +'</tbody></table>';
  dlg.querySelector('.dlg-b').innerHTML=h;dlg.showModal()});
  dlg.querySelector('.close').addEventListener('click',function(){dlg.close()});
  dlg.addEventListener('click',function(ev){if(ev.target===dlg)dlg.close()})}
@@ -551,7 +584,9 @@ for i, t in enumerate(tiers, 1):
     cmp[k] = {"name": p["name"], "img": src, "price": dh(o[0]["price"]), "shop": o[0]["shop"], "tier": label,
               "budget": int(t["id"]), "tid": t["id"], "uses": p.get("uses", []),
               "wireless": p.get("wireless"), "dpi": f'{int(p["dpi"]):,}'.replace(",", " "), "weight": p.get("weight"),
-              "for": p["for_"], "pros": p["pros"], "cons": p["cons"]}
+              "for": p["for_"], "pros": p["pros"], "cons": p["cons"],
+              "pnum": o[0]["price"], "wnum": int("".join(c for c in (p.get("weight") or "0") if c.isdigit()) or 0),
+              "dnum": int(p["dpi"]), "pick": p.get("pick_if", []), "bat": p.get("battery", ""), "bh": p.get("bat_h", 0), "brand": p.get("brand", "")}
     ld_items.append({"@type": "ListItem", "position": i, "item": {
         "@type": "Product", "name": p["name"], "image": SITE_URL + src if src.startswith("assets/") else src,
         "description": p["why"],
