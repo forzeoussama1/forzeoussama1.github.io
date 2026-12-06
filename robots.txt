@@ -1,3 +1,3 @@
 User-agent: *
-Allow: /
+Disallow: /stats.html
 Sitemap: https://forzeoussama1.github.io/sitemap.xml
