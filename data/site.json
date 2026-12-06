@@ -36,22 +36,19 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 129,
-     "url": "https://techspace.ma/products/msi-forge-gm100",
-     "in_stock": true
+     "url": "https://techspace.ma/products/msi-forge-gm100"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 129,
-     "url": "https://www.asus-store.ma/products/msi-forge-gm100",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/msi-forge-gm100"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 129,
-     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html",
-     "in_stock": true
+     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html"
     },
     {
      "shop": "MaxPC",
@@ -76,42 +73,7 @@
    "cons": [
     "Capteur 3adi, machi l compétition"
    ],
-   "why": "Ar5es souris gaming f la liste. Mzyana bach tbda.",
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 129,
-     "url": "https://www.ultrapc.ma/souris/10213-msi-forge-gm100.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 129,
-     "url": "https://techspace.ma/products/msi-forge-gm100",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 129,
-     "url": "https://www.asus-store.ma/products/msi-forge-gm100",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 129,
-     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html",
-     "in_stock": true
-    },
-    {
-     "shop": "MaxPC",
-     "domain": "maxpc.ma",
-     "price": 220,
-     "url": "https://maxpc.ma/index.php/product/msi-forge-gm100/"
-    }
-   ]
+   "why": "Ar5es souris gaming f la liste. Mzyana bach tbda."
   },
   "gm320": {
    "name": "MSI Forge GM320",
@@ -128,8 +90,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 119,
-     "url": "https://setupgame.ma/produit/gm320/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/gm320/"
     },
     {
      "shop": "NextLevel PC",
@@ -141,68 +102,23 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 119,
-     "url": "https://techspace.ma/products/msi-forge-gm320",
-     "in_stock": true
+     "url": "https://techspace.ma/products/msi-forge-gm320"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 149,
-     "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 149,
-     "url": "https://idergame.ma/produit/msi-forge-gm320/",
-     "in_stock": true
+     "url": "https://idergame.ma/produit/msi-forge-gm320/"
     }
    ],
    "stores_in_stock": 6,
-   "wireless": false,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 119,
-     "url": "https://www.ultrapc.ma/souris/12365-msi-forge-gm320-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 119,
-     "url": "https://setupgame.ma/produit/gm320/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 119,
-     "url": "https://nextlevelpc.ma/souris-gamer/98379-msi-forge-gm320.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 119,
-     "url": "https://techspace.ma/products/msi-forge-gm320",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 149,
-     "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "IderGame",
-     "domain": "idergame.ma",
-     "price": 149,
-     "url": "https://idergame.ma/produit/msi-forge-gm320/",
-     "in_stock": true
-    }
-   ]
+   "wireless": false
   },
   "g102": {
    "name": "Logitech G102 Lightsync",
@@ -210,11 +126,10 @@
    "img": "https://www.ultrapc.ma/17192-large_default/logitech-g102-lightsync-rgb-noir.jpg",
    "offers": [
     {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 182,
-     "url": "https://www.bestmark.ma/logitech-souris-gaming-g102-lightsync-noir-5099206089235.html",
-     "in_stock": true
+     "shop": "CasaConfig",
+     "domain": "casaconfig.ma",
+     "price": 190,
+     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/"
     },
     {
      "shop": "UltraPC",
@@ -226,8 +141,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 199,
-     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/"
     },
     {
      "shop": "NextLevel PC",
@@ -239,25 +153,28 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 199,
-     "url": "https://techspace.ma/products/logitech-g102-lightsync-rgb-bleu",
-     "in_stock": true
+     "url": "https://techspace.ma/products/logitech-g102-lightsync-rgb-bleu"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 199,
-     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/",
-     "in_stock": true
+     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 199,
-     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 199,
+     "url": "https://www.bestmark.ma/logitech-souris-gaming-g102-lightsync-noir-5099206089235.html"
     }
    ],
-   "stores_in_stock": 19,
+   "stores_in_stock": 21,
    "wireless": false,
    "dpi": "8000",
    "weight": "85 g",
@@ -275,64 +192,7 @@
     "Ghir b lkhit"
    ],
    "why": "La référence: khfifa, s7i7a, w kayna ta9riban f kol boutique f lMaghrib.",
-   "badge": "Ahsan khtiyar",
-   "all_offers": [
-    {
-     "shop": "CasaConfig",
-     "domain": "casaconfig.ma",
-     "price": 299,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/",
-     "in_stock": false
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 199,
-     "url": "https://www.ultrapc.ma/souris/4358-logitech-g102-lightsync-rgb-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 199,
-     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 199,
-     "url": "https://nextlevelpc.ma/souris-gamer/96988-logitech-g102-lightsync-rgb-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 199,
-     "url": "https://techspace.ma/products/logitech-g102-lightsync-rgb-bleu",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 199,
-     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 199,
-     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 182,
-     "url": "https://www.bestmark.ma/logitech-souris-gaming-g102-lightsync-noir-5099206089235.html",
-     "in_stock": true
-    }
-   ],
-   "prev_price": 190
+   "badge": "Ahsan khtiyar"
   },
   "dae": {
    "name": "Razer DeathAdder Essential",
@@ -349,8 +209,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 249,
-     "url": "https://setupgame.ma/produit/razer-deathadder-essential/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/razer-deathadder-essential/"
     },
     {
      "shop": "NextLevel PC",
@@ -362,36 +221,31 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 249,
-     "url": "https://techspace.ma/products/razer-deathadder-essential-blanc",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-deathadder-essential-blanc"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 249,
-     "url": "https://africagaming.ma/razer-deathadder-essential-noir/",
-     "in_stock": true
+     "url": "https://africagaming.ma/razer-deathadder-essential-noir/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 249,
-     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 249,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 249,
-     "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/",
-     "in_stock": true
+     "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/"
     }
    ],
    "stores_in_stock": 17,
@@ -411,63 +265,7 @@
     "Ghir l droitiers",
     "Ghir 5 boutons"
    ],
-   "why": "Chkelha mri7 l les sessions twal, w men marque kbira.",
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 249,
-     "url": "https://www.ultrapc.ma/souris/1880-razer-deathadder-essential-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 249,
-     "url": "https://setupgame.ma/produit/razer-deathadder-essential/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 249,
-     "url": "https://nextlevelpc.ma/souris/4633-razer-deathadder-essential-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 249,
-     "url": "https://techspace.ma/products/razer-deathadder-essential-blanc",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 249,
-     "url": "https://africagaming.ma/razer-deathadder-essential-noir/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 249,
-     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 249,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Espace Gamers",
-     "domain": "espacegamers.ma",
-     "price": 249,
-     "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/",
-     "in_stock": true
-    }
-   ]
+   "why": "Chkelha mri7 l les sessions twal, w men marque kbira."
   },
   "basv3": {
    "name": "Razer Basilisk V3",
@@ -484,8 +282,7 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/razer-basilisk-v3",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-basilisk-v3"
     },
     {
      "shop": "UltraPC",
@@ -497,36 +294,31 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 499,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 499,
-     "url": "https://africagaming.ma/razer-basilisk-v3/",
-     "in_stock": true
+     "url": "https://africagaming.ma/razer-basilisk-v3/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 499,
-     "url": "https://espacegamers.ma/product/razer-basilisk-v3/",
-     "in_stock": true
+     "url": "https://espacegamers.ma/product/razer-basilisk-v3/"
     }
    ],
    "stores_in_stock": 17,
@@ -545,63 +337,7 @@
    "cons": [
     "T9ila chwiya: 101 g"
    ],
-   "why": "Bzaf dyal les boutons w molette 7orra: mzyana l MMO, raccourcis w montage.",
-   "all_offers": [
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 449,
-     "url": "https://nextlevelpc.ma/souris/15338-razer-basilisk-v3.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 449,
-     "url": "https://techspace.ma/products/razer-basilisk-v3",
-     "in_stock": true
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 499,
-     "url": "https://www.ultrapc.ma/souris/4456-razer-basilisk-v3.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 499,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 499,
-     "url": "https://africagaming.ma/razer-basilisk-v3/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 499,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1",
-     "in_stock": true
-    },
-    {
-     "shop": "Espace Gamers",
-     "domain": "espacegamers.ma",
-     "price": 499,
-     "url": "https://espacegamers.ma/product/razer-basilisk-v3/",
-     "in_stock": true
-    }
-   ]
+   "why": "Bzaf dyal les boutons w molette 7orra: mzyana l MMO, raccourcis w montage."
   },
   "viper": {
    "name": "Razer Viper V3 HyperSpeed",
@@ -618,8 +354,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 639,
-     "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/"
     },
     {
      "shop": "NextLevel PC",
@@ -631,36 +366,31 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 639,
-     "url": "https://techspace.ma/products/razer-viper-v3-hyperspeed-noir",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-viper-v3-hyperspeed-noir"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 639,
-     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/",
-     "in_stock": true
+     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 639,
-     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 749,
-     "url": "https://pcportable.ma/product/razer-viper-v3-hyperspeed-souris-gaming/",
-     "in_stock": true
+     "url": "https://pcportable.ma/product/razer-viper-v3-hyperspeed-souris-gaming/"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
-     "price": 749,
-     "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html",
-     "in_stock": true
+     "price": 799,
+     "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html"
     }
    ],
    "stores_in_stock": 10,
@@ -680,63 +410,7 @@
     "Kat7taj pile AA"
    ],
    "why": "Ar5es souris bla khit f la liste, khfifa w sri3a l FPS.",
-   "badge": "Bla khit",
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 639,
-     "url": "https://www.ultrapc.ma/souris/9292-razer-viper-v3-hyperspeed-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 639,
-     "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 639,
-     "url": "https://nextlevelpc.ma/souris-gamer/93938-razer-viper-v3-hyperspeed-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 639,
-     "url": "https://techspace.ma/products/razer-viper-v3-hyperspeed-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 639,
-     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 639,
-     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "PCPortable",
-     "domain": "pcportable.ma",
-     "price": 749,
-     "url": "https://pcportable.ma/product/razer-viper-v3-hyperspeed-souris-gaming/",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 749,
-     "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html",
-     "in_stock": true
-    }
-   ]
+   "badge": "Bla khit"
   },
   "dav3": {
    "name": "Razer DeathAdder V3",
@@ -750,20 +424,6 @@
      "url": "https://nextlevelpc.ma/souris/31972-razer-deathadder-v3.html"
     },
     {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 749,
-     "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 790,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/",
-     "in_stock": true
-    },
-    {
      "shop": "UltraPC",
      "domain": "ultrapc.ma",
      "price": 799,
@@ -773,29 +433,37 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 799,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-maroc/"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 799,
-     "url": "https://techspace.ma/products/razer-deathadder-v3",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-deathadder-v3"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 790,
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/razer-deathadder-v3-prix-maroc",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-deathadder-v3-prix-maroc"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-noir"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 799,
+     "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html"
     }
    ],
    "stores_in_stock": 12,
@@ -815,63 +483,7 @@
     "B lkhit",
     "Ghir l droitiers"
    ],
-   "why": "Souris dyal les pros b prix ma7doud. Ila ma ky7tajch bla khit, hadi hiya.",
-   "all_offers": [
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 599,
-     "url": "https://nextlevelpc.ma/souris/31972-razer-deathadder-v3.html"
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 799,
-     "url": "https://www.ultrapc.ma/souris/5397-razer-deathadder-v3.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 799,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 799,
-     "url": "https://techspace.ma/products/razer-deathadder-v3",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 790,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 799,
-     "url": "https://agagaming.ma/products/razer-deathadder-v3-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 799,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 749,
-     "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html",
-     "in_stock": true
-    }
-   ]
+   "why": "Souris dyal les pros b prix ma7doud. Ila ma ky7tajch bla khit, hadi hiya."
   },
   "sl2": {
    "name": "Logitech G Pro X Superlight 2",
@@ -882,22 +494,19 @@
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 1399,
-     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-2-lightspeed-blanc/",
-     "in_stock": true
+     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-2-lightspeed-blanc/"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1419,
-     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-blanc-mpcstorema-maroc/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-blanc-mpcstorema-maroc/"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 1440,
-     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/",
-     "in_stock": true
+     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/"
     },
     {
      "shop": "UltraPC",
@@ -915,22 +524,19 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1449,
-     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-2-white",
-     "in_stock": true
+     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-2-white"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 1449,
-     "url": "https://africagaming.ma/logitech-pro-x-superlight-2/",
-     "in_stock": true
+     "url": "https://africagaming.ma/logitech-pro-x-superlight-2/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1449,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc"
     }
    ],
    "stores_in_stock": 17,
@@ -951,63 +557,7 @@
     "Ghalya chwiya"
    ],
    "why": "L icône dyal les joueurs pro f l3alam.",
-   "badge": "Pro",
-   "all_offers": [
-    {
-     "shop": "Qwerty",
-     "domain": "qwerty.ma",
-     "price": 1399,
-     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-2-lightspeed-blanc/",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 1419,
-     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-blanc-mpcstorema-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "GamingLab",
-     "domain": "gaminglab.ma",
-     "price": 1440,
-     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/",
-     "in_stock": true
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 1449,
-     "url": "https://www.ultrapc.ma/souris/8831-logitech-g-wireless-gaming-pro-x-superlight-2-black.html"
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 1449,
-     "url": "https://nextlevelpc.ma/souris-gamer/91573-logitech-g-pro-x-superlight-2-lightspeed-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 1449,
-     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-2-white",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 1449,
-     "url": "https://africagaming.ma/logitech-pro-x-superlight-2/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 1449,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc",
-     "in_stock": true
-    }
-   ]
+   "badge": "Pro"
   },
   "dav4p": {
    "name": "Razer DeathAdder V4 Pro",
@@ -1024,8 +574,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1699,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v4-pro-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v4-pro-maroc/"
     },
     {
      "shop": "NextLevel PC",
@@ -1037,36 +586,31 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1699,
-     "url": "https://techspace.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-deathadder-v4-pro-noir"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1699,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v4-pro-noir"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1699,
-     "url": "https://pcportable.ma/product/razer-deathadder-v4-pro-souris-gaming/",
-     "in_stock": true
+     "url": "https://pcportable.ma/product/razer-deathadder-v4-pro-souris-gaming/"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1699,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v4-pro/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/razer-deathadder-v4-pro/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1999,
-     "url": "https://agagaming.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-deathadder-v4-pro-noir"
     }
    ],
    "stores_in_stock": 8,
@@ -1086,63 +630,7 @@
     "Ghalya",
     "Ghir l droitiers"
    ],
-   "why": "Akhir w a9wa souris dyal Razer.",
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 1699,
-     "url": "https://www.ultrapc.ma/souris/11077-razer-deathadder-v4-pro-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 1699,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v4-pro-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 1699,
-     "url": "https://nextlevelpc.ma/souris-gamer/95719-razer-deathadder-v4-pro-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 1699,
-     "url": "https://techspace.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 1699,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "PCPortable",
-     "domain": "pcportable.ma",
-     "price": 1699,
-     "url": "https://pcportable.ma/product/razer-deathadder-v4-pro-souris-gaming/",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 1699,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v4-pro/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 1999,
-     "url": "https://agagaming.ma/products/razer-deathadder-v4-pro-noir",
-     "in_stock": true
-    }
-   ]
+   "why": "Akhir w a9wa souris dyal Razer."
   },
   "k518": {
    "name": "Redragon K518 Crux RGB",
@@ -1159,68 +647,28 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 117,
-     "url": "https://agagaming.ma/products/redragon-k518-crux-rgb",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/redragon-k518-crux-rgb"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 117,
-     "url": "https://www.asus-store.ma/products/redragon-k518-crux-rgb",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/redragon-k518-crux-rgb"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 149,
-     "url": "https://pcstore.ma/produit/redragon-k518-crux-rgb/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/redragon-k518-crux-rgb/"
     },
     {
      "shop": "Redragon Maroc",
      "domain": "redragon.ma",
      "price": 319,
-     "url": "https://cmn5ki-8s.myshopify.com/products/redragon-k518-crux-rgb",
-     "in_stock": true
+     "url": "https://cmn5ki-8s.myshopify.com/products/redragon-k518-crux-rgb"
     }
    ],
-   "stores_in_stock": 5,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 117,
-     "url": "https://www.ultrapc.ma/claviers/11018-redragon-k518-crux-rgb.html"
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 117,
-     "url": "https://agagaming.ma/products/redragon-k518-crux-rgb",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 117,
-     "url": "https://www.asus-store.ma/products/redragon-k518-crux-rgb",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 149,
-     "url": "https://pcstore.ma/produit/redragon-k518-crux-rgb/",
-     "in_stock": true
-    },
-    {
-     "shop": "Redragon Maroc",
-     "domain": "redragon.ma",
-     "price": 319,
-     "url": "https://cmn5ki-8s.myshopify.com/products/redragon-k518-crux-rgb",
-     "in_stock": true
-    }
-   ]
+   "stores_in_stock": 5
   },
   "ao60": {
    "name": "HyperX Alloy Origins 60",
@@ -1231,8 +679,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 599,
-     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-60-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-60-maroc/"
     },
     {
      "shop": "UltraPC",
@@ -1244,103 +691,40 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 949,
-     "url": "https://techspace.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
+     "url": "https://techspace.ma/products/hyperx-alloy-origins-60"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
-     "price": 1083,
-     "url": "https://www.bestmark.ma/hp-hyperx-alloy-origins-60-clavier-mecanique-gaming-hx-rouge-6p6k8aa.html",
-     "in_stock": true
+     "price": 1150,
+     "url": "https://www.bestmark.ma/hp-hyperx-alloy-origins-60-clavier-mecanique-gaming-hx-rouge-6p6k8aa.html"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1199,
-     "url": "https://agagaming.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/hyperx-alloy-origins-60"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1199,
-     "url": "https://www.asus-store.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/hyperx-alloy-origins-60"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 1199,
-     "url": "https://inbit.ma/product/clavier-de-jeu-mecanique-hyperx-alloy-origins-60-rgb-rouge-azerty/",
-     "in_stock": true
+     "url": "https://inbit.ma/product/clavier-de-jeu-mecanique-hyperx-alloy-origins-60-rgb-rouge-azerty/"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 1199,
-     "url": "https://lehardware.com/produit/hyperx-alloy-origins-60/",
-     "in_stock": true
+     "url": "https://lehardware.com/produit/hyperx-alloy-origins-60/"
     }
    ],
-   "stores_in_stock": 9,
-   "all_offers": [
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 599,
-     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-60-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 949,
-     "url": "https://www.ultrapc.ma/claviers/6006-hyperx-alloy-origins-60.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 949,
-     "url": "https://techspace.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 1083,
-     "url": "https://www.bestmark.ma/hp-hyperx-alloy-origins-60-clavier-mecanique-gaming-hx-rouge-6p6k8aa.html",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 1199,
-     "url": "https://agagaming.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 1199,
-     "url": "https://www.asus-store.ma/products/hyperx-alloy-origins-60",
-     "in_stock": true
-    },
-    {
-     "shop": "Inbit",
-     "domain": "inbit.ma",
-     "price": 1199,
-     "url": "https://inbit.ma/product/clavier-de-jeu-mecanique-hyperx-alloy-origins-60-rgb-rouge-azerty/",
-     "in_stock": true
-    },
-    {
-     "shop": "Lehardware",
-     "domain": "lehardware.com",
-     "price": 1199,
-     "url": "https://lehardware.com/produit/hyperx-alloy-origins-60/",
-     "in_stock": true
-    }
-   ]
+   "stores_in_stock": 9
   },
   "hmini": {
    "name": "Razer Huntsman Mini",
@@ -1357,8 +741,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 899,
-     "url": "https://setupgame.ma/produit/razer-huntsman-mini-razer-optical-red/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/razer-huntsman-mini-razer-optical-red/"
     },
     {
      "shop": "NextLevel PC",
@@ -1370,95 +753,34 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 899,
-     "url": "https://techspace.ma/products/razer-huntsman-mini-razer-optical-red",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-huntsman-mini-razer-optical-red"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 899,
-     "url": "https://africagaming.ma/razer-huntsman-mini/",
-     "in_stock": true
+     "url": "https://africagaming.ma/razer-huntsman-mini/"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 899,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-mini-razer-optical-red",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-huntsman-mini-razer-optical-red"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 899,
-     "url": "https://pcstore.ma/produit/razer-huntsman-mini-razer-optical-purple-pcstorema/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/razer-huntsman-mini-razer-optical-purple-pcstorema/"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 969,
-     "url": "https://espacegamers.ma/product/razer-huntsman-mini-razer-optical-red/",
-     "in_stock": true
+     "url": "https://espacegamers.ma/product/razer-huntsman-mini-razer-optical-red/"
     }
    ],
-   "stores_in_stock": 16,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 899,
-     "url": "https://www.ultrapc.ma/claviers/4010-razer-huntsman-mini-razer-optical-red.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 899,
-     "url": "https://setupgame.ma/produit/razer-huntsman-mini-razer-optical-red/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 899,
-     "url": "https://nextlevelpc.ma/clavier/8212-razer-huntsman-mini-red-switch.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 899,
-     "url": "https://techspace.ma/products/razer-huntsman-mini-razer-optical-red",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 899,
-     "url": "https://africagaming.ma/razer-huntsman-mini/",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 899,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-mini-razer-optical-red",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 899,
-     "url": "https://pcstore.ma/produit/razer-huntsman-mini-razer-optical-purple-pcstorema/",
-     "in_stock": true
-    },
-    {
-     "shop": "Espace Gamers",
-     "domain": "espacegamers.ma",
-     "price": 969,
-     "url": "https://espacegamers.ma/product/razer-huntsman-mini-razer-optical-red/",
-     "in_stock": true
-    }
-   ]
+   "stores_in_stock": 16
   },
   "kxl": {
    "name": "Razer Kraken X Lite",
@@ -1466,61 +788,10 @@
    "img": "https://www.ultrapc.ma/34004-large_default/razer-kraken-x-lite-noir.jpg",
    "offers": [
     {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 399,
-     "url": "https://www.ultrapc.ma/casques/3927-razer-kraken-x-lite-noir.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 399,
-     "url": "https://setupgame.ma/produit/casque-gamer-razer-kraken-x-lite-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 399,
-     "url": "https://nextlevelpc.ma/casque/5545-razer-kraken-x-lite-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 399,
-     "url": "https://techspace.ma/products/razer-kraken-x-lite-noir",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 399,
-     "url": "https://agagaming.ma/products/razer-kraken-x-lite-noir-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 399,
-     "url": "https://www.asus-store.ma/products/razer-kraken-x-lite",
-     "in_stock": true
-    },
-    {
-     "shop": "Bestmark",
-     "domain": "bestmark.ma",
-     "price": 416,
-     "url": "https://www.bestmark.ma/casque-avec-fil-razer-kraken-x-lite-noir-8886419378082.html",
-     "in_stock": true
-    }
-   ],
-   "stores_in_stock": 17,
-   "all_offers": [
-    {
      "shop": "CasaConfig",
      "domain": "casaconfig.ma",
-     "price": 449,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/razer-kraken-x-lite-noir/",
-     "in_stock": false
+     "price": 380,
+     "url": "https://casaconfig.ma/pc-gamer/maroc/razer-kraken-x-lite-noir/"
     },
     {
      "shop": "UltraPC",
@@ -1532,8 +803,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 399,
-     "url": "https://setupgame.ma/produit/casque-gamer-razer-kraken-x-lite-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/casque-gamer-razer-kraken-x-lite-maroc/"
     },
     {
      "shop": "NextLevel PC",
@@ -1545,31 +815,28 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 399,
-     "url": "https://techspace.ma/products/razer-kraken-x-lite-noir",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-kraken-x-lite-noir"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 399,
-     "url": "https://agagaming.ma/products/razer-kraken-x-lite-noir-prix-maroc",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-kraken-x-lite-noir-prix-maroc"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 399,
-     "url": "https://www.asus-store.ma/products/razer-kraken-x-lite",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-kraken-x-lite"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
-     "price": 416,
-     "url": "https://www.bestmark.ma/casque-avec-fil-razer-kraken-x-lite-noir-8886419378082.html",
-     "in_stock": true
+     "price": 399,
+     "url": "https://www.bestmark.ma/casque-avec-fil-razer-kraken-x-lite-noir-8886419378082.html"
     }
-   ]
+   ],
+   "stores_in_stock": 19
   },
   "bsv2x": {
    "name": "Razer BlackShark V2 X",
@@ -1592,95 +859,40 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 549,
-     "url": "https://techspace.ma/products/razer-blackshark-v2-x-quartz",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-blackshark-v2-x-quartz"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 549,
-     "url": "https://africagaming.ma/razer-blackshark-v2-x-quartz/",
-     "in_stock": true
+     "url": "https://africagaming.ma/razer-blackshark-v2-x-quartz/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 549,
-     "url": "https://agagaming.ma/products/razer-blackshark-v2-x-noir-prix-maroc",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/razer-blackshark-v2-x-noir-prix-maroc"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 549,
-     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-x-quartz",
-     "in_stock": true
-    },
-    {
-     "shop": "Espace Gamers",
-     "domain": "espacegamers.ma",
-     "price": 549,
-     "url": "https://espacegamers.ma/product/razer-blackshark-v2-x-black/",
-     "in_stock": true
-    }
-   ],
-   "stores_in_stock": 14,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 549,
-     "url": "https://www.ultrapc.ma/casques/3888-razer-blackshark-v2-x-noir.html"
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 549,
-     "url": "https://nextlevelpc.ma/casque/11524-razer-blackshark-v2-x-green.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 549,
-     "url": "https://techspace.ma/products/razer-blackshark-v2-x-quartz",
-     "in_stock": true
-    },
-    {
-     "shop": "Africa Gaming",
-     "domain": "africagaming.ma",
-     "price": 549,
-     "url": "https://africagaming.ma/razer-blackshark-v2-x-quartz/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 549,
-     "url": "https://agagaming.ma/products/razer-blackshark-v2-x-noir-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 549,
-     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-x-quartz",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-x-quartz"
     },
     {
      "shop": "CasaConfig",
      "domain": "casaconfig.ma",
-     "price": 699,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/razer-blackshark-v2-black/",
-     "in_stock": false
+     "price": 549,
+     "url": "https://casaconfig.ma/pc-gamer/maroc/razer-blackshark-v2-black/"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 549,
-     "url": "https://espacegamers.ma/product/razer-blackshark-v2-x-black/",
-     "in_stock": true
+     "url": "https://espacegamers.ma/product/razer-blackshark-v2-x-black/"
     }
-   ]
+   ],
+   "stores_in_stock": 16
   },
   "bsv2hs": {
    "name": "Razer BlackShark V2 HyperSpeed",
@@ -1697,8 +909,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1099,
-     "url": "https://setupgame.ma/produit/casque-razer-blackshark-v2-hyperspeed-noir-maroc/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/casque-razer-blackshark-v2-hyperspeed-noir-maroc/"
     },
     {
      "shop": "NextLevel PC",
@@ -1710,95 +921,34 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1099,
-     "url": "https://techspace.ma/products/blackshark-v2-hyperspeed",
-     "in_stock": true
+     "url": "https://techspace.ma/products/blackshark-v2-hyperspeed"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1099,
-     "url": "https://www.asus-store.ma/products/razer-casque-blackshark-v2-hyperspeed-rz04-04960100-r3m1",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/razer-casque-blackshark-v2-hyperspeed-rz04-04960100-r3m1"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 1099,
-     "url": "https://lehardware.com/produit/razer-blackshark-v2-hyperspeed/",
-     "in_stock": true
+     "url": "https://lehardware.com/produit/razer-blackshark-v2-hyperspeed/"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1099,
-     "url": "https://pcstore.ma/produit/razer-blackshark-v2-hyperspeed-pcstorema/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/razer-blackshark-v2-hyperspeed-pcstorema/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1549,
-     "url": "https://agagaming.ma/products/blackshark-v2-hyperspeed",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/blackshark-v2-hyperspeed"
     }
    ],
-   "stores_in_stock": 12,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 1099,
-     "url": "https://www.ultrapc.ma/casques/8161-razer-blackshark-v2-hyperspeed.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 1099,
-     "url": "https://setupgame.ma/produit/casque-razer-blackshark-v2-hyperspeed-noir-maroc/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 1099,
-     "url": "https://nextlevelpc.ma/casque/65315-razer-blackshark-v2-hyperspeed-noir.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 1099,
-     "url": "https://techspace.ma/products/blackshark-v2-hyperspeed",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 1099,
-     "url": "https://www.asus-store.ma/products/razer-casque-blackshark-v2-hyperspeed-rz04-04960100-r3m1",
-     "in_stock": true
-    },
-    {
-     "shop": "Lehardware",
-     "domain": "lehardware.com",
-     "price": 1099,
-     "url": "https://lehardware.com/produit/razer-blackshark-v2-hyperspeed/",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 1099,
-     "url": "https://pcstore.ma/produit/razer-blackshark-v2-hyperspeed-pcstorema/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 1549,
-     "url": "https://agagaming.ma/products/blackshark-v2-hyperspeed",
-     "in_stock": true
-    }
-   ]
+   "stores_in_stock": 12
   },
   "studio": {
    "name": "Logitech Studio Series",
@@ -1815,96 +965,46 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 119,
-     "url": "https://techspace.ma/products/logitech-mouse-pad-studio-series-rose",
-     "in_stock": true
+     "url": "https://techspace.ma/products/logitech-mouse-pad-studio-series-rose"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 119,
-     "url": "https://www.asus-store.ma/products/logitech-mouse-pad-studio-series-graphite",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/logitech-mouse-pad-studio-series-graphite"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 119,
-     "url": "https://lehardware.com/produit/logitech-mouse-pad-studio-series-bleu-gris/",
-     "in_stock": true
-    },
-    {
-     "shop": "PCPortable",
-     "domain": "pcportable.ma",
-     "price": 119,
-     "url": "https://pcportable.ma/product/logitech-mouse-pad-studio-series-rose/",
-     "in_stock": true
-    },
-    {
-     "shop": "ProGear",
-     "domain": "progear.ma",
-     "price": 119,
-     "url": "https://progear.ma/produit/logitech-mouse-pad-studio-series-graphite/",
-     "in_stock": true
-    }
-   ],
-   "stores_in_stock": 6,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 119,
-     "url": "https://www.ultrapc.ma/tapis-de-souris/6432-logitech-mouse-pad-studio-series-graphite.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 119,
-     "url": "https://techspace.ma/products/logitech-mouse-pad-studio-series-rose",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 119,
-     "url": "https://www.asus-store.ma/products/logitech-mouse-pad-studio-series-graphite",
-     "in_stock": true
-    },
-    {
-     "shop": "Lehardware",
-     "domain": "lehardware.com",
-     "price": 119,
-     "url": "https://lehardware.com/produit/logitech-mouse-pad-studio-series-bleu-gris/",
-     "in_stock": true
+     "url": "https://lehardware.com/produit/logitech-mouse-pad-studio-series-bleu-gris/"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 119,
-     "url": "https://osaka.ma/product/logitech-mouse-pad-studio-series/",
-     "in_stock": false
+     "url": "https://osaka.ma/product/logitech-mouse-pad-studio-series/"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 119,
-     "url": "https://pcportable.ma/product/logitech-mouse-pad-studio-series-rose/",
-     "in_stock": true
+     "url": "https://pcportable.ma/product/logitech-mouse-pad-studio-series-rose/"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 119,
-     "url": "https://pcstore.ma/produit/logitech-mouse-pad-studio-series-rose-pcstorema/",
-     "in_stock": false
+     "url": "https://pcstore.ma/produit/logitech-mouse-pad-studio-series-rose-pcstorema/"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 119,
-     "url": "https://progear.ma/produit/logitech-mouse-pad-studio-series-graphite/",
-     "in_stock": true
+     "url": "https://progear.ma/produit/logitech-mouse-pad-studio-series-graphite/"
     }
-   ]
+   ],
+   "stores_in_stock": 9
   },
   "gig": {
    "name": "Razer Gigantus V2 (M)",
@@ -1927,88 +1027,34 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 189,
-     "url": "https://techspace.ma/products/razer-gigantus-v2-medium",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 189,
-     "url": "https://agagaming.ma/products/razer-gigantus-v2-medium-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 189,
-     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-medium",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 189,
-     "url": "https://pcstore.ma/produit/razer-gigantus-v2-medium-pcstorema/",
-     "in_stock": true
+     "url": "https://techspace.ma/products/razer-gigantus-v2-medium"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 499,
-     "url": "https://setupgame.ma/produit/tapis-razer-gigantus-v2-minecraft-medium/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/tapis-razer-gigantus-v2-minecraft-medium/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 189,
+     "url": "https://agagaming.ma/products/razer-gigantus-v2-medium-prix-maroc"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 189,
+     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-medium"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 189,
+     "url": "https://pcstore.ma/produit/razer-gigantus-v2-medium-pcstorema/"
     }
    ],
-   "stores_in_stock": 7,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 189,
-     "url": "https://www.ultrapc.ma/tapis-de-souris/4761-razer-gigantus-v2-medium.html"
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 189,
-     "url": "https://nextlevelpc.ma/tapis-souris/4676-razer-gigantus-v2.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 189,
-     "url": "https://techspace.ma/products/razer-gigantus-v2-medium",
-     "in_stock": true
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 499,
-     "url": "https://setupgame.ma/produit/tapis-razer-gigantus-v2-minecraft-medium/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 189,
-     "url": "https://agagaming.ma/products/razer-gigantus-v2-medium-prix-maroc",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 189,
-     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-medium",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 189,
-     "url": "https://pcstore.ma/produit/razer-gigantus-v2-medium-pcstorema/",
-     "in_stock": true
-    }
-   ]
+   "stores_in_stock": 7
   },
   "mag245": {
    "name": "MSI MAG 245C (240 Hz)",
@@ -2025,8 +1071,7 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1299,
-     "url": "https://setupgame.ma/produit/moniteur-msi-mag-245c-x24-23-6-1ms-240hz-curved/",
-     "in_stock": true
+     "url": "https://setupgame.ma/produit/moniteur-msi-mag-245c-x24-23-6-1ms-240hz-curved/"
     },
     {
      "shop": "NextLevel PC",
@@ -2038,88 +1083,34 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/msi-mag-245c-x24-23-6-va-240hz-1ms-fhd-curved",
-     "in_stock": true
+     "url": "https://techspace.ma/products/msi-mag-245c-x24-23-6-va-240hz-1ms-fhd-curved"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/msi-mag-245c-x24-236-va-240hz-1ms-fhd",
-     "in_stock": true
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 1299,
-     "url": "https://pcstore.ma/produit/msi-mag-245c-x24-23-6%e2%80%b3-240hz-curved/",
-     "in_stock": true
-    },
-    {
-     "shop": "AgaGaming",
-     "domain": "agagaming.ma",
-     "price": 1349,
-     "url": "https://agagaming.ma/products/msi-mag-245c-x24-23-6-1ms-240hz-curved",
-     "in_stock": true
-    }
-   ],
-   "stores_in_stock": 10,
-   "all_offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 1299,
-     "url": "https://www.ultrapc.ma/moniteurs-gamer/11999-msi-mag-245c-x24-236-1ms-240hz-curved.html"
-    },
-    {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 1299,
-     "url": "https://setupgame.ma/produit/moniteur-msi-mag-245c-x24-23-6-1ms-240hz-curved/",
-     "in_stock": true
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 1299,
-     "url": "https://nextlevelpc.ma/ecran-gamer/97721-msi-mag-245c-x24-236-va-240hz-1ms-fhd.html"
-    },
-    {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 1299,
-     "url": "https://techspace.ma/products/msi-mag-245c-x24-23-6-va-240hz-1ms-fhd-curved",
-     "in_stock": true
-    },
-    {
-     "shop": "Asus Store",
-     "domain": "asus-store.ma",
-     "price": 1299,
-     "url": "https://www.asus-store.ma/products/msi-mag-245c-x24-236-va-240hz-1ms-fhd",
-     "in_stock": true
+     "url": "https://www.asus-store.ma/products/msi-mag-245c-x24-236-va-240hz-1ms-fhd"
     },
     {
      "shop": "CasaConfig",
      "domain": "casaconfig.ma",
-     "price": 1349,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/msi-mag-245c-x24-23-6-1ms-240hz-curved/",
-     "in_stock": false
+     "price": 1299,
+     "url": "https://casaconfig.ma/pc-gamer/maroc/msi-mag-245c-x24-23-6-1ms-240hz-curved/"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1299,
-     "url": "https://pcstore.ma/produit/msi-mag-245c-x24-23-6%e2%80%b3-240hz-curved/",
-     "in_stock": true
+     "url": "https://pcstore.ma/produit/msi-mag-245c-x24-23-6%e2%80%b3-240hz-curved/"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1349,
-     "url": "https://agagaming.ma/products/msi-mag-245c-x24-23-6-1ms-240hz-curved",
-     "in_stock": true
+     "url": "https://agagaming.ma/products/msi-mag-245c-x24-23-6-1ms-240hz-curved"
     }
-   ]
+   ],
+   "stores_in_stock": 12
   }
  },
  "tiers": [
