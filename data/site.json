@@ -74,7 +74,13 @@
     "Capteur 3adi, machi l compétition"
    ],
    "why": "Ar5es souris gaming f la liste. Mzyana bach tbda.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIFORGEGM100.png?v=1747496249&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIFORGEGM100.png?v=1747496249&width=800",
+   "pick_if": [
+    "Budget dyalek sghir bzaf",
+    "Ba9i katbda f gaming"
+   ],
+   "battery": "B lkhit",
+   "brand": "MSI"
   },
   "g102": {
    "name": "Logitech G102 Lightsync",
@@ -149,7 +155,13 @@
    ],
    "why": "La référence: khfifa, s7i7a, w kayna ta9riban f kol boutique f lMaghrib.",
    "badge": "Ahsan khtiyar",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/LogitechG102LightSyncRGB_Noir_340543a8-a11d-4cb6-882f-774bafe15aa1.png?v=1711795515&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/LogitechG102LightSyncRGB_Noir_340543a8-a11d-4cb6-882f-774bafe15aa1.png?v=1711795515&width=800",
+   "pick_if": [
+    "Bghiti souris s7i7a w rkhisa",
+    "Katl3ab chwiya mn kolchi"
+   ],
+   "battery": "B lkhit",
+   "brand": "Logitech"
   },
   "dae": {
    "name": "Razer DeathAdder Essential",
@@ -295,7 +307,13 @@
     "Kat7taj pile AA"
    ],
    "why": "Ar5es souris bla khit f la liste, khfifa w sri3a l FPS.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/Sanstitre-1_e3838333-2e26-43c6-a1b7-bae334f7c42d.png?v=1765232834&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/Sanstitre-1_e3838333-2e26-43c6-a1b7-bae334f7c42d.png?v=1765232834&width=800",
+   "pick_if": [
+    "Bghiti bla khit khfifa l FPS",
+    "Ma bghitich tcharji: pile AA"
+   ],
+   "battery": "Pile AA",
+   "brand": "Razer"
   },
   "dav3": {
    "name": "Razer DeathAdder V3",
@@ -443,7 +461,14 @@
    ],
    "why": "L icône dyal les joueurs pro f l3alam.",
    "badge": "Pro",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/5099206104556.png?v=1759759857&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/5099206104556.png?v=1759759857&width=800",
+   "pick_if": [
+    "Bghiti ahsan souris FPS dyal Logitech",
+    "Batterie twila (~95 h)"
+   ],
+   "battery": "Katcharji (~95 h)",
+   "brand": "Logitech",
+   "bat_h": 95
   },
   "dav4p": {
    "name": "Razer DeathAdder V4 Pro",
@@ -517,7 +542,13 @@
     "Ghir l droitiers"
    ],
    "why": "Akhir w a9wa souris dyal Razer.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/RazerDeathadderv4Pro_Noir.png?v=1759501303&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/RazerDeathadderv4Pro_Noir.png?v=1759501303&width=800",
+   "pick_if": [
+    "Bghiti a9wa souris f la liste",
+    "Katl3ab compétition"
+   ],
+   "battery": "Katcharji",
+   "brand": "Razer"
   },
   "hmini": {
    "name": "Razer Huntsman Mini",
@@ -1010,7 +1041,14 @@
    ],
    "why": "Bla khit, khfifa w fiha 3 modes, b prix dyal souris b lkhit.",
    "badge": "Ar5es bla khit",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/ATTACKSHARKR1_e50672b5-46ac-44d4-9c72-bbefb9bb8657.png?v=1742301355&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/ATTACKSHARKR1_e50672b5-46ac-44d4-9c72-bbefb9bb8657.png?v=1742301355&width=800",
+   "pick_if": [
+    "Katl3ab FPS w bghiti souris khfifa",
+    "Bghiti bla khit b a9al prix"
+   ],
+   "battery": "Katcharji (~65 h)",
+   "brand": "Attack Shark (chinoise)",
+   "bat_h": 65
   },
   "g305": {
    "name": "Logitech G305 Lightspeed",
@@ -1139,7 +1177,14 @@
     "Bla RGB"
    ],
    "why": "L souris bla khit li kolchi kay3refha: s7i7a, w pile wa7da katdom chhour.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechG305LightspeedWirelessGamingMouse_Noir.png?v=1626979141&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechG305LightspeedWirelessGamingMouse_Noir.png?v=1626979141&width=800",
+   "pick_if": [
+    "Bghiti marque m3roufa li katdom",
+    "Ma bghitich tcharji: pile katdom chhour"
+   ],
+   "battery": "Pile AA (~250 h)",
+   "brand": "Logitech",
+   "bat_h": 250
   },
   "g502h": {
    "name": "Logitech G502 Hero",
@@ -1267,7 +1312,13 @@
     "B lkhit"
    ],
    "why": "L classique dyal Logitech: bzaf dyal les boutons w poids t9der tbedlhom.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechG502HeroRGB_ce56b2b7-a6a8-43d8-b6b8-ac5a27f455f8.png?v=1634473907&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechG502HeroRGB_ce56b2b7-a6a8-43d8-b6b8-ac5a27f455f8.png?v=1634473907&width=800",
+   "pick_if": [
+    "Katl3ab MMO/MOBA wla katdir montage",
+    "Bghiti bzaf dyal les boutons"
+   ],
+   "battery": "B lkhit",
+   "brand": "Logitech"
   },
   "sl1": {
    "name": "Logitech G Pro X Superlight",
@@ -1330,7 +1381,14 @@
    ],
    "why": "L souris li rb7o biha les pros bzaf dyal les tournois. Daba b 999 DH.",
    "badge": "Légende",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechGWirelessGamingProXSuperlight_Noir.png?v=1762266048&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/LogitechGWirelessGamingProXSuperlight_Noir.png?v=1762266048&width=800",
+   "pick_if": [
+    "Katl3ab FPS b jdiya",
+    "Bghiti souris dyal les pros b a9al prix"
+   ],
+   "battery": "Katcharji (~70 h)",
+   "brand": "Logitech",
+   "bat_h": 70
   },
   "dav3hs": {
    "name": "Razer DeathAdder V3 HyperSpeed",
@@ -1422,7 +1480,13 @@
     "Bla RGB"
    ],
    "why": "DeathAdder bla khit w khfifa bzaf, b a9el men 1200 DH.",
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/rzs1.png?v=1726910464&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/rzs1.png?v=1726910464&width=800",
+   "pick_if": [
+    "Katl3ab FPS w 3andek yed kbira",
+    "Bghiti bla khit w khfifa bzaf"
+   ],
+   "battery": "Katcharji",
+   "brand": "Razer"
   },
   "gm300": {
    "name": "MSI Forge GM300",
