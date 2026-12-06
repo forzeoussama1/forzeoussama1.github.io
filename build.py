@@ -60,7 +60,7 @@ h2.sec{font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 6px}
 .tile{scroll-snap-align:start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
 .tile:hover{border-color:var(--accent);transform:translateY(-2px)}
 .tile .ph{background:#fff;border-radius:12px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
-.tile .ph img{width:86%;height:86%;object-fit:contain}
+.tile .ph img{width:100%;height:100%;object-fit:contain;padding:6%}
 .tile .t{font-size:13px;font-weight:700;color:var(--accent)}
 .tile .n{font-size:15px;font-weight:700;line-height:1.25}
 .tile .p{font-size:18px;font-weight:900}
@@ -69,7 +69,7 @@ h2.sec{font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 6px}
 .card.best{border-color:rgba(126,231,135,.55);box-shadow:0 0 0 1px rgba(126,231,135,.25),0 18px 40px -20px rgba(126,231,135,.35)}
 .info{display:grid;gap:14px;align-content:start}
 .photo{position:relative;background:#fff;border-radius:14px;aspect-ratio:16/11;display:grid;place-items:center;overflow:hidden}
-.photo img{width:78%;height:86%;object-fit:contain}
+.photo img{width:100%;height:100%;object-fit:contain;padding:4%}
 .badge{position:absolute;top:10px;left:10px;font-size:13px;font-weight:800;color:var(--ink);background:var(--accent);border-radius:999px;padding:5px 11px}
 .badge.alt{background:#58a6ff}
 .tier{display:flex;align-items:center;gap:9px;margin:0;font-weight:800;color:var(--accent);font-size:15px}
@@ -136,6 +136,7 @@ def head(title, desc=None, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(title)}</title>
 {meta}{extra}<meta name="theme-color" content="#0b0e14">
+<meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">"""
 
