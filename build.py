@@ -1,7 +1,8 @@
-"""Builds index.html, confidentialite.html, 404.html and sitemap.xml from data/mice.json.
+"""Builds the Setup Motafar site from data/site.json.
 
 Run:  python3 build.py
-Edit prices, shops, picks, photos or text in data/mice.json, then run this again.
+Pages: index.html (souris), setup.html (setup kamel), confidentialite.html, 404.html, sitemap.xml.
+Prices and shops live in data/site.json; scripts/update_prices.py refreshes them every day.
 """
 import json
 import html
@@ -9,318 +10,549 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE_URL = "https://forzeoussama1.github.io/"
-d = json.loads((ROOT / "data" / "mice.json").read_text(encoding="utf-8"))
+d = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
+P = d["products"]
 e = html.escape
 IG = d["instagram"]
 C = d["creator"]
+IG_URL = f"https://www.instagram.com/{IG}/"
+DM_URL = f"https://ig.me/m/{IG}"
 
 
 def dh(n):
-    return f"{n} DH"
+    return f"{n:,}".replace(",", " ") + " DH"
 
 
-BASE_CSS = """
-:root{--bg:#0b0e14;--bg2:#10151d;--card:#151b24;--card2:#1b2330;--line:#263040;--text:#f2f5f8;--muted:#9fadbd;--accent:#7ee787;--accent2:#3fb950;--ink:#06110a;--warn:#f0883e}
+def best(p):
+    return P[p]["offers"][0]["price"]
+
+
+ICON = {
+    "wire": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-10 0zM12 16v6"/></svg>',
+    "wireless": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1.2"/></svg>',
+    "dpi": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg>',
+    "weight": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l2 12H4z"/><circle cx="12" cy="5" r="2.5"/></svg>',
+    "star": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
+    "yt": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8z"/><path d="M10 15l5-3-5-3z" fill="currentColor" stroke="none"/></svg>',
+    "ig": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    "up": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>',
+    "cmp": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M17 4v16M3 8l4-4 4 4M13 16l4 4 4-4"/></svg>',
+}
+
+CSS = """
+@font-face{font-family:"Brand";src:url(assets/fonts/InterDisplay-Black.woff) format("woff");font-weight:900;font-display:swap}
+@font-face{font-family:"Brand";src:url(assets/fonts/InterDisplay-BlackItalic.woff) format("woff");font-weight:900;font-style:italic;font-display:swap}
+:root{--bg:#0a0b0d;--bg2:#111317;--card:#16181d;--card2:#1d2027;--line:#2a2e37;--text:#f5f5f2;--muted:#a3a7b0;--y:#ffd400;--y2:#ffe766;--ink:#111;--ok:#3fb950;--warn:#ff8a3d;--w:1280px}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;color:var(--text);font:16.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);
+ background-image:radial-gradient(1200px 600px at 50% -200px,rgba(255,212,0,.13),transparent 70%),radial-gradient(900px 500px at 100% 30%,rgba(255,212,0,.05),transparent 70%),radial-gradient(900px 500px at 0% 60%,rgba(255,212,0,.04),transparent 70%),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+ background-size:auto,auto,auto,40px 40px,40px 40px;background-attachment:scroll}
 a{color:inherit}
 img{max-width:100%;display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-"""
-
-CSS = BASE_CSS + """
-.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
-.brand{font-weight:900;letter-spacing:.08em;font-size:14px;color:var(--ink);background:var(--accent);padding:6px 11px;border-radius:7px;text-decoration:none}
-.toplink{font-size:15px;font-weight:600;color:var(--muted);text-decoration:none;padding:10px 4px}
-.toplink:hover{color:var(--text)}
-.hero{position:relative;padding:26px 0 34px;display:grid;gap:26px}
-.hero::before{content:"";position:absolute;inset:-40px -18px auto;height:420px;background:radial-gradient(600px 260px at 15% 20%,rgba(126,231,135,.16),transparent 70%),radial-gradient(500px 240px at 90% 10%,rgba(88,166,255,.10),transparent 70%);z-index:-1;pointer-events:none}
-.kicker{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;color:var(--accent);background:rgba(126,231,135,.1);border:1px solid rgba(126,231,135,.25);padding:5px 11px;border-radius:999px;margin:0}
-h1{font-size:clamp(32px,6.5vw,58px);line-height:1.05;letter-spacing:-.02em;margin:16px 0 14px;font-weight:900}
-h1 em{font-style:normal;color:var(--accent)}
-.lead{color:var(--muted);font-size:clamp(17px,2.2vw,20px);margin:0 0 18px;max-width:36em}
+svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.brandfont,h1,h2,.price strong,.tile .p,.total{font-family:"Brand",system-ui,sans-serif;font-weight:900}
+/* top bar */
+.bar{position:sticky;top:0;z-index:30;background:rgba(10,11,13,.82);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.logo{font-family:"Brand",sans-serif;font-weight:900;letter-spacing:.06em;font-size:14px;color:var(--ink);background:var(--y);padding:7px 11px;border-radius:8px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav a,.nav span{font-size:14.5px;font-weight:700;text-decoration:none;padding:8px 10px;border-radius:8px;white-space:nowrap;color:var(--muted)}
+.nav a:hover{color:var(--text);background:var(--card)}
+.nav a[aria-current]{color:var(--text)}
+.nav span small{font-size:10px;font-weight:800;color:var(--ink);background:var(--y);border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:2px}
+.follow{display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:14px;color:var(--ink);background:var(--y);border-radius:999px;padding:9px 14px;text-decoration:none;white-space:nowrap}
+.follow:hover{background:var(--y2)}
+@media (max-width:640px){.nav{display:none}.bar .wrap{justify-content:space-between}}
+/* chips bar */
+.chipsbar{position:sticky;top:60px;z-index:20;background:rgba(10,11,13,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.chipsbar .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px;align-items:center}
+.chip{flex:0 0 auto;font-size:13.5px;font-weight:800;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 13px;min-height:40px;display:inline-flex;align-items:center;gap:6px;background:var(--card);color:var(--text);cursor:pointer;font-family:inherit}
+.chip:hover{border-color:var(--y)}
+.chip[aria-pressed="true"]{background:var(--y);color:var(--ink);border-color:var(--y)}
+.sep{width:1px;height:24px;background:var(--line);flex:0 0 auto;margin:0 4px}
+/* hero */
+.hero{display:grid;gap:28px;padding:40px 0 30px;align-items:center}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;font-weight:800;color:var(--y);background:rgba(255,212,0,.08);border:1px solid rgba(255,212,0,.3);padding:6px 12px;border-radius:999px;margin:0}
+h1{font-size:clamp(36px,6.2vw,72px);line-height:1;letter-spacing:-.025em;margin:18px 0 16px}
+h1 em{font-style:italic;color:var(--y)}
+.lead{color:var(--muted);font-size:clamp(17px,1.8vw,20px);margin:0 0 20px;max-width:34em}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.facts li{font-size:14px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
-.facts b{color:var(--accent)}
-.creator{display:flex;gap:16px;align-items:center;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:18px;align-self:start}
-.creator img{width:72px;height:72px;border-radius:50%;border:3px solid var(--accent);object-fit:cover;flex:0 0 auto}
+.facts li{font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px}
+.facts b{color:var(--y);font-family:"Brand",sans-serif;font-weight:900;font-size:16px;margin-right:3px}
+.side{position:relative;display:grid;gap:14px}
+.collage{position:relative;height:220px;border-radius:24px;background:radial-gradient(circle at 50% 55%,var(--y) 0,var(--y) 38%,rgba(255,212,0,.15) 39%,transparent 62%);overflow:hidden}
+.collage img{position:absolute;width:44%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+.collage .a{left:4%;top:18%;transform:rotate(-14deg)}
+.collage .b{left:30%;top:6%;width:48%;transform:rotate(6deg);z-index:2}
+.collage .c{right:2%;top:24%;transform:rotate(16deg)}
+.collage .pricebadge{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;background:var(--ink);color:var(--y);font-family:"Brand",sans-serif;font-weight:900;font-size:18px;padding:8px 16px;border-radius:999px;white-space:nowrap;border:2px solid var(--y)}
+.creator{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.creator img{width:60px;height:60px;border-radius:50%;border:3px solid var(--y);object-fit:cover}
 .creator p{margin:0}
-.creator .who{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
-.creator .name{font-size:20px;font-weight:800}
-.creator .stats{font-size:14px;color:var(--muted)}
+.creator .who{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+.creator .name{font-family:"Brand",sans-serif;font-weight:900;font-size:19px}
+.creator .stats{font-size:13.5px;color:var(--muted)}
 .creator .stats b{color:var(--text)}
-.creator .links{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
-.pill{font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 11px;background:var(--bg2)}
-.pill:hover{border-color:var(--accent)}
-h2.sec{font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 6px}
-.sub{color:var(--muted);margin:0 0 18px}
-.overview{margin:0 0 40px}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
-.tile{scroll-snap-align:start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
-.tile:hover{border-color:var(--accent);transform:translateY(-2px)}
-.tile .ph{background:#fff;border-radius:12px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
-.tile .ph img{width:100%;height:100%;object-fit:contain;padding:6%}
-.tile .t{font-size:13px;font-weight:700;color:var(--accent)}
-.tile .n{font-size:15px;font-weight:700;line-height:1.25}
-.tile .p{font-size:18px;font-weight:900}
-.grid{display:grid;gap:18px;margin:0 0 44px}
-.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;scroll-margin-top:20px;display:grid;gap:14px}
-.card.best{border-color:rgba(126,231,135,.55);box-shadow:0 0 0 1px rgba(126,231,135,.25),0 18px 40px -20px rgba(126,231,135,.35)}
-.info{display:grid;gap:14px;align-content:start}
-.photo{position:relative;background:#fff;border-radius:14px;aspect-ratio:16/11;display:grid;place-items:center;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:contain;padding:4%}
-.badge{position:absolute;top:10px;left:10px;font-size:13px;font-weight:800;color:var(--ink);background:var(--accent);border-radius:999px;padding:5px 11px}
-.badge.alt{background:#58a6ff}
-.tier{display:flex;align-items:center;gap:9px;margin:0;font-weight:800;color:var(--accent);font-size:15px}
-.num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--ink);font-size:14px}
-.card h3{font-size:25px;line-height:1.15;margin:6px 0 4px;letter-spacing:-.01em}
-.price{margin:0;color:var(--muted)}
-.price strong{color:var(--text);font-size:30px;font-weight:900}
-.for{display:inline-block;font-size:14px;font-weight:700;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:5px 10px;margin:8px 0 0}
+.creator .links{margin-left:auto;display:flex;gap:6px}
+.iconbtn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;font-size:19px}
+.iconbtn:hover{border-color:var(--y);color:var(--y)}
+@media (min-width:600px){.collage{height:280px}}@media (min-width:980px){.hero{grid-template-columns:1.25fr 1fr;padding:56px 0 40px}.collage{height:330px}}
+/* sections */
+section{margin:0 0 56px}
+h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;margin:0 0 6px;line-height:1.1}
+h2 em{font-style:italic;color:var(--y)}
+.sub{color:var(--muted);margin:0 0 20px}
+/* overview */
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(148px,1fr);gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.tile{scroll-snap-align:start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:5px;transition:border-color .2s,transform .2s}
+.tile:hover{border-color:var(--y);transform:translateY(-3px)}
+.tile .ph{background:#fff;border-radius:11px;aspect-ratio:1;overflow:hidden}
+.tile .ph img{width:100%;height:100%;object-fit:contain;padding:7%}
+.tile .t{font-size:12.5px;font-weight:800;color:var(--y)}
+.tile .n{font-size:14px;font-weight:700;line-height:1.25}
+.tile .p{font-size:19px;margin-top:auto}
+@media (min-width:1200px){.strip{grid-auto-flow:row;grid-template-columns:repeat(8,1fr);overflow:visible}}
+/* cards */
+.grid{display:grid;gap:18px}
+@media (min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1200px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.card:hover{border-color:#3a3f4a;transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,0,0,.8)}
+.card.best{border-color:rgba(255,212,0,.6);box-shadow:0 0 0 1px rgba(255,212,0,.25),0 20px 50px -30px rgba(255,212,0,.45)}
+.card[hidden],.tile[hidden]{display:none}
+.photo{position:relative;background:#fff;border-radius:14px;aspect-ratio:4/3;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:contain;padding:6%;transition:transform .35s}
+.card:hover .photo img{transform:scale(1.04)}
+.tag{position:absolute;top:10px;right:10px;background:var(--y);color:var(--ink);font-family:"Brand",sans-serif;font-weight:900;font-size:19px;padding:5px 11px 5px 15px;border-radius:6px 10px 10px 6px;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%)}
+.badge{position:absolute;top:10px;left:10px;display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:800;color:#fff;background:#111;border:1px solid #333;border-radius:999px;padding:5px 10px}
+.badge svg{color:var(--y)}
+.tier{display:flex;align-items:center;gap:8px;margin:0;font-weight:800;color:var(--y);font-size:14px}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--y);color:var(--ink);font-size:12.5px}
+.card h3{font-size:21px;line-height:1.15;margin:4px 0 0;letter-spacing:-.01em}
+.for{font-size:13.5px;font-weight:700;color:var(--muted);margin:2px 0 0}
+.for b{color:var(--text)}
 .specs{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
-.specs li{font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--muted)}
-.pc{display:grid;gap:4px;margin:0;padding:0;list-style:none;font-size:15px}
-.pc li{padding-left:24px;position:relative}
+.specs li{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--bg2)}
+.specs svg{color:var(--y);font-size:15px}
+.pc{display:grid;gap:3px;margin:0;padding:0;list-style:none;font-size:14.5px}
+.pc li{padding-left:20px;position:relative}
 .pc li::before{position:absolute;left:0;top:0;font-weight:900}
-.pc .pro::before{content:"+";color:var(--accent)}
+.pc .pro::before{content:"+";color:var(--ok)}
 .pc .con::before{content:"−";color:var(--warn)}
-.why{margin:0;color:var(--text)}
-.stock{font-size:13px;color:var(--muted);margin:0;display:flex;align-items:center;gap:7px}
-.stock::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 3px rgba(63,185,80,.2)}
-.shops{display:grid;gap:8px}
-.shop{display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:10px 14px;border-radius:12px;text-decoration:none;background:var(--card2);border:1px solid var(--line);font-weight:700}
-.shop:hover{border-color:var(--accent)}
-.shop:first-child{background:var(--accent);color:var(--ink);border-color:var(--accent)}
-.shop:first-child small{color:var(--ink)}
-.shop small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
-.backup{font-size:14px;color:var(--muted);margin:0}
-.how{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px;margin:0 0 44px}
-.steps{display:grid;gap:14px;margin:0;padding:0;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 58px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--ink);font-weight:900;display:grid;place-items:center}
+.why{margin:0;font-size:14.5px;color:#d9dbe0}
+.bottom{margin-top:auto;display:grid;gap:8px}
+.stock{font-size:12.5px;color:var(--muted);margin:0;display:flex;align-items:center;gap:7px}
+.stock::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(63,185,80,.2)}
+.drop{font-size:12px;font-weight:800;color:var(--ink);background:var(--ok);border-radius:5px;padding:1px 6px;margin-left:4px}
+.shop{display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:9px 13px;border-radius:12px;text-decoration:none;background:var(--card2);border:1px solid var(--line);font-weight:800;transition:background .2s,border-color .2s}
+.shop:hover{border-color:var(--y)}
+.shop.main{background:var(--y);color:var(--ink);border-color:var(--y)}
+.shop.main:hover{background:var(--y2)}
+.shop small{display:block;font-size:11.5px;font-weight:700;opacity:.75}
+details.more summary{list-style:none;cursor:pointer;font-size:13.5px;font-weight:800;color:var(--muted);padding:6px 2px;display:flex;justify-content:space-between}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";color:var(--y)}
+details.more[open] summary::after{content:"−"}
+details.more .shop{margin-top:8px}
+.backup{font-size:13px;color:var(--muted);margin:0}
+.cmpbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:13.5px;font-weight:800;color:var(--text);background:transparent;border:1px dashed var(--line);border-radius:10px;padding:8px;cursor:pointer;min-height:40px}
+.cmpbtn[aria-pressed="true"]{border-style:solid;border-color:var(--y);color:var(--y)}
+.empty{display:none;color:var(--muted);padding:20px;border:1px dashed var(--line);border-radius:16px;text-align:center}
+/* compare bar + dialog */
+.cmpbar{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:40;display:flex;gap:10px;align-items:center;background:#111;border:1px solid var(--y);border-radius:999px;padding:8px 8px 8px 18px;box-shadow:0 18px 50px rgba(0,0,0,.6);transition:transform .25s,visibility .25s;visibility:hidden;font-weight:800;font-size:14px;max-width:calc(100% - 24px)}
+.cmpbar.on{transform:translate(-50%,0);visibility:visible}
+.cmpbar button{font:inherit;font-weight:800;border:0;border-radius:999px;padding:10px 16px;cursor:pointer}
+.cmpbar .go{background:var(--y);color:var(--ink)}
+.cmpbar .go:disabled{opacity:.45;cursor:default}
+.cmpbar .x{background:var(--card2);color:var(--text)}
+dialog{width:min(900px,calc(100% - 24px));max-height:calc(100% - 24px);border:1px solid var(--line);border-radius:20px;background:var(--bg2);color:var(--text);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg2)}
+.dlg-h h3{margin:0;font-family:"Brand",sans-serif;font-weight:900;font-size:22px}
+.dlg-h button{font:inherit;font-weight:800;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}
+.cmpt{width:100%;border-collapse:collapse;font-size:14.5px}
+.cmpt th,.cmpt td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;width:42%}
+.cmpt th{width:16%;color:var(--muted);font-weight:700;font-size:13px}
+.cmpt img{background:#fff;border-radius:10px;width:100%;max-width:200px;aspect-ratio:1;object-fit:contain;padding:6%}
+.cmpt .pr{font-family:"Brand",sans-serif;font-weight:900;font-size:22px;color:var(--y)}
+/* setups */
+.setup{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;gap:16px}
+.setup-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px}
+.setup-h h3{margin:0;font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(24px,3vw,32px)}
+.setup-h p{margin:2px 0 0;color:var(--muted)}
+.total{font-size:clamp(26px,3vw,36px);color:var(--y);white-space:nowrap}
+.total small{display:block;font-family:system-ui,sans-serif;font-weight:700;font-size:12px;color:var(--muted);text-align:right}
+.items{display:grid;gap:10px}
+@media (min-width:760px){.items{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1150px){.items{grid-template-columns:repeat(var(--n),1fr)}}
+.item{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:10px}
+@media (min-width:1150px){.item{grid-template-columns:1fr;align-content:start}}
+.item .ph{background:#fff;border-radius:11px;aspect-ratio:1;overflow:hidden}
+.item .ph img{width:100%;height:100%;object-fit:contain;padding:7%}
+.item .k{font-size:12px;font-weight:800;color:var(--y);text-transform:uppercase;letter-spacing:.06em}
+.item .n{font-weight:800;line-height:1.25;margin:2px 0 6px}
+.item .shop{min-height:42px;padding:7px 11px;font-size:14px}
+/* how, vote, soon */
+.how{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:22px}
+.steps{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 14px 14px 58px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:9px;background:var(--y);color:var(--ink);font-family:"Brand",sans-serif;font-weight:900;display:grid;place-items:center}
 .steps b{display:block;margin-bottom:2px}
-.steps span{color:var(--muted);font-size:15px}
-.reel{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:0 0 44px}
-.next{display:grid;gap:12px;margin:0 0 44px}
-.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.soon div{border:1px dashed var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;gap:12px;font-weight:700}
+.steps span{color:var(--muted);font-size:14.5px}
+.vote{display:grid;gap:14px;background:linear-gradient(135deg,rgba(255,212,0,.12),rgba(255,212,0,.02));border:1px solid rgba(255,212,0,.35);border-radius:22px;padding:22px}
+.vote .opts{display:flex;flex-wrap:wrap;gap:10px}
+.vote a{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.vote a:hover{border-color:var(--y)}
+.vote a b{font-size:11.5px;color:var(--ink);background:var(--y);border-radius:5px;padding:2px 6px}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 14px}
+.soon div{border:1px dashed var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;gap:12px;font-weight:800}
 .soon span{font-size:28px}
-.soon em{margin-left:auto;font-style:normal;font-size:12px;font-weight:800;color:var(--ink);background:var(--accent);border-radius:6px;padding:2px 8px}
-.cta{display:flex;justify-content:center;align-items:center;text-align:center;gap:10px;padding:14px 18px;min-height:54px;border-radius:14px;font-weight:800;text-decoration:none;background:var(--text);color:var(--bg);font-size:17px}
-.cta:hover{background:#fff}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:22px 0 44px}
-footer p{margin:0 0 8px}
-a:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media (min-width:760px){
- .grid{grid-template-columns:1fr 1fr}
- .card{padding:18px}
- .card:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:1fr 1fr;align-items:start}
- .card:last-child:nth-child(odd) .photo{aspect-ratio:1;position:sticky;top:18px}
- .steps{grid-template-columns:repeat(2,1fr)}
-}
-@media (min-width:980px){
- .hero{grid-template-columns:1.5fr 1fr;align-items:center;padding:40px 0 50px}
- .strip{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible}
- .steps{grid-template-columns:repeat(4,1fr)}
-}
+.soon em{margin-left:auto;font-style:normal;font-size:12px;font-weight:800;color:var(--ink);background:var(--y);border-radius:6px;padding:2px 8px}
+.cta{display:flex;justify-content:center;align-items:center;text-align:center;gap:10px;padding:15px 18px;min-height:56px;border-radius:16px;font-weight:900;text-decoration:none;background:var(--y);color:var(--ink);font-size:17px}
+.cta:hover{background:var(--y2)}
+/* footer */
+footer{border-top:1px solid var(--line);background:rgba(0,0,0,.35);padding:34px 0 40px;color:var(--muted);font-size:14px}
+.fgrid{display:grid;gap:24px}
+@media (min-width:800px){.fgrid{grid-template-columns:2fr 1fr 1fr}}
+footer h4{color:var(--text);margin:0 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--y)}
+footer .social{display:flex;gap:8px;margin-top:12px}
+.fine{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+/* back to top */
+.totop{position:fixed;right:16px;bottom:16px;z-index:35;width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--y);display:grid;place-items:center;font-size:20px;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s,transform .2s;cursor:pointer}
+.totop.on{opacity:1;pointer-events:auto;transform:none}
+.cmpbar.on~.totop{bottom:84px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+"""
+
+JS = """
+(function(){
+var d=document;
+// reveal on scroll
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -40px'}):null;
+d.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+// open extra shops on wide screens
+if(matchMedia('(min-width:1200px)').matches){d.querySelectorAll('details.more').forEach(function(x){x.open=true})}
+// back to top
+var tt=d.querySelector('.totop');
+if(tt){addEventListener('scroll',function(){tt.classList.toggle('on',scrollY>900)},{passive:true});tt.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})})}
+// filters
+var fb=d.querySelectorAll('[data-filter]');
+fb.forEach(function(b){b.hidden=false});
+d.querySelectorAll('.fsep').forEach(function(s){s.hidden=false});
+function apply(f){var n=0;d.querySelectorAll('[data-tags]').forEach(function(el){var ok=f==='all'||el.dataset.tags.split(' ').indexOf(f)>-1;el.hidden=!ok;if(ok&&el.classList.contains('card'))n++});
+ var em=d.querySelector('.empty');if(em)em.style.display=n?'none':'block';}
+fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});apply(b.dataset.filter)})});
+// compare
+var data=JSON.parse((d.getElementById('cmpdata')||{}).textContent||'{}');
+var sel=[],bar=d.querySelector('.cmpbar'),dlg=d.querySelector('dialog');
+d.querySelectorAll('.cmpbtn').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){var k=b.dataset.k,i=sel.indexOf(k);
+ if(i>-1){sel.splice(i,1)}else{if(sel.length===2){var old=sel.shift();var ob=d.querySelector('.cmpbtn[data-k="'+old+'"]');if(ob)ob.setAttribute('aria-pressed','false')}sel.push(k)}
+ b.setAttribute('aria-pressed',sel.indexOf(k)>-1);upd()})});
+function upd(){if(!bar)return;bar.classList.toggle('on',sel.length>0);bar.querySelector('.cnt').textContent=sel.length===1?'Khtar souris akhra':'2 souris m5tarin';bar.querySelector('.go').disabled=sel.length<2}
+function row(l,f){return '<tr><th>'+l+'</th>'+sel.map(function(k){return '<td>'+f(data[k])+'</td>'}).join('')+'</tr>'}
+if(bar){bar.querySelector('.x').addEventListener('click',function(){sel=[];d.querySelectorAll('.cmpbtn').forEach(function(b){b.setAttribute('aria-pressed','false')});upd()});
+ bar.querySelector('.go').addEventListener('click',function(){var h='<table class="cmpt">'+row('',function(p){return '<img src="'+p.img+'" alt="" referrerpolicy="no-referrer">'})+row('Souris',function(p){return '<b>'+p.name+'</b>'})+row('Prix',function(p){return '<span class="pr">'+p.price+'</span><br><small>'+p.shop+'</small>'})+row('Budget',function(p){return p.tier})+row('Khit',function(p){return p.wireless?'Bla khit':'B lkhit'})+row('Capteur',function(p){return p.dpi+' DPI'})+row('Wazn',function(p){return p.weight||'—'})+row('Mzyana l',function(p){return p.for})+row('Mzyan',function(p){return p.pros.join('<br>')})+row('Machi mzyan',function(p){return p.cons.join('<br>')})+'</table>';
+ dlg.querySelector('.dlg-b').innerHTML=h;dlg.showModal()});
+ dlg.querySelector('.close').addEventListener('click',function(){dlg.close()});
+ dlg.addEventListener('click',function(ev){if(ev.target===dlg)dlg.close()})}
+})();
 """
 
 
-def head(title, desc=None, extra=""):
+def head(title, desc=None, extra="", noindex=False):
     meta = f'<meta name="description" content="{e(desc)}">\n' if desc else ""
+    rob = '<meta name="robots" content="noindex">\n' if noindex else ""
     return f"""<!doctype html>
 <html lang="fr-MA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(title)}</title>
-{meta}{extra}<meta name="theme-color" content="#0b0e14">
+{meta}{rob}{extra}<meta name="theme-color" content="#0a0b0d">
 <meta name="color-scheme" content="dark">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">"""
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>
+<style>{CSS}</style>
+</head>
+<body>"""
 
 
-def shop_link(o, first):
-    url = o["url"] + ("&" if "?" in o["url"] else "?") + "utm_source=setupmotafar&utm_medium=referral"
-    label = "Ar5es prix" if first else "Kayna 7ta hna"
-    return (
-        f'<a class="shop" href="{e(url)}" rel="nofollow noopener">'
-        f'<span>{e(o["shop"])}<small>{label}</small></span><strong>{dh(o["price"])}</strong></a>'
-    )
-
-
-def img(src, alt, eager=False):
-    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return f'<img src="{e(src)}" alt="{e(alt)}" width="400" height="400" {load} decoding="async" referrerpolicy="no-referrer">'
-
-
-tiles, cards = [], []
-for i, t in enumerate(d["tiers"], 1):
-    tiles.append(f"""<a class="tile" href="#t{e(t['id'])}">
-      <div class="ph">{img(t['img'], t['name'], eager=i <= 2)}</div>
-      <span class="t">{e(t['label'])}</span><span class="n">{e(t['name'])}</span><span class="p">{dh(t['from'])}</span></a>""")
-    specs = "".join(f"<li>{e(s)}</li>" for s in t["specs"])
-    pc = "".join(f'<li class="pro">{e(p)}</li>' for p in t["pros"]) + "".join(
-        f'<li class="con">{e(c)}</li>' for c in t["cons"])
-    shops = "".join(shop_link(o, j == 0) for j, o in enumerate(t["offers"]))
-    badge = ""
-    if t.get("badge"):
-        cls = "badge" if t["badge"] == "Ahsan khtiyar" else "badge alt"
-        badge = f'<span class="{cls}">{e(t["badge"])}</span>'
-    backup = ""
-    if t.get("backup"):
-        b = t["backup"]
-        bo = b["offers"][0]
-        backup = (f'<p class="backup">Khtiyar akhor ta7t {t["id"]} DH: '
-                  f'<a href="{e(bo["url"])}" rel="nofollow noopener">{e(b["name"])}</a>, men {dh(b["from"])}.</p>')
-    best = " best" if t.get("badge") == "Ahsan khtiyar" else ""
-    cards.append(f"""
-    <article class="card{best}" id="t{e(t['id'])}">
-      <div class="photo">{badge}{img(t['img'], t['name'])}</div>
-      <div class="info">
-      <div>
-        <p class="tier"><span class="num">{i}</span>{e(t['label'])}</p>
-        <h3>{e(t['name'])}</h3>
-        <p class="price">men <strong>{dh(t['from'])}</strong></p>
-        <span class="for">Mzyana l: {e(t['for'])}</span>
-      </div>
-      <ul class="specs">{specs}</ul>
-      <ul class="pc">{pc}</ul>
-      <p class="why">{e(t['why'])}</p>
-      <p class="stock">Kayna f stock f {t['stores_in_stock']} boutiques nhar {e(d['checked_label'])}</p>
-      <div class="shops">{shops}</div>
-      {backup}
-      </div>
-    </article>""")
-
-coming = "".join(
-    f'<div><span aria-hidden="true">{c["emoji"]}</span>{e(c["name"])}<em>9rib</em></div>' for c in d["coming"])
-lo, hi = d["tiers"][0]["from"], d["tiers"][-1]["from"]
-title = "Ahsan souris gaming l kol budget f lMaghrib (2026) | Setup Motafar"
-og_title = "Ahsan souris gaming l kol budget f lMaghrib"
-desc = f"Men {lo} 7tal {hi} DH: ahsan souris gaming l kol budget, b les prix li tchafo w les boutiques f lMaghrib fin kayna."
-og = f"""<link rel="canonical" href="{SITE_URL}">
+def og_tags(title, desc, path=""):
+    return f"""<link rel="canonical" href="{SITE_URL}{path}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:site_name" content="Setup Motafar">
-<meta property="og:title" content="{e(og_title)}">
+<meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{SITE_URL}">
+<meta property="og:url" content="{SITE_URL}{path}">
 <meta property="og:image" content="{SITE_URL}assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 """
+
+
+def topbar(active):
+    def link(href, label, key):
+        cur = ' aria-current="page"' if key == active else ""
+        return f'<a href="{href}"{cur}>{label}</a>'
+    return f"""<header class="bar"><div class="wrap">
+  <a class="logo" href="./">SETUP MOTAFAR</a>
+  <nav class="nav" aria-label="Menu">{link('./', 'Souris', 'souris')}{link('setup.html', 'Setup kamel', 'setup')}<span>Claviers<small>9RIB</small></span><span>Casques<small>9RIB</small></span></nav>
+  <a class="follow" href="{IG_URL}">{ICON['ig']} Tabe3</a>
+</div></header>"""
+
+
+def footer():
+    return f"""<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="./">SETUP MOTAFAR</a>
+      <p style="margin:12px 0 0;max-width:30em">Ahsan gear gaming l kol budget f lMaghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}">ForZe Oussama</a>.</p>
+      <div class="social"><a class="iconbtn" href="{e(C['youtube'])}" aria-label="YouTube">{ICON['yt']}</a><a class="iconbtn" href="{IG_URL}" aria-label="Instagram">{ICON['ig']}</a></div></div>
+    <div><h4>Pages</h4><ul><li><a href="./">Top souris</a></li><li><a href="setup.html">Setup kamel</a></li><li><a href="./#vote">Vote</a></li><li><a href="confidentialite.html">Confidentialité</a></li></ul></div>
+    <div><h4>Bientôt</h4><ul><li>Claviers gaming</li><li>Casques gaming</li><li>Chaises w écrans</li></ul></div>
+  </div>
+  <p class="fine">Akhir check dyal les prix: {e(d['checked_label'])}. Les prix kaytbedlo dghya: chouf l prix w stock f boutique 9bel ma techri. Ma kayn 7ta lien affilié. Tsawer dyal les produits men UltraPC.</p>
+</div></footer>
+<button class="totop" aria-label="Rje3 l fo9">{ICON['up']}</button>"""
+
+
+def ph(src, alt, eager=False):
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return f'<img src="{e(src)}" alt="{e(alt)}" width="400" height="400" {load} decoding="async" referrerpolicy="no-referrer">'
+
+
+def shop_a(o, cls="shop", label=None):
+    url = o["url"] + ("&" if "?" in o["url"] else "?") + "utm_source=setupmotafar&utm_medium=referral"
+    small = f"<small>{label}</small>" if label else ""
+    return (f'<a class="{cls}" href="{e(url)}" rel="nofollow noopener"><span>{e(o["shop"])}{small}</span>'
+            f'<strong>{dh(o["price"])}</strong></a>')
+
+
+def specs(p):
+    out = [f'<li>{ICON["wireless"]}Bla khit</li>' if p.get("wireless") else f'<li>{ICON["wire"]}B lkhit</li>']
+    if p.get("dpi"):
+        out.append(f'<li>{ICON["dpi"]}{int(p["dpi"]):,} DPI</li>'.replace(",", " "))
+    if p.get("weight"):
+        out.append(f'<li>{ICON["weight"]}{e(p["weight"])}</li>')
+    if p.get("extra"):
+        out.append(f'<li>{ICON["star"]}{e(p["extra"])}</li>')
+    return "".join(out)
+
+
+def tags(p):
+    t = ["wl" if p.get("wireless") else "wired"] + [u.lower().replace("é", "e") for u in p.get("uses", [])]
+    return " ".join(t)
+
+
+# ---------- index (souris) ----------
+tiers = d["tiers"]
+N = len(tiers)
+lo, hi = best(tiers[0]["product"]), best(tiers[-1]["product"])
+tiles, cards, cmp = [], [], {}
+for i, t in enumerate(tiers, 1):
+    k = t["product"]
+    p = P[k]
+    label = f"9el mn {int(t['id']):,} DH".replace(",", " ")
+    o = p["offers"]
+    tiles.append(f"""<a class="tile" href="#t{t['id']}" data-tags="{tags(p)}"><div class="ph">{ph(p['img'], p['name'], eager=i <= 3)}</div>
+      <span class="t">{label}</span><span class="n">{e(p['name'])}</span><span class="p">{dh(o[0]['price'])}</span></a>""")
+    extra_shops = o[1:3]
+    more = ""
+    if extra_shops:
+        more = (f'<details class="more"><summary>+{len(extra_shops)} boutiques</summary>'
+                + "".join(shop_a(x, label="Kayna 7ta hna") for x in extra_shops) + "</details>")
+    badge = f'<span class="badge">{ICON["star"]}{e(p["badge"])}</span>' if p.get("badge") else ""
+    backup = ""
+    if t.get("backup"):
+        b = P[t["backup"]]
+        backup = (f'<p class="backup">Khtiyar akhor {label.lower()}: <a href="{e(b["offers"][0]["url"])}" rel="nofollow noopener">'
+                  f'{e(b["name"])}</a>, men {dh(b["offers"][0]["price"])}.</p>')
+    drop = ""
+    if p.get("prev_price") and p["prev_price"] > o[0]["price"]:
+        drop = f'<span class="drop">−{p["prev_price"] - o[0]["price"]} DH</span>'
+    pc = "".join(f'<li class="pro">{e(x)}</li>' for x in p["pros"]) + "".join(f'<li class="con">{e(x)}</li>' for x in p["cons"])
+    cards.append(f"""
+    <article class="card reveal{' best' if p.get('badge') == 'Ahsan khtiyar' else ''}" id="t{t['id']}" data-tags="{tags(p)}">
+      <div class="photo">{badge}<span class="tag">{dh(o[0]['price'])}</span>{ph(p['img'], p['name'])}</div>
+      <p class="tier"><span class="num">{i}</span>{label}</p>
+      <div><h3>{e(p['name'])}</h3><p class="for">Mzyana l: <b>{e(p['for_'])}</b></p></div>
+      <ul class="specs">{specs(p)}</ul>
+      <ul class="pc">{pc}</ul>
+      <p class="why">{e(p['why'])}</p>
+      <div class="bottom">
+        <p class="stock">Kayna f stock f {p['stores_in_stock']} boutiques{drop}</p>
+        {shop_a(o[0], 'shop main', 'Ar5es prix')}
+        {more}
+        {backup}
+        <button class="cmpbtn" type="button" data-k="{k}" aria-pressed="false" hidden>{ICON['cmp']} Compari</button>
+      </div>
+    </article>""")
+    cmp[k] = {"name": p["name"], "img": p["img"], "price": dh(o[0]["price"]), "shop": o[0]["shop"], "tier": label,
+              "wireless": p.get("wireless"), "dpi": f'{int(p["dpi"]):,}'.replace(",", " "), "weight": p.get("weight"),
+              "for": p["for_"], "pros": p["pros"], "cons": p["cons"]}
+
+chips = "".join(f'<a class="chip" href="#t{t["id"]}">{int(t["id"]):,} DH</a>'.replace(",", " ") for t in tiers)
+filters = ('<span class="sep fsep" hidden></span>'
+           '<button class="chip" type="button" data-filter="all" aria-pressed="true" hidden>Kolchi</button>'
+           '<button class="chip" type="button" data-filter="wired" aria-pressed="false" hidden>' + ICON['wire'] + 'B lkhit</button>'
+           '<button class="chip" type="button" data-filter="wl" aria-pressed="false" hidden>' + ICON['wireless'] + 'Bla khit</button>'
+           '<button class="chip" type="button" data-filter="fps" aria-pressed="false" hidden>FPS</button>'
+           '<button class="chip" type="button" data-filter="mmo" aria-pressed="false" hidden>MMO</button>'
+           '<button class="chip" type="button" data-filter="debutant" aria-pressed="false" hidden>Débutant</button>')
+collage_keys = ["g102", "viper", "basv3"]
+collage = "".join(f'<img class="{c}" src="{e(P[k]["img"])}" alt="" referrerpolicy="no-referrer">' for c, k in zip("bac", collage_keys))
+vote = "".join(f'<a href="{DM_URL}">{e(v["label"])} <b>{e(v["kw"])}</b></a>' for v in d["vote"])
+coming = "".join(f'<div><span aria-hidden="true">{c["emoji"]}</span>{e(c["name"])}<em>9rib</em></div>' for c in d["coming"])
 reel = ""
 if d.get("reel_url"):
-    reel = f"""<section class="reel"><div><h2 class="sec">Chouf l video</h2><p class="sub" style="margin:0">L Reel fin chra7t kol souris.</p></div>
+    reel = f"""<section class="reveal"><h2>Chouf <em>l video</em></h2><p class="sub">L Reel fin chra7t kol souris.</p>
     <a class="cta" href="{e(d['reel_url'])}">▶ Chouf l Reel f Instagram</a></section>"""
 
-page = f"""{head(title, desc, og)}
-<style>{CSS}</style>
-</head>
-<body>
+title = "Top souris gaming l kol budget f lMaghrib (2026) | Setup Motafar"
+desc = f"Top {N} souris gaming men {lo} 7tal {hi} DH, b les prix li tchafo f {d['stores_checked']} boutique marocaine w fin kayna f stock."
+index = f"""{head(title, desc, og_tags('Ahsan souris gaming l kol budget f lMaghrib', desc))}
+{topbar('souris')}
+<div class="chipsbar"><div class="wrap">{chips}{filters}</div></div>
 <div class="wrap">
-<div class="top">
-  <a class="brand" href="./">SETUP MOTAFAR</a>
-  <a class="toplink" href="https://www.instagram.com/{e(IG)}/">@{e(IG)}</a>
-</div>
-<header class="hero">
+<section class="hero">
   <div>
     <p class="kicker">🖱️ Souris gaming · {e(d['checked_label'])}</p>
     <h1>Ahsan souris gaming <em>l kol budget</em> f lMaghrib</h1>
-    <p class="lead">5 souris, men {dh(lo)} 7tal {dh(hi)}. Kol wa7da m3a les boutiques li kayna fihom daba w b ar5es prix.</p>
-    <ul class="facts">
-      <li><b>{d['stores_checked']}</b> boutique checkina</li>
-      <li><b>5</b> budgets</li>
-      <li><b>0</b> lien sponsorisé</li>
-    </ul>
+    <p class="lead">{N} souris, men {dh(lo)} 7tal {dh(hi)}. Kol wa7da m3a les boutiques li kayna fihom daba w b ar5es prix.</p>
+    <ul class="facts"><li><b>{d['stores_checked']}</b> boutique checkina</li><li><b>{N}</b> budgets</li><li><b>0</b> lien sponsorisé</li></ul>
   </div>
-  <aside class="creator">
-    <img src="{e(C['avatar'])}" alt="{e(C['name'])}" width="72" height="72" referrerpolicy="no-referrer">
-    <div>
-      <p class="who">Khtiyar dyal</p>
-      <p class="name">{e(C['name'])} ✔</p>
-      <p class="stats"><b>{e(C['subs'])}</b> abonné f YouTube · <b>{e(C['videos'])}</b> video</p>
-      <div class="links"><a class="pill" href="{e(C['youtube'])}">YouTube</a><a class="pill" href="https://www.instagram.com/{e(IG)}/">Instagram</a></div>
-    </div>
-  </aside>
-</header>
-<main>
-  <section class="overview" aria-labelledby="ov">
-    <h2 class="sec" id="ov">Kolchi f nadra wa7da</h2>
-    <p class="sub">Clicki 3la chi souris bach tchouf tafasil w fin tcherriha.</p>
-    <nav class="strip" aria-label="Budgets">{''.join(tiles)}</nav>
-  </section>
-  <h2 class="sec">Les 5 souris</h2>
-  <p class="sub">L boutiques li kanti9 fihom kaybanou lowla, ila ma kanch chi wa7d ar5es menhom.</p>
-  <div class="grid">{''.join(cards)}
+  <div class="side">
+    <div class="collage" aria-hidden="true">{collage}<span class="pricebadge">men {dh(lo)}</span></div>
+    <aside class="creator">
+      <img src="{e(C['avatar'])}" alt="{e(C['name'])}" width="60" height="60" referrerpolicy="no-referrer">
+      <div><p class="who">Khtiyar dyal</p><p class="name">{e(C['name'])} ✔</p><p class="stats"><b>{e(C['subs'])}</b> abonné f YouTube · <b>{e(C['videos'])}</b> video</p></div>
+      <div class="links"><a class="iconbtn" href="{e(C['youtube'])}" aria-label="YouTube">{ICON['yt']}</a><a class="iconbtn" href="{IG_URL}" aria-label="Instagram">{ICON['ig']}</a></div>
+    </aside>
   </div>
-  {reel}
-  <section class="how" aria-labelledby="how">
-    <h2 class="sec" id="how">Kifach kankhtaro</h2>
-    <p class="sub">Bla blabla, ghir l ar9am.</p>
-    <ol class="steps">
-      <li><b>{d['stores_checked']} boutique marocaine</b><span>Kan9raw les prix dyal kol boutique online f lMaghrib.</span></li>
-      <li><b>Ghir li kayna f stock</b><span>Ila souris ma kaynach, ma katbanch.</span></li>
-      <li><b>Ar5es prix lowel</b><span>W ila tsawaw, l boutiques li kanti9 fihom homa lowlin.</span></li>
-      <li><b>7ta wa7d ma khalasna</b><span>Ma kayn 7ta lien affilié w 7ta boutique sponsorisée.</span></li>
-    </ol>
-  </section>
-  <section class="next" aria-labelledby="next">
-    <h2 class="sec" id="next">Chno jay</h2>
-    <div class="soon">{coming}</div>
-    <a class="cta" href="https://www.instagram.com/{e(IG)}/">Tabe3 @{e(IG)} bach matfoutekch la liste jaya →</a>
-  </section>
-</main>
-<footer>
-  <p>Les prix jaw men les sites dyal les boutiques nhar {e(d['checked_label'])} w kaytbedlo dghya: chouf l prix w stock f boutique 9bel ma techri. Tsawer dyal les produits men UltraPC.</p>
-  <p><a href="confidentialite.html">Confidentialité</a> · Setup Motafar dyal <a href="https://www.instagram.com/{e(IG)}/">@{e(IG)}</a></p>
-</footer>
+</section>
+<section class="reveal" aria-labelledby="ov">
+  <h2 id="ov">Liste dial <em>les souris</em></h2>
+  <p class="sub">Clicki 3la chi souris bach tchouf tafasil w fin tcherriha.</p>
+  <nav class="strip" aria-label="Liste dial les souris">{''.join(tiles)}</nav>
+</section>
+<section aria-labelledby="top">
+  <h2 id="top">Top {N} <em>Souris</em></h2>
+  <p class="sub">Clicki 3la «Compari» f 2 souris bach tchouf l far9 binathom.</p>
+  <div class="grid">{''.join(cards)}</div>
+  <p class="empty">Ma kayna 7ta souris b had l filtre.</p>
+</section>
+{reel}
+<section class="reveal"><a class="cta" href="setup.html" style="background:var(--card);color:var(--text);border:1px solid var(--y)">🖥️ Bghiti setup kamel? Chouf les setups b 1000, 2000 w 5000 DH →</a></section>
+<section class="how reveal" aria-labelledby="how">
+  <h2 id="how">Kifach <em>kankhtaro</em></h2>
+  <p class="sub">Bla blabla, ghir l ar9am.</p>
+  <ol class="steps">
+    <li><b>{d['stores_checked']} boutique marocaine</b><span>Kan9raw les prix dyal kol boutique online f lMaghrib.</span></li>
+    <li><b>Ghir li kayna f stock</b><span>Ila souris ma kaynach, ma katbanch.</span></li>
+    <li><b>Ar5es prix lowel</b><span>W ila tsawaw, l boutiques li kanti9 fihom homa lowlin.</span></li>
+    <li><b>Les prix kol nhar</b><span>Kan3awdo nchoufo les prix w stock automatiquement kol nhar.</span></li>
+  </ol>
+</section>
+<section class="vote reveal" id="vote" aria-labelledby="vt">
+  <div><h2 id="vt">Chno <em>nzidou</em> mn b3d?</h2><p class="sub" style="margin:0">Clicki, w sift lina l kelma f DM. Kanchoufo kolchi.</p></div>
+  <div class="opts">{vote}</div>
+</section>
+<section class="reveal" aria-labelledby="next">
+  <h2 id="next">Chno <em>jay</em></h2>
+  <div class="soon">{coming}</div>
+  <a class="cta" href="{IG_URL}">Tabe3 @{e(IG)} bach matfoutekch la liste jaya →</a>
+</section>
 </div>
+<div class="cmpbar" role="region" aria-label="Compari"><span class="cnt">Khtar souris akhra</span><button class="go" type="button" disabled>Compari</button><button class="x" type="button" aria-label="Annuler">✕</button></div>
+{footer()}
+<dialog aria-label="Comparaison"><div class="dlg-h"><h3>Comparaison</h3><button class="close" type="button">Sedd ✕</button></div><div class="dlg-b"></div></dialog>
+<script type="application/json" id="cmpdata">{json.dumps(cmp, ensure_ascii=False).replace('</', '<\\/')}</script>
+<script>{JS}</script>
 </body>
 </html>
 """
-(ROOT / "index.html").write_text(page, encoding="utf-8")
+(ROOT / "index.html").write_text(index, encoding="utf-8")
 
-privacy = f"""{head("Confidentialité | Setup Motafar", extra='<meta name="robots" content="noindex">' + chr(10))}
-<style>{BASE_CSS}
-.wrap{{max-width:720px;padding-top:28px;padding-bottom:48px}}
-a{{color:var(--accent)}}
-h1{{font-size:30px;margin:0 0 16px}}
-</style>
-</head>
-<body>
+# ---------- setup page ----------
+KIND = {"souris": "Souris", "clavier": "Clavier", "casque": "Casque", "tapis": "Tapis", "ecran": "Écran"}
+blocks = []
+for s in d["setups"]:
+    items = []
+    total = 0
+    for k in s["items"]:
+        p = P[k]
+        o = p["offers"][0]
+        total += o["price"]
+        items.append(f"""<div class="item"><div class="ph">{ph(p['img'], p['name'])}</div><div>
+        <span class="k">{KIND[p['cat']]}</span><p class="n">{e(p['name'])}</p>{shop_a(o, 'shop main')}</div></div>""")
+    blocks.append(f"""<section class="setup reveal" id="s{s['id']}" style="--n:{len(s['items'])}">
+      <div class="setup-h"><div><h3>{e(s['name'])}</h3><p>{e(s['tagline'])}</p></div>
+      <div class="total">{dh(total)}<small>total, ar5es prix</small></div></div>
+      <div class="items">{''.join(items)}</div></section>""")
+schips = "".join(f'<a class="chip" href="#s{s["id"]}">{e(s["name"].replace("Setup ", ""))}</a>' for s in d["setups"])
+stitle = "Setup gaming kamel b 1000, 2000 w 5000 DH f lMaghrib | Setup Motafar"
+sdesc = "Setups gaming kamlin (souris, clavier, casque, tapis, écran) b 1000, 2000 w 5000 DH, b les prix dyal les boutiques marocaines."
+setup = f"""{head(stitle, sdesc, og_tags('Setup gaming kamel l kol budget f lMaghrib', sdesc, 'setup.html'))}
+{topbar('setup')}
+<div class="chipsbar"><div class="wrap">{schips}</div></div>
 <div class="wrap">
-<p><a href="./">← Rje3 l Setup Motafar</a></p>
-<h1>Confidentialité</h1>
-<p>Had site ma fih la cookies, la statistiques, la publicité. W ma kaytlob mennek 7ta information.</p>
-<p>Site héberger 3and GitHub Pages (GitHub, Inc.). Bhal ay hébergeur, GitHub kaysajel l adresse IP dyal les visiteurs bach ykhdem service w y7mih. Ktar d les infos: <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener">la politique de confidentialité dyal GitHub</a>.</p>
-<p>Tsawer dyal les souris kaytchargaw men site dyal UltraPC, w tswira dyal ForZe Oussama men YouTube (Google). Had les sites kaychoufo l adresse IP dyalek mli kaytchargaw tsawer.</p>
-<p>Les boutons dyal les boutiques kaydiwk l les sites dyalhom. Temma, les règles de confidentialité dyalhom homa li kaytab9o.</p>
-<p>3andek chi so2al? Kteb l <a href="https://www.instagram.com/{e(IG)}/">@{e(IG)}</a> f Instagram.</p>
+<section class="hero" style="grid-template-columns:1fr">
+  <div><p class="kicker">🖥️ Setup kamel · {e(d['checked_label'])}</p>
+  <h1>Setup gaming <em>kamel</em> l kol budget</h1>
+  <p class="lead">Souris, clavier, casque w tapis (w écran f setup dyal 5000). Kolchi f stock f boutiques marocaines, b ar5es prix.</p></div>
+</section>
+{''.join(blocks)}
+<section class="reveal"><a class="cta" href="{IG_URL}">Tabe3 @{e(IG)} bach tchouf setups jdad →</a></section>
 </div>
+{footer()}
+<script>{JS}</script>
+</body>
+</html>
+"""
+(ROOT / "setup.html").write_text(setup, encoding="utf-8")
+
+privacy = f"""{head("Confidentialité | Setup Motafar", noindex=True)}
+{topbar('')}
+<div class="wrap" style="max-width:760px;padding-top:30px;padding-bottom:50px">
+<h1 style="font-size:40px">Confidentialité</h1>
+<p>Had site ma fih la cookies, la statistiques, la publicité. W ma kaytlob mennek 7ta information.</p>
+<p>Site héberger 3and GitHub Pages (GitHub, Inc.). Bhal ay hébergeur, GitHub kaysajel l adresse IP dyal les visiteurs bach ykhdem service w y7mih. Ktar d les infos: <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener" style="color:var(--y)">la politique de confidentialité dyal GitHub</a>.</p>
+<p>Tsawer dyal les produits kaytchargaw men site dyal UltraPC, w tswira dyal ForZe Oussama men YouTube (Google). Had les sites kaychoufo l adresse IP dyalek mli kaytchargaw tsawer.</p>
+<p>Les boutons dyal les boutiques w dyal Instagram kaydiwk l les sites dyalhom. Temma, les règles de confidentialité dyalhom homa li kaytab9o.</p>
+<p>3andek chi so2al? Kteb l <a href="{IG_URL}" style="color:var(--y)">@{e(IG)}</a> f Instagram.</p>
+</div>
+{footer()}
+<script>{JS}</script>
 </body>
 </html>
 """
 (ROOT / "confidentialite.html").write_text(privacy, encoding="utf-8")
 
-notfound = f"""{head("Page ma kaynach | Setup Motafar")}
-<style>{BASE_CSS}
-body{{display:grid;place-items:center;min-height:100vh;text-align:center;padding:16px}}
-a{{color:var(--accent);font-weight:700}}
-</style>
-</head>
-<body><div><h1>Had la page ma kaynach</h1><p><a href="/">Chouf ahsan souris l kol budget →</a></p></div></body>
+notfound = f"""{head("Page ma kaynach | Setup Motafar", noindex=True)}
+{topbar('')}
+<div class="wrap" style="min-height:60vh;display:grid;place-items:center;text-align:center">
+<div><h1>Had la page <em>ma kaynach</em></h1><p><a class="cta" href="/">Chouf ahsan souris l kol budget →</a></p></div></div>
+{footer()}
+</body>
 </html>
 """
 (ROOT / "404.html").write_text(notfound, encoding="utf-8")
 
-sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
+(ROOT / "sitemap.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{SITE_URL}</loc><lastmod>{d['checked']}</lastmod></url>
+  <url><loc>{SITE_URL}setup.html</loc><lastmod>{d['checked']}</lastmod></url>
 </urlset>
-"""
-(ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-print("built index.html, confidentialite.html, 404.html, sitemap.xml")
+""", encoding="utf-8")
+print("built index.html, setup.html, confidentialite.html, 404.html, sitemap.xml")
