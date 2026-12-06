@@ -12,7 +12,7 @@ for k, p in d["products"].items():
     if not src or any((out / f"{k}.{x}").exists() for x in ("jpg", "png", "webp")):
         continue
     try:
-        req = urllib.request.Request(src, headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"})
+        req = urllib.request.Request(src, headers={"User-Agent": UA, "Accept": "image/webp,image/png;q=0.9,image/jpeg;q=0.8"})
         data = urllib.request.urlopen(req, timeout=30, context=ssl.create_default_context()).read()
         if len(data) < 2000 or not (data[:3] == b"\xff\xd8\xff" or data[:4] == b"\x89PNG" or data[8:12] == b"WEBP"):
             raise ValueError("not an image")
