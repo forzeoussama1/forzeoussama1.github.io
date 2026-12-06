@@ -21,24 +21,24 @@
     "key": "gm320",
     "offers": [
      {
-      "shop": "UltraPC",
-      "price": 119,
-      "url": "https://www.ultrapc.ma/souris/12365-msi-forge-gm320-noir.html"
-     },
-     {
       "shop": "SetupGame",
       "price": 119,
       "url": "https://setupgame.ma/produit/gm320/"
      },
      {
-      "shop": "NextLevel PC",
+      "shop": "Techspace",
       "price": 119,
-      "url": "https://nextlevelpc.ma/souris-gamer/98379-msi-forge-gm320.html"
+      "url": "https://techspace.ma/products/msi-forge-gm320"
+     },
+     {
+      "shop": "Asus Store",
+      "price": 149,
+      "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir"
      }
     ],
     "from": 119
    },
-   "stores_in_stock": 4,
+   "stores_in_stock": 5,
    "offers": [
     {
      "shop": "UltraPC",
@@ -46,14 +46,14 @@
      "url": "https://www.ultrapc.ma/souris/10213-msi-forge-gm100.html"
     },
     {
-     "shop": "NextLevel PC",
-     "price": 129,
-     "url": "https://nextlevelpc.ma/souris-gamer/95001-msi-forge-gm100.html"
-    },
-    {
      "shop": "Techspace",
      "price": 129,
      "url": "https://techspace.ma/products/msi-forge-gm100"
+    },
+    {
+     "shop": "Asus Store",
+     "price": 129,
+     "url": "https://www.asus-store.ma/products/msi-forge-gm100"
     }
    ],
    "from": 129
@@ -69,7 +69,7 @@
     "85 غرام"
    ],
    "why": "المرجع: خفيفة، صحيحة، وكاينة تقريبا فكل بوتيك فالمغرب.",
-   "stores_in_stock": 19,
+   "stores_in_stock": 21,
    "offers": [
     {
      "shop": "CasaConfig",
@@ -100,7 +100,7 @@
     "شكل مريح (لليد اليمنى)"
    ],
    "why": "شكلها مريح للسيشنات الطوال، ومن ماركة كبيرة.",
-   "stores_in_stock": 15,
+   "stores_in_stock": 17,
    "offers": [
     {
      "shop": "UltraPC",
@@ -131,7 +131,7 @@
     "11 بوطون تقدر تبرمجهم"
    ],
    "why": "بزاف ديال البوطونات وروليط حرة: مزيانة للـ MMO، الشورتكات والمونتاج.",
-   "stores_in_stock": 15,
+   "stores_in_stock": 17,
    "offers": [
     {
      "shop": "NextLevel PC",
@@ -162,7 +162,7 @@
     "82 غرام"
    ],
    "why": "أرخص سوري بلا خيط فاللائحة، خفيفة وسريعة للـ FPS.",
-   "stores_in_stock": 8,
+   "stores_in_stock": 10,
    "offers": [
     {
      "shop": "UltraPC",
