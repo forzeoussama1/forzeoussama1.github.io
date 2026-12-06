@@ -56,7 +56,17 @@
      "url": "https://www.asus-store.ma/products/msi-forge-gm100"
     }
    ],
-   "from": 129
+   "from": 129,
+   "img": "https://www.ultrapc.ma/52399-large_default/msi-forge-gm100.jpg",
+   "for": "L li bda f gaming",
+   "pros": [
+    "Rkhisa bzaf",
+    "RGB w 6 boutons"
+   ],
+   "cons": [
+    "Capteur 3adi, machi l compétition"
+   ],
+   "badge": null
   },
   {
    "id": "200",
@@ -87,7 +97,17 @@
      "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/"
     }
    ],
-   "from": 190
+   "from": 190,
+   "img": "https://www.ultrapc.ma/17192-large_default/logitech-g102-lightsync-rgb-noir.jpg",
+   "for": "Kolchi, surtout FPS",
+   "pros": [
+    "Khfifa: 85 g",
+    "Capteur mzyan l had taman"
+   ],
+   "cons": [
+    "Ghir b lkhit"
+   ],
+   "badge": "Ahsan khtiyar"
   },
   {
    "id": "300",
@@ -118,7 +138,18 @@
      "url": "https://nextlevelpc.ma/souris/4633-razer-deathadder-essential-noir.html"
     }
    ],
-   "from": 249
+   "from": 249,
+   "img": "https://www.ultrapc.ma/18889-large_default/razer-deathadder-essential-noir.jpg",
+   "for": "Sessions twal, yed kbira",
+   "pros": [
+    "Chkel mri7 bzaf",
+    "Marque Razer, solide"
+   ],
+   "cons": [
+    "Ghir l droitiers",
+    "Ghir 5 boutons"
+   ],
+   "badge": null
   },
   {
    "id": "500",
@@ -149,7 +180,17 @@
      "url": "https://www.ultrapc.ma/souris/4456-razer-basilisk-v3.html"
     }
    ],
-   "from": 449
+   "from": 449,
+   "img": "https://www.ultrapc.ma/17737-large_default/razer-basilisk-v3.jpg",
+   "for": "MMO, raccourcis w montage",
+   "pros": [
+    "11 bouton t9der tprogrammihom",
+    "Molette libre"
+   ],
+   "cons": [
+    "T9ila chwiya: 101 g"
+   ],
+   "badge": null
   },
   {
    "id": "700",
@@ -180,7 +221,17 @@
      "url": "https://nextlevelpc.ma/souris-gamer/93938-razer-viper-v3-hyperspeed-noir.html"
     }
    ],
-   "from": 639
+   "from": 639,
+   "img": "https://www.ultrapc.ma/47061-large_default/razer-viper-v3-hyperspeed-noir.jpg",
+   "for": "FPS w compétition",
+   "pros": [
+    "Bla khit w khfifa: 82 g",
+    "Capteur 30K dyal les pros"
+   ],
+   "cons": [
+    "Kat7taj pile AA"
+   ],
+   "badge": "Bla khit"
   }
  ],
  "coming": [
@@ -200,5 +251,14 @@
   "techspace.ma",
   "gamerstoremaroc.com",
   "pcgeant.ma"
- ]
+ ],
+ "creator": {
+  "name": "ForZe Oussama",
+  "avatar": "https://yt3.googleusercontent.com/o9WpckAk3-oS9o41LdFhn5VkSv3B1sEnW9LzRjdfSKZCyYN6iRweDdvoCLIMrmnJLAZLAtA6YQ=s240-c-k-c0x00ffffff-no-rj",
+  "youtube": "https://www.youtube.com/@forzeoussama1",
+  "subs": "104K",
+  "videos": "384"
+ },
+ "stores_checked": 52,
+ "reel_url": ""
 }
