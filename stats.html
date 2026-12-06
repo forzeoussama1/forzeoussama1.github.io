@@ -227,6 +227,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .vote .opts button{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:800;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;min-height:48px}
 .vote .opts button:hover{border-color:var(--y)}
 .vote .opts button:disabled{opacity:.6;cursor:wait}
+.vote .opts[hidden],.vres[hidden],.quiz[hidden],.vote[hidden]{display:none}
 .bars{display:grid;gap:10px}
 .barrow{display:grid;gap:4px}
 .barrow .lab{display:flex;justify-content:space-between;font-weight:800;font-size:14.5px}
@@ -252,7 +253,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <form id="f" style="display:flex;gap:8px;margin:0 0 18px"><input id="k" type="password" placeholder="Stats key" style="flex:1;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)"><button class="follow" style="border:0">Chouf</button></form>
 <div id="o"></div></div>
 <script>
-var API="",o=document.getElementById('o'),k=document.getElementById('k');
+var API="https://setupmotafar-api.forzedude.workers.dev",o=document.getElementById('o'),k=document.getElementById('k');
 try{k.value=localStorage.getItem('sm_key')||''}catch(e){}
 function t(title,rows,a,b){return '<h3>'+title+'</h3><table class="cmpt"><tbody>'+(rows.length?rows.map(function(r){return '<tr><td>'+(r[a]||'(bla tag)')+'</td><td><b>'+r[b]+'</b></td></tr>'}).join(''):'<tr><td>Walo ba9i</td></tr>')+'</tbody></table>'}
 function go(e){if(e)e.preventDefault();try{localStorage.setItem('sm_key',k.value)}catch(x){}
