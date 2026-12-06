@@ -15,7 +15,7 @@ IG = d["instagram"]
 
 
 def dh(n):
-    return f"{n} درهم"
+    return f"{n}\u00a0DH"
 
 
 def bdi(s):
@@ -26,7 +26,7 @@ CSS = """
 :root{--bg:#0d1117;--card:#161b22;--line:#2b3440;--text:#f0f3f6;--muted:#a9b4c0;--accent:#7ee787;--accent-ink:#0d1117}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic",Tahoma,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
 a{color:inherit}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
 """
@@ -70,7 +70,7 @@ footer p{margin:0 0 8px}
 def head(title, desc=None, extra=""):
     meta = f'<meta name="description" content="{e(desc)}">\n' if desc else ""
     return f"""<!doctype html>
-<html lang="ar-MA" dir="rtl">
+<html lang="fr-MA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -96,32 +96,32 @@ for i, t in enumerate(d["tiers"], 1):
         b = t["backup"]
         bo = b["offers"][0]
         backup = (
-            f'<p class="backup">اختيار آخر مزيان تحت {t["id"]} درهم: '
-            f'<a href="{e(bo["url"])}" rel="nofollow noopener">{bdi(b["name"])}</a>، من {dh(b["from"])}.</p>'
+            f'<p class="backup">Khtiyar akhor mzyan ta7t {t["id"]} DH: '
+            f'<a href="{e(bo["url"])}" rel="nofollow noopener">{bdi(b["name"])}</a>, men {dh(b["from"])}.</p>'
         )
     cards.append(f"""
     <article class="card" id="t{e(t['id'])}">
       <p class="tier"><span class="num">{i}</span>{e(t['label'])}</p>
       <h2>{bdi(t['name'])}</h2>
-      <p class="price">من <strong>{dh(t['from'])}</strong></p>
+      <p class="price">men <strong>{dh(t['from'])}</strong></p>
       <ul class="specs">{specs}</ul>
       <p class="why">{e(t['why'])}</p>
-      <p class="stock">كاينة فالستوك ف {t['stores_in_stock']} بوتيكات نهار {e(d['checked_label'])}</p>
+      <p class="stock">Kayna f stock f {t['stores_in_stock']} boutiques nhar {e(d['checked_label'])}</p>
       <div class="shops">{shops}</div>
       {backup}
     </article>""")
 
 chips = "".join(f'<a href="#t{e(t["id"])}">{e(t["label"])}</a>' for t in d["tiers"])
 coming = "".join(
-    f'<li><span aria-hidden="true">{c["emoji"]}</span> {e(c["name"])} <em>قريب</em></li>' for c in d["coming"]
+    f'<li><span aria-hidden="true">{c["emoji"]}</span> {e(c["name"])} <em>9rib</em></li>' for c in d["coming"]
 )
 lo, hi = d["tiers"][0]["from"], d["tiers"][-1]["from"]
-title = "أحسن سوري ڭيمينڭ لكل بودجي فالمغرب (2026) | Setup Motafar"
-og_title = "أحسن سوري ڭيمينڭ لكل بودجي فالمغرب"
-desc = f"من {lo} حتى {hi} درهم: أحسن سوري ڭيمينڭ لكل بودجي، بالأثمنة اللي تشافت والبوتيكات المغربية فين كاينة."
+title = "Ahsan souris gaming l kol budget f lMaghrib (2026) | Setup Motafar"
+og_title = "Ahsan souris gaming l kol budget f lMaghrib"
+desc = f"Men {lo} 7tal {hi} DH: ahsan souris gaming l kol budget, b les prix li tchafo w les boutiques f lMaghrib fin kayna."
 og = f"""<link rel="canonical" href="{SITE_URL}">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ar_MA">
+<meta property="og:locale" content="fr_MA">
 <meta property="og:site_name" content="Setup Motafar">
 <meta property="og:title" content="{e(og_title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -140,22 +140,22 @@ page = f"""{head(title, desc, og)}
 <header>
   <span class="brand">SETUP MOTAFAR</span>
   <h1>{e(og_title)}</h1>
-  <p class="lead">سوري وحدة لكل بودجي، من {dh(lo)} حتى {dh(hi)}، مع البوتيكات اللي كاينة فيهم دابا.</p>
-  <p class="checked">الأثمنة تشافت نهار {e(d['checked_label'])}</p>
-  <nav class="chips" aria-label="البودجي">{chips}</nav>
+  <p class="lead">Souris wa7da l kol budget, men {dh(lo)} 7tal {dh(hi)}, m3a les boutiques li kayna fihom daba.</p>
+  <p class="checked">Les prix tchafo nhar {e(d['checked_label'])}</p>
+  <nav class="chips" aria-label="Budget">{chips}</nav>
 </header>
 <main>
 {''.join(cards)}
   <section class="next" aria-labelledby="next-title">
-    <h2 id="next-title">شنو جاي</h2>
+    <h2 id="next-title">Chno jay</h2>
     <ul>{coming}</ul>
-    <a class="follow" href="https://www.instagram.com/{e(IG)}/">تابع <bdi>@{e(IG)}</bdi> باش ما تفوتكش اللائحة الجاية</a>
+    <a class="follow" href="https://www.instagram.com/{e(IG)}/">Tabe3 <bdi>@{e(IG)}</bdi> bach matfoutekch la liste jaya</a>
   </section>
 </main>
 <footer>
-  <p>الأثمنة جات من السيتات ديال البوتيكات وكيتبدلو بزربة: شوف الثمن والستوك فالبوتيك قبل ما تشري.</p>
-  <p>ما كاين حتى لينك أفلييت، وحتى بوتيك ما خلصات باش تبان هنا.</p>
-  <p><a href="confidentialite.html">الخصوصية</a> · <bdi>Setup Motafar</bdi> ديال <a href="https://www.instagram.com/{e(IG)}/"><bdi>@{e(IG)}</bdi></a></p>
+  <p>Les prix jaw men les sites dyal les boutiques w kaytbedlo dghya: chouf l prix w stock f boutique 9bel ma techri.</p>
+  <p>Ma kayn 7ta lien affilié, w 7ta boutique ma khalsat bach tban hna.</p>
+  <p><a href="confidentialite.html">Confidentialité</a> · <bdi>Setup Motafar</bdi> dyal <a href="https://www.instagram.com/{e(IG)}/"><bdi>@{e(IG)}</bdi></a></p>
 </footer>
 </div>
 </body>
@@ -163,7 +163,7 @@ page = f"""{head(title, desc, og)}
 """
 (ROOT / "index.html").write_text(page, encoding="utf-8")
 
-privacy = f"""{head("الخصوصية | Setup Motafar", extra='<meta name="robots" content="noindex">' + chr(10))}
+privacy = f"""{head("Confidentialité | Setup Motafar", extra='<meta name="robots" content="noindex">' + chr(10))}
 <style>{CSS}
 .wrap{{padding-top:28px;padding-bottom:48px}}
 a{{color:var(--accent)}}
@@ -172,25 +172,25 @@ h1{{font-size:28px;margin:0 0 16px}}
 </head>
 <body>
 <div class="wrap">
-<p><a href="./">→ رجع لـ <bdi>Setup Motafar</bdi></a></p>
-<h1>الخصوصية</h1>
-<p>هاد السيت ما فيه لا كوكيز، لا أداة ديال الإحصائيات، لا إشهار. وما كيطلب منك حتى معلومة.</p>
-<p>السيت مستضاف عند <bdi>GitHub Pages</bdi> (شركة <bdi>GitHub, Inc.</bdi>). بحال أي مستضيف، <bdi>GitHub</bdi> كيسجل الـ <bdi>IP</bdi> ديال الزوار باش يخدم السيرفيس ويحميه. كثر من المعلومات: <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener">سياسة الخصوصية ديال <bdi>GitHub</bdi></a>.</p>
-<p>البوطونات ديال البوتيكات كيديوك للسيتات ديالهم. تما، القوانين ديال الخصوصية ديالهم هي اللي كتطبق.</p>
-<p>عندك سؤال؟ كتب لـ <a href="https://www.instagram.com/{e(IG)}/"><bdi>@{e(IG)}</bdi></a> فإنستاڭرام.</p>
+<p><a href="./">← Rje3 l <bdi>Setup Motafar</bdi></a></p>
+<h1>Confidentialité</h1>
+<p>Had site ma fih la cookies, la statistiques, la publicité. W ma kaytlob mennek 7ta information.</p>
+<p>Site héberger 3and GitHub Pages (GitHub, Inc.). Bhal ay hébergeur, GitHub kaysajel l adresse IP dyal les visiteurs bach ykhdem service w y7mih. Ktar d les infos: <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener">la politique de confidentialité dyal GitHub</a>.</p>
+<p>Les boutons dyal les boutiques kaydiwk l les sites dyalhom. Temma, les règles de confidentialité dyalhom homa li kaytab9o.</p>
+<p>3andek chi so2al? Kteb l <a href="https://www.instagram.com/{e(IG)}/"><bdi>@{e(IG)}</bdi></a> f Instagram.</p>
 </div>
 </body>
 </html>
 """
 (ROOT / "confidentialite.html").write_text(privacy, encoding="utf-8")
 
-notfound = f"""{head("الصفحة ما كايناش | Setup Motafar")}
+notfound = f"""{head("Page ma kaynach | Setup Motafar")}
 <style>{CSS}
 body{{display:grid;place-items:center;min-height:100vh;text-align:center;padding:16px}}
 a{{color:var(--accent);font-weight:700}}
 </style>
 </head>
-<body><div><h1>هاد الصفحة ما كايناش</h1><p><a href="/">شوف أحسن سوري لكل بودجي ←</a></p></div></body>
+<body><div><h1>Had la page ma kaynach</h1><p><a href="/">Chouf ahsan souris l kol budget →</a></p></div></body>
 </html>
 """
 (ROOT / "404.html").write_text(notfound, encoding="utf-8")
