@@ -1,0 +1,196 @@
+{
+ "site": "Setup Motafar",
+ "checked": "2026-12-06",
+ "checked_label": "6 décembre 2026",
+ "instagram": "forze.oussama",
+ "category": "souris",
+ "tiers": [
+  {
+   "id": "150",
+   "label": "Moins de 150 DH",
+   "name": "MSI Forge GM100",
+   "key": "gm100",
+   "specs": [
+    "Filaire",
+    "6 400 DPI",
+    "RGB"
+   ],
+   "why": "La vraie souris gaming la moins chère de la liste. Parfaite pour débuter.",
+   "backup": {
+    "name": "MSI Forge GM320",
+    "key": "gm320",
+    "offers": [
+     {
+      "shop": "SetupGame",
+      "price": 119,
+      "url": "https://setupgame.ma/produit/gm320/"
+     },
+     {
+      "shop": "Techspace",
+      "price": 119,
+      "url": "https://techspace.ma/products/msi-forge-gm320"
+     },
+     {
+      "shop": "Asus Store",
+      "price": 149,
+      "url": "https://www.asus-store.ma/products/msi-souris-msi-forge-gm320-noir"
+     }
+    ],
+    "from": 119
+   },
+   "stores_in_stock": 4,
+   "offers": [
+    {
+     "shop": "Asus Store",
+     "price": 129,
+     "url": "https://www.asus-store.ma/products/msi-forge-gm100"
+    },
+    {
+     "shop": "Bestmark",
+     "price": 129,
+     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html"
+    },
+    {
+     "shop": "Techspace",
+     "price": 129,
+     "url": "https://techspace.ma/products/msi-forge-gm100"
+    }
+   ],
+   "from": 129
+  },
+  {
+   "id": "200",
+   "label": "Moins de 200 DH",
+   "name": "Logitech G102 Lightsync",
+   "key": "g102",
+   "specs": [
+    "Filaire",
+    "8 000 DPI",
+    "85 g"
+   ],
+   "why": "La référence : légère, solide, et vendue presque partout au Maroc.",
+   "stores_in_stock": 19,
+   "offers": [
+    {
+     "shop": "CasaConfig",
+     "price": 190,
+     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/"
+    },
+    {
+     "shop": "Africa Gaming",
+     "price": 199,
+     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/"
+    },
+    {
+     "shop": "Asus Store",
+     "price": 199,
+     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir"
+    }
+   ],
+   "from": 190
+  },
+  {
+   "id": "300",
+   "label": "Moins de 300 DH",
+   "name": "Razer DeathAdder Essential",
+   "key": "dae",
+   "specs": [
+    "Filaire",
+    "6 400 DPI",
+    "Forme ergonomique (droitiers)"
+   ],
+   "why": "Une forme confortable pour les longues sessions, par une grande marque.",
+   "stores_in_stock": 15,
+   "offers": [
+    {
+     "shop": "Africa Gaming",
+     "price": 249,
+     "url": "https://africagaming.ma/razer-deathadder-essential-noir/"
+    },
+    {
+     "shop": "AgaGaming",
+     "price": 249,
+     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "price": 249,
+     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir"
+    }
+   ],
+   "from": 249
+  },
+  {
+   "id": "500",
+   "label": "Moins de 500 DH",
+   "name": "Razer Basilisk V3",
+   "key": "basv3",
+   "specs": [
+    "Filaire",
+    "26 000 DPI",
+    "11 boutons programmables"
+   ],
+   "why": "Plein de boutons et une molette libre : idéal pour MMO, raccourcis et montage.",
+   "stores_in_stock": 15,
+   "offers": [
+    {
+     "shop": "Techspace",
+     "price": 449,
+     "url": "https://techspace.ma/products/razer-basilisk-v3"
+    },
+    {
+     "shop": "Africa Gaming",
+     "price": 499,
+     "url": "https://africagaming.ma/razer-basilisk-v3/"
+    },
+    {
+     "shop": "AgaGaming",
+     "price": 499,
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc"
+    }
+   ],
+   "from": 449
+  },
+  {
+   "id": "700",
+   "label": "Moins de 700 DH",
+   "name": "Razer Viper V3 HyperSpeed",
+   "key": "viper",
+   "specs": [
+    "Sans fil",
+    "30 000 DPI",
+    "82 g"
+   ],
+   "why": "Le sans-fil le moins cher de la liste, léger et rapide pour les FPS.",
+   "stores_in_stock": 8,
+   "offers": [
+    {
+     "shop": "Africa Gaming",
+     "price": 639,
+     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/"
+    },
+    {
+     "shop": "Asus Store",
+     "price": 639,
+     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir"
+    },
+    {
+     "shop": "SetupGame",
+     "price": 639,
+     "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/"
+    }
+   ],
+   "from": 639
+  }
+ ],
+ "coming": [
+  {
+   "name": "Claviers gaming",
+   "emoji": "⌨️"
+  },
+  {
+   "name": "Casques gaming",
+   "emoji": "🎧"
+  }
+ ]
+}
