@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-07",
+ "changes": [
+  {
+   "product": "viper",
+   "name": "Razer Viper V3 HyperSpeed",
+   "shop": "SetupGame",
+   "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/",
+   "site_price": 639,
+   "what": "out of stock"
+  }
+ ],
+ "unreadable": [
+  {
+   "product": "gm100",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gm100",
+   "shop": "Asus Store",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g102",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g102",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dae",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dae",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dae",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "viper",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "viper",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "viper",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "sl2",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav4p",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav4p",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav4p",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "hmini",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "hmini",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "hmini",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "kxl",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "kxl",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "studio",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "studio",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "studio",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "studio",
+   "shop": "Asus Store",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gig",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gig",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gig",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gig",
+   "shop": "AgaGaming",
+   "why": "HTTPError"
+  },
+  {
+   "product": "mag245",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "mag245",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "mag245",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "r1",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "r1",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g305",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g305",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g502h",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g502h",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g502h",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "sl1",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3hs",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3hs",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gm300",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "cobra",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "v3prose",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dav3pro",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gk110",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gk110",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gk110",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "kv3x",
+   "shop": "AgaGaming",
+   "why": "HTTPError"
+  },
+  {
+   "product": "kv3x",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g240",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g240",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g240",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "cloud3",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "cloud3",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g413",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g413",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g413",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  }
+ ],
+ "checked": 93
+}
