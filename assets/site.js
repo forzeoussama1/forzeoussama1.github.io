@@ -11,6 +11,14 @@ var hd=$('.hdr'),pb=$('.pbar'),pg=$('.pgrid');
 function hh(){if(hd)d.documentElement.style.setProperty('--hh',hd.offsetHeight+'px')}
 hh();addEventListener('resize',hh);
 if(pb&&pg&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var en=es[0];pb.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)}).observe(pg)}
+// home banner: tap a budget, the card shows the mouse for it
+var hb=$$('.hb'),hr=$('.hres'),hdEl=d.getElementById('cmpdata');
+if(hb.length&&hr&&hdEl){var hdat=JSON.parse(hdEl.textContent);
+ hb.forEach(function(a){a.addEventListener('click',function(ev){var p=hdat[a.dataset.k];if(!p)return;ev.preventDefault();
+  hb.forEach(function(x){x.classList.toggle('on',x===a);x.setAttribute('aria-pressed',x===a?'true':'false')});
+  hr.href=p.url;$('.hlab b',hr).textContent=p.tier;var im=$('img',hr);im.src=p.img;im.alt=p.name;$('.nm',hr).textContent=p.name;
+  $('.st',hr).innerHTML='<span class="stars" style="--v:'+p.lv+'">★★★★★</span><span class="lv">'+String(p.lv).replace('.',',')+'/5</span>';
+  $('.why',hr).textContent=p.why;$('.prv',hr).textContent=p.price;$('.nsh',hr).textContent='F stock f '+p.n+' boutique'+(p.n>1?'s':'')})})}
 // light / dark switch
 var tg=$('.tgl');if(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||'light',nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx)})}
 // "checked X days ago"
