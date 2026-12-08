@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "changes": [
   {
    "product": "viper",
@@ -18,7 +18,17 @@
   },
   {
    "product": "gm100",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gm100",
    "shop": "Asus Store",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gm100",
+   "shop": "Bestmark",
    "why": "HTTPError"
   },
   {
@@ -213,6 +223,11 @@
   },
   {
    "product": "sl1",
+   "shop": "Bestmark",
+   "why": "HTTPError"
+  },
+  {
+   "product": "sl1",
    "shop": "Techspace",
    "why": "HTTPError"
   },
@@ -288,6 +303,11 @@
   },
   {
    "product": "cloud3",
+   "shop": "Bestmark",
+   "why": "HTTPError"
+  },
+  {
+   "product": "cloud3",
    "shop": "UltraPC",
    "why": "HTTPError"
   },
@@ -299,6 +319,11 @@
   {
    "product": "g413",
    "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g413",
+   "shop": "SetupGame",
    "why": "HTTPError"
   },
   {
