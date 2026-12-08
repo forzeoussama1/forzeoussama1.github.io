@@ -6,11 +6,11 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 function beacon(path,obj){if(!API)return;try{var b=JSON.stringify(obj);if(navigator.sendBeacon){navigator.sendBeacon(API+path,new Blob([b],{type:'text/plain'}))}else{fetch(API+path,{method:'POST',body:b,keepalive:true})}}catch(e){}}
 var q=new URLSearchParams(location.search),tag=q.get('r')||q.get('utm_campaign')||'';
 if(tag){ls('sm_tag',tag);beacon('/visit',{r:tag})}else{tag=ls('sm_tag')||''}
-// sticky tabs on a mouse page: sit under the header, mark the section in view
-var hd=$('.hdr'),tabs=$$('.ptabs a');
+// header height for sticky parts; product bar shows once the top of a mouse page is scrolled away
+var hd=$('.hdr'),pb=$('.pbar'),pg=$('.pgrid');
 function hh(){if(hd)d.documentElement.style.setProperty('--hh',hd.offsetHeight+'px')}
 hh();addEventListener('resize',hh);
-if(tabs.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){tabs.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});tabs.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)io.observe(t)})}
+if(pb&&pg&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var en=es[0];pb.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)}).observe(pg)}
 // light / dark switch
 var tg=$('.tgl');if(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||'light',nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx)})}
 // "checked X days ago"
@@ -50,6 +50,11 @@ if(list){
  sortSel.addEventListener('change',apply);search.addEventListener('input',apply);
  $('.search').addEventListener('submit',function(ev){ev.preventDefault();apply();$('#top').scrollIntoView()});
  $$('.freset').forEach(function(r){r.addEventListener('click',function(){$$('input[type=checkbox]',fbox).forEach(function(c){c.checked=false});budSel.value='';search.value='';apply()})});
+ var chips=$$('.chips button');
+ function cin(c){var p=c.dataset.f.split('=');return $('input[name="'+p[0]+'"][value="'+p[1]+'"]',fbox)}
+ function sync(){chips.forEach(function(c){var i=cin(c),on=!!(i&&i.checked);c.classList.toggle('on',on);c.setAttribute('aria-pressed',on?'true':'false')})}
+ chips.forEach(function(c){c.addEventListener('click',function(){var i=cin(c);if(i){i.checked=!i.checked;apply();sync()}})});
+ fbox.addEventListener('change',sync);$$('.freset').forEach(function(r){r.addEventListener('click',sync)});
  if(q.get('q')){search.value=q.get('q')}
  if(q.get('b')&&$('option[value="'+q.get('b')+'"]',budSel)){budSel.value=q.get('b')}
  apply();
