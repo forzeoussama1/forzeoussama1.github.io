@@ -254,12 +254,6 @@
      "url": "https://www.ultrapc.ma/souris/9292-razer-viper-v3-hyperspeed-noir.html"
     },
     {
-     "shop": "SetupGame",
-     "domain": "setupgame.ma",
-     "price": 639,
-     "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/"
-    },
-    {
      "shop": "NextLevel PC",
      "domain": "nextlevelpc.ma",
      "price": 639,
@@ -296,7 +290,7 @@
      "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html"
     }
    ],
-   "stores_in_stock": 10,
+   "stores_in_stock": 9,
    "wireless": true,
    "dpi": "30000",
    "weight": "82 g",
