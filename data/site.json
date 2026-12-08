@@ -81,7 +81,9 @@
    ],
    "battery": "B lkhit",
    "brand": "MSI",
-   "level": 2
+   "level": 2,
+   "img_local": "assets/img/gm100.webp",
+   "brand_key": "MSI"
   },
   "g102": {
    "name": "Logitech G102 Lightsync",
@@ -163,7 +165,9 @@
    ],
    "battery": "B lkhit",
    "brand": "Logitech",
-   "level": 3
+   "level": 3,
+   "img_local": "assets/img/g102.webp",
+   "brand_key": "Logitech"
   },
   "dae": {
    "name": "Razer DeathAdder Essential",
@@ -316,7 +320,9 @@
    ],
    "battery": "Pile AA",
    "brand": "Razer",
-   "level": 4
+   "level": 4,
+   "img_local": "assets/img/viper.webp",
+   "brand_key": "Razer"
   },
   "dav3": {
    "name": "Razer DeathAdder V3",
@@ -472,7 +478,9 @@
    "battery": "Katcharji (~95 h)",
    "brand": "Logitech",
    "bat_h": 95,
-   "level": 5
+   "level": 5,
+   "img_local": "assets/img/sl2.webp",
+   "brand_key": "Logitech"
   },
   "dav4p": {
    "name": "Razer DeathAdder V4 Pro",
@@ -553,7 +561,9 @@
    ],
    "battery": "Katcharji",
    "brand": "Razer",
-   "level": 5
+   "level": 5,
+   "img_local": "assets/img/dav4p.webp",
+   "brand_key": "Razer"
   },
   "hmini": {
    "name": "Razer Huntsman Mini",
@@ -652,7 +662,8 @@
     }
    ],
    "stores_in_stock": 15,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/fff_0097d459-7460-4c1b-8280-06ed76cb563b.png?v=1765233363&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/fff_0097d459-7460-4c1b-8280-06ed76cb563b.png?v=1765233363&width=800",
+   "img_local": "assets/img/hmini.webp"
   },
   "kxl": {
    "name": "Razer Kraken X Lite",
@@ -775,7 +786,8 @@
     }
    ],
    "stores_in_stock": 19,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerKrakenX.png?v=1699622626&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerKrakenX.png?v=1699622626&width=800",
+   "img_local": "assets/img/kxl.webp"
   },
   "studio": {
    "name": "Logitech Studio Series",
@@ -844,7 +856,8 @@
     }
    ],
    "stores_in_stock": 10,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/2_05877f1a-a3b1-4504-944c-bd767a73c090.png?v=1701777411&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/2_05877f1a-a3b1-4504-944c-bd767a73c090.png?v=1701777411&width=800",
+   "img_local": "assets/img/studio.webp"
   },
   "gig": {
    "name": "Razer Gigantus V2 (M)",
@@ -895,7 +908,8 @@
     }
    ],
    "stores_in_stock": 7,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerGigantusv2_Medium_1.png?v=1651187214&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerGigantusv2_Medium_1.png?v=1651187214&width=800",
+   "img_local": "assets/img/gig.webp"
   },
   "mag245": {
    "name": "MSI MAG 245C (240 Hz)",
@@ -976,7 +990,8 @@
     }
    ],
    "stores_in_stock": 12,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIMAG245CX24.png?v=1778083372&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIMAG245CX24.png?v=1778083372&width=800",
+   "img_local": "assets/img/mag245.webp"
   },
   "r1": {
    "name": "Attack Shark R1",
@@ -1054,7 +1069,9 @@
    "battery": "Katcharji (~65 h)",
    "brand": "Attack Shark (chinoise)",
    "bat_h": 65,
-   "level": 3
+   "level": 3,
+   "img_local": "assets/img/r1.webp",
+   "brand_key": "Attack Shark"
   },
   "g305": {
    "name": "Logitech G305 Lightspeed",
@@ -1191,7 +1208,9 @@
    "battery": "Pile AA (~250 h)",
    "brand": "Logitech",
    "bat_h": 250,
-   "level": 3.5
+   "level": 3.5,
+   "img_local": "assets/img/g305.webp",
+   "brand_key": "Logitech"
   },
   "g502h": {
    "name": "Logitech G502 Hero",
@@ -1326,7 +1345,9 @@
    ],
    "battery": "B lkhit",
    "brand": "Logitech",
-   "level": 3.5
+   "level": 3.5,
+   "img_local": "assets/img/g502h.webp",
+   "brand_key": "Logitech"
   },
   "sl1": {
    "name": "Logitech G Pro X Superlight",
@@ -1397,7 +1418,9 @@
    "battery": "Katcharji (~70 h)",
    "brand": "Logitech",
    "bat_h": 70,
-   "level": 4.5
+   "level": 4.5,
+   "img_local": "assets/img/sl1.webp",
+   "brand_key": "Logitech"
   },
   "dav3hs": {
    "name": "Razer DeathAdder V3 HyperSpeed",
@@ -1496,7 +1519,9 @@
    ],
    "battery": "Katcharji",
    "brand": "Razer",
-   "level": 4.5
+   "level": 4.5,
+   "img_local": "assets/img/dav3hs.webp",
+   "brand_key": "Razer"
   },
   "gm300": {
    "name": "MSI Forge GM300",
@@ -1628,7 +1653,8 @@
     }
    ],
    "stores_in_stock": 8,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIFORGEGK110FR_6e4a0213-5790-4cb8-aca4-be6a44295d9c.png?v=1760005940&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/MSIFORGEGK110FR_6e4a0213-5790-4cb8-aca4-be6a44295d9c.png?v=1760005940&width=800",
+   "img_local": "assets/img/gk110.webp"
   },
   "kv3x": {
    "name": "Razer Kraken V3 X",
@@ -1733,7 +1759,8 @@
     }
    ],
    "stores_in_stock": 16,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerKrakenv3X_Noir.png?v=1765232503&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/RazerKrakenv3X_Noir.png?v=1765232503&width=800",
+   "img_local": "assets/img/kv3x.webp"
   },
   "g240": {
    "name": "Logitech G240",
@@ -1814,7 +1841,8 @@
     }
    ],
    "stores_in_stock": 12,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/GG_174f7ca9-9df5-4e67-869e-25dc9bd512db.png?v=1627639631&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/products/GG_174f7ca9-9df5-4e67-869e-25dc9bd512db.png?v=1627639631&width=800",
+   "img_local": "assets/img/g240.webp"
   },
   "cloud3": {
    "name": "HyperX Cloud III",
@@ -1901,7 +1929,8 @@
     }
    ],
    "stores_in_stock": 13,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/5_47d4b1fe-c3db-4c35-ac43-bbcc4fcd631c.png?v=1705420869&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/5_47d4b1fe-c3db-4c35-ac43-bbcc4fcd631c.png?v=1705420869&width=800",
+   "img_local": "assets/img/cloud3.webp"
   },
   "g413": {
    "name": "Logitech G413 SE",
@@ -1994,7 +2023,8 @@
     }
    ],
    "stores_in_stock": 14,
-   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/p1.png?v=1762266395&width=800"
+   "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/p1.png?v=1762266395&width=800",
+   "img_local": "assets/img/g413.webp"
   }
  },
  "tiers": [
