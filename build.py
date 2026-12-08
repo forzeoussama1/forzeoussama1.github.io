@@ -164,20 +164,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .tgl:hover{color:#fff}
 
 /* hero */
-.hero{position:relative;overflow:hidden;display:grid;gap:16px;align-items:center;background:var(--hero);color:#fff;border-radius:var(--r);padding:clamp(18px,2.6vw,34px);margin-top:14px}
-.hero::before{content:"";position:absolute;left:22%;top:-70%;width:38%;aspect-ratio:1;border-radius:46% 54% 60% 40%;background:rgba(8,10,120,.38);transform:rotate(18deg)}
-.hero>*{position:relative}
-.hero .tag{display:inline-block;background:#fff;color:var(--hdr);font-weight:700;border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:12px}
-.hero h1{font-family:"Brand",sans-serif;font-weight:900;color:var(--y);font-size:clamp(26px,3.2vw,46px);line-height:1.08;letter-spacing:-.01em;max-width:22ch}
-.hero p{margin:10px 0 0;font-size:15.5px;max-width:64ch;color:#eceeff}
-.hero .btn{margin-top:14px}
-.by{display:flex;align-items:center;gap:10px;background:var(--card);color:var(--ink);border-radius:var(--r);padding:10px 14px;justify-self:start}
-.by img{width:44px;height:44px;border-radius:50%;object-fit:cover}
-.by b{display:block;font-size:14.5px;line-height:1.2;color:var(--head)}
-.by small{color:var(--muted);font-size:12.5px}
-.by a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);font-size:17px;color:var(--ink)}
-.by a:hover{border-color:var(--act);color:var(--act)}
-@media (min-width:900px){.hero{grid-template-columns:1fr auto}.by{justify-self:end}}
+.hero{position:relative;overflow:hidden;display:grid;gap:22px;align-items:center;background:var(--hero);color:#fff;border-radius:var(--r);padding:clamp(20px,2.2vw,34px) clamp(20px,2.6vw,42px);margin-top:14px}
+.hero::before{content:"";position:absolute;right:-5%;top:50%;width:min(60%,860px);aspect-ratio:1;border-radius:50%;transform:translateY(-50%);background:radial-gradient(circle,rgba(8,10,110,.6) 0 59%,transparent 59.4%),radial-gradient(circle,transparent 0 66%,var(--y) 66.2% 66.9%,transparent 67.2%)}
+.hero{grid-template-columns:minmax(0,1fr)}
+.hero>*{position:relative;min-width:0}
+.hero .tag{display:inline-block;background:#fff;color:#0c0e8c;font-weight:700;border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:14px}
+.hero h1{font-family:"Brand",sans-serif;font-weight:900;color:var(--y);font-size:clamp(30px,3.3vw,54px);line-height:1.04;letter-spacing:-.02em;max-width:24ch}
+.hero p{margin:12px 0 0;font-size:clamp(15px,1.15vw,18px);max-width:46ch;color:#eceeff}
+.hero p b{color:#fff;white-space:nowrap}
+.hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hcta .btn{min-height:46px;padding:10px 24px;font-size:16px}
+.btn.white{background:transparent;color:#fff;border:1.5px solid #fff}
+.btn.white:hover{background:#fff;color:#0c0e8c}
+.by{display:flex;align-items:center;gap:10px;margin-top:18px}
+.by img{width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--y)}
+.by b{display:block;font-size:14.5px;line-height:1.2}
+.by small{color:#d6d9ff;font-size:12.5px}
+.by a{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.6);font-size:16px;color:#fff}
+.by a:hover{background:#fff;color:#0c0e8c}
+.hpicks{display:flex;justify-content:center;align-items:center;padding-block:14px}
+.hp{position:relative;flex:0 1 215px;min-width:0;background:#fff;border-radius:14px;padding:12px 12px 10px;text-decoration:none;color:#1c1e2e;box-shadow:0 14px 34px rgba(4,5,60,.45);transition:transform .2s}
+.hp img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:8px}
+.hp .lab{position:absolute;left:10px;top:10px;background:#0c0e8c;color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px}
+.hp .nm{display:block;font-size:13.5px;font-weight:600;line-height:1.25;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp .pr{position:absolute;right:-10px;bottom:40px;background:var(--y);color:var(--black);font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(15px,1.35vw,21px);padding:5px 13px;border-radius:999px;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.28);white-space:nowrap}
+.hp1{transform:rotate(-6deg) translate(-4px,10px);z-index:1}
+.hp1 .pr{right:auto;left:-10px;transform:rotate(6deg)}
+.hp2{transform:scale(1.1);z-index:3;margin-inline:10px}
+.hp3{transform:rotate(6deg) translate(4px,10px);z-index:2}
+.hp:hover{transform:translateY(-6px) scale(1.08);z-index:4}
+@media (min-width:900px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+@media (max-width:899px){.hero::before{right:-30%;top:auto;bottom:-18%;width:120%;transform:none}.hp{flex-basis:33%;padding:8px 8px 6px;border-radius:10px}.hp .pr{right:-4px;bottom:30px;font-size:13px;padding:3px 9px}.hp .lab{font-size:10.5px;left:6px;top:6px;padding:1px 7px}.hp .nm{font-size:11.5px}.hp2{margin-inline:6px}.hp1 .pr{left:-4px;right:auto}.hcta .btn{padding:10px 18px;font-size:15px}}
 
 /* panels */
 .panel{background:var(--card);border:1px solid var(--edge);border-radius:var(--r)}
@@ -748,6 +765,16 @@ reel = ""
 if d.get("reel_url"):
     reel = f'<section class="sec cta"><b>Chouf l Reel fin chra7t kol souris</b><a class="btn" href="{e(d["reel_url"])}" {EXT}>Chouf l Reel</a></section>'
 
+def _pick(badge, fallback):
+    for t in tiers:
+        if P[t["product"]].get("badge") == badge:
+            return t["product"]
+    return tiers[fallback]["product"]
+
+
+hp = [(tiers[0]["product"], "Ar5es"), (_pick("Ahsan khtiyar", 1), "Ahsan khtiyar"), (_pick("Pro", -2), "Niveau pro")]
+hpicks = "".join(f'<a class="hp hp{n}" href="souris/{k}.html">{img(k, eager=True, size=300)}<span class="lab">{lab}</span>'
+                 f'<span class="nm">{e(P[k]["name"])}</span><span class="pr">{dh(best(k))}</span></a>' for n, (k, lab) in enumerate(hp, 1))
 title = f"Top {N} souris gaming l kol budget f lMaghrib (2026) | Setup Motafar"
 desc = f"Top {N} souris gaming men {lo} 7tal {hi} DH. Compari les prix dyal {d['stores_checked']} boutique marocaine w chouf fin kayna f stock."
 ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {N} souris gaming f lMaghrib", "itemListElement": ld_items}
@@ -756,11 +783,13 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
 <main class="wrap">
 <section class="hero">
   <div><span class="tag">{d['stores_checked']} boutique marocaine checkina</span>
-  <h1>Ahsan souris gaming l kol budget f lMaghrib</h1>
-  <p>{N} souris men {dh(lo)} 7tal {dh(hi)}. Kol wa7da m3a les prix dyalha f les boutiques marocaines li 3andhom stock.</p></div>
-  <div class="by"><img src="{e(C['avatar'])}" alt="" width="44" height="44" referrerpolicy="no-referrer">
-    <div><small>Mol Chi</small><b>{e(C['name'])}</b><small>{e(C['subs'])} abonné f YouTube</small></div>
-    <a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a></div>
+    <h1>Ahsan souris gaming l kol budget f lMaghrib</h1>
+    <p>{N} souris men <b>{dh(lo)}</b> 7tal <b>{dh(hi)}</b>, m3a les prix dyal les boutiques marocaines li 3andhom stock.</p>
+    <div class="hcta"><a class="btn" href="#top">Chouf Top {N}</a><a class="btn white" href="#quiz">Chno souris tnasbek?</a></div>
+    <div class="by"><img src="{e(C['avatar'])}" alt="" width="40" height="40" referrerpolicy="no-referrer">
+      <div><b>{e(C['name'])}</b><small>Mol Chi, {e(C['subs'])} abonné f YouTube</small></div>
+      <a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a></div></div>
+  <div class="hpicks">{hpicks}</div>
 </section>
 <section class="sec" aria-labelledby="bud">
   <div class="sec-h"><h2 id="bud">Liste dial les souris</h2><p>Khtar budget dyalek w chouf les prix.</p></div>
