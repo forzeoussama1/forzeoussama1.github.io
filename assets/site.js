@@ -6,6 +6,8 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 function beacon(path,obj){if(!API)return;try{var b=JSON.stringify(obj);if(navigator.sendBeacon){navigator.sendBeacon(API+path,new Blob([b],{type:'text/plain'}))}else{fetch(API+path,{method:'POST',body:b,keepalive:true})}}catch(e){}}
 var q=new URLSearchParams(location.search),tag=q.get('r')||q.get('utm_campaign')||'';
 if(tag){ls('sm_tag',tag);beacon('/visit',{r:tag})}else{tag=ls('sm_tag')||''}
+// light / dark switch
+var tg=$('.tgl');if(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx)})}
 // "checked X days ago"
 var days=Math.max(0,Math.floor((Date.now()-new Date(CHECKED+'T12:00:00').getTime())/864e5));
 var ago=days===0?'lyoum':(days===1?'lbare7':'9bel '+days+' iyam');
