@@ -122,8 +122,8 @@ CSS = r"""
 @font-face{font-family:"Inter";src:url(fonts/Inter-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/Inter-Bold.woff) format("woff");font-weight:700;font-display:swap}
 @font-face{font-family:"Brand";src:url(fonts/InterDisplay-Black.woff) format("woff");font-weight:900;font-display:swap}
-:root{--bg:#fff;--card:#fff;--soft:#f4f5f7;--ink:#2d2d2d;--muted:#8c8c8c;--line:#e3e3e3;--line2:#c9c9c9;--navy:#0a3761;--navy2:#0e467a;--blue:#0771d0;--bluesoft:#e8f1fb;--price:#0a3761;--y:#ffd400;--yd:#f0c800;--ok:#1c8a3c;--w:1720px;--r:6px;color-scheme:light}
-:root[data-theme=dark]{--bg:#121417;--card:#1a1d21;--soft:#22262b;--ink:#e6e6e6;--muted:#9a9a9a;--line:#2e3238;--line2:#454a52;--navy:#0a2a4a;--navy2:#0e3a63;--blue:#6fb0f2;--bluesoft:#16283b;--price:#ffffff;--ok:#4cc47c;color-scheme:dark}
+:root{--bg:#fff;--card:#fff;--soft:#f4f5f7;--ink:#2d2d2d;--muted:#8c8c8c;--line:#e3e3e3;--line2:#c9c9c9;--navy:#0a3761;--navy2:#0e467a;--blue:#0771d0;--bluesoft:#e8f1fb;--price:#f26b00;--or:#f26b00;--y:#ffd400;--yd:#f0c800;--ok:#1c8a3c;--w:1720px;--r:6px;color-scheme:light}
+:root[data-theme=dark]{--bg:#121417;--card:#1a1d21;--soft:#22262b;--ink:#e6e6e6;--muted:#9a9a9a;--line:#2e3238;--line2:#454a52;--navy:#0a2a4a;--navy2:#0e3a63;--blue:#6fb0f2;--bluesoft:#16283b;--price:#ff8a2b;--or:#ff8a2b;--ok:#4cc47c;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -140,7 +140,11 @@ button,input,select{font:inherit;color:inherit}
 
 /* header */
 .hdr{position:sticky;top:0;z-index:30;background:var(--navy);color:#fff}
-.hdr .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.tabs{display:flex;justify-content:center;gap:28px;padding-top:8px}
+.tabs a{font-size:12.5px;letter-spacing:.04em;color:#c9d6e5;text-decoration:none;padding:2px 0 5px;border-bottom:3px solid transparent}
+.tabs a:hover{color:#fff}
+.tabs a.on{color:#fff;border-color:var(--or)}
+.hdr .wrap{display:flex;align-items:center;gap:28px;min-height:64px;padding-bottom:6px}
 .logo{font-family:"Brand",sans-serif;font-weight:900;font-size:16px;letter-spacing:.03em;background:var(--y);color:#151515;padding:8px 12px;border-radius:4px;text-decoration:none;white-space:nowrap}
 .search{flex:1;max-width:760px;display:flex;align-items:center;height:46px;background:#fff;border-radius:4px;padding:0 6px 0 16px}
 .search input{flex:1;min-width:0;border:0;background:transparent;font-size:16px;color:#2d2d2d;outline:none}
@@ -156,9 +160,9 @@ button,input,select{font:inherit;color:inherit}
 .cats .wrap{display:flex;align-items:center;gap:26px;overflow-x:auto;scrollbar-width:none;min-height:48px}
 .cats a,.cats span{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);text-decoration:none;white-space:nowrap}
 .cats a:hover{color:var(--ink)}
-.cats a[aria-current]{color:var(--ink);font-weight:600}
+.cats a[aria-current]{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--or);align-self:stretch}
 .cats .top{flex-direction:column;gap:2px;font-size:12.5px;color:var(--ink)}
-.cats .top b{background:var(--y);color:#151515;font-size:11.5px;padding:1px 8px;border-radius:2px}
+.cats .top b{background:var(--or);color:#fff;font-size:11.5px;padding:1px 8px;border-radius:2px}
 .cats small{font-size:11px;background:var(--soft);color:var(--muted);border-radius:3px;padding:1px 6px}
 @media (max-width:760px){.hdr .wrap{flex-wrap:wrap;gap:10px;padding-block:10px}.search{order:3;flex-basis:100%;max-width:none}.hnav a{font-size:0;padding:6px}.hnav a svg{font-size:22px}}
 
@@ -218,7 +222,9 @@ button,input,select{font:inherit;color:inherit}
 .card .rt{margin-top:10px}
 .cpr{margin-top:auto;padding-top:8px;font-size:13px}
 .cpr b{font-size:20px;font-weight:700;color:var(--price);margin-left:4px}
-.cshops{font-size:12px;color:var(--ok);margin-top:2px}
+.bpics b{color:var(--or)!important}
+.cshops{display:none}
+.cdisc{position:absolute;top:12px;left:12px;z-index:1;font-size:13px;color:var(--muted);font-weight:500}
 .cmpi{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;background:var(--card);box-shadow:0 1px 6px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--blue);font-size:19px}
 .cmpi input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
 .cmpi:has(input:checked){background:var(--blue);color:#fff}
@@ -265,6 +271,9 @@ button,input,select{font:inherit;color:inherit}
 .vnote{font-size:13px;color:var(--muted);margin-top:10px}
 .vfollow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px;font-size:14px}
 
+.news{margin-top:44px;text-align:center}
+.news h2{font-size:18px;font-weight:500}
+.news .btn{margin-top:12px}
 /* soon (trend circles) */
 .soon{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(20px,4vw,64px);list-style:none;margin:20px 0 0;padding:0}
 .soon li{display:grid;justify-items:center;gap:8px;font-size:14px;color:var(--ink)}
@@ -575,7 +584,7 @@ def header(root="", active="souris"):
     cur = ' aria-current="page"' if active == "souris" else ""
     setup = (f'<a href="{root}setup.html">Setup kamel</a>' if SETUP_LIVE else '<span>Setup kamel<small>9rib</small></span>')
     soon = "".join(f'<span>{e(c["name"].replace(" gaming", ""))}<small>9rib</small></span>' for c in d["coming"] if c["id"] != "setup")
-    return f"""<header class="hdr"><div class="wrap">
+    return f"""<header class="hdr"><nav class="tabs" aria-label="Sections"><a class="on" href="{root or './'}">SOURIS</a><a href="{root}#vote">SETUP KAMEL</a><a href="{e(C['youtube'])}" {EXT}>YOUTUBE</a></nav><div class="wrap">
   <a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
   <form class="search" action="{root or './'}" method="get" role="search">
     <input type="search" name="q" placeholder="Chno katgelleb? G305, Razer, bla khit..." aria-label="9elleb 3la souris" autocomplete="off">
@@ -637,18 +646,25 @@ lo, hi = best(tiers[0]["product"]), best(tiers[-1]["product"])
 TIER = {t["product"]: t for t in tiers}
 
 
+def disc(k):
+    o = P[k]["offers"]
+    hi_p = max(x["price"] for x in o)
+    sv = hi_p - o[0]["price"]
+    return f'<span class="cdisc" title="Far9 bin ar5es boutique w aghla boutique">Tw9er {dh(sv)}</span>' if sv >= 20 else ""
+
+
 def card(k, root=""):
     p = P[k]
     t = TIER[k]
     lab = f'<b>{e(p["badge"])}</b>' if p.get("badge") else ""
     return (f'<article class="card" data-k="{k}" data-name="{e(p["name"])}" data-brand="{e(p.get("brand_key", ""))}" '
             f'data-wire="{"wl" if p.get("wireless") else "wired"}" data-uses="{" ".join(tags(p)[1:])}" data-price="{best(k)}">'
-            f'<label class="cmpi cmp" title="Compari"><input type="checkbox" value="{k}" aria-label="Compari {e(p["name"])}">{I["cmp"]}</label>'
+            f'{disc(k)}<label class="cmpi cmp" title="Compari"><input type="checkbox" value="{k}" aria-label="Compari {e(p["name"])}">{I["cmp"]}</label>'
             f'<a class="cimg" href="{root}souris/{k}.html" tabindex="-1" aria-hidden="true">{img(k, root, size=300)}</a>'
             f'<p class="clab">{lab}{budget_label(t)}</p>'
             f'<a class="cname" href="{root}souris/{k}.html">{e(p["name"])}</a>'
             f'<div class="rt">{stars(p.get("level", 0))}</div>'
-            f'<p class="cpr">men<b>{dh(best(k))}</b></p><p class="cshops">F stock f {shops_word(p["stores_in_stock"])}</p></article>')
+            f'<p class="cpr">men<b>{dh(best(k))}</b></p></article>')
 
 
 def rail(title, keys, rid, more=""):
@@ -706,6 +722,7 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
 {rail("Ahsan souris bla khit", wl, "blakhit")}
 {rail("Ahsan souris l FPS (CS2, Valorant, CoD)", fps, "fps")}
 {rail("Budget sghir: ta7t 450 DH", cheap, "sghir")}
+<section class="news"><h2>Ahsan souris, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
 <p class="nores" hidden>Ma l9ina 7ta souris b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
 {quiz}
 <section class="mid vote" id="vote" aria-labelledby="vt">
