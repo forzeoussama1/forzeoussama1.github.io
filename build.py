@@ -187,7 +187,8 @@ button,input,select{font:inherit;color:inherit}
 .stars{font-size:11px;letter-spacing:1px;background:linear-gradient(90deg,var(--ink) calc(var(--v)/5*100%),var(--line2) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* banner = budget picker */
-.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,44px) clamp(16px,3vw,44px);text-align:center}
+.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,48px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center}
+@media (min-width:1100px){.banner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.hb{justify-content:center;padding:0 8px}.br .bq{margin-top:0}}
 .banner h1{font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
 .banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
 .bq{font-weight:700;font-size:clamp(16px,1.3vw,19px);margin-top:24px}
@@ -197,7 +198,8 @@ button,input,select{font:inherit;color:inherit}
 .hb:hover{background:#fff6c2}
 .hb.on{background:#151515;color:#fff}
 .bres{max-width:820px;margin:14px auto 0}
-.pick{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.banner>div{min-width:0}
+.pick{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 .pick img{width:100%;aspect-ratio:1;object-fit:contain}
 .pick>div{min-width:0}
 .pick .pl{font-size:13.5px;color:#666}
@@ -743,12 +745,12 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
 {header()}
 <main class="wrap">
 <section class="banner" aria-labelledby="bh">
-  <h1 id="bh">Ahsan souris gaming l kol budget f lMaghrib</h1>
-  <p class="lead">Golina ch7al 3andek, w ngolo lik ahsan souris li t9der tchriha b had l flous f lMaghrib, w fin kayna b ar5es prix. {d['stores_checked']} boutique marocaine checkina.</p>
+  <div class="bl"><h1 id="bh">Ahsan souris gaming l kol budget f lMaghrib</h1>
+  <p class="lead">Golina ch7al 3andek, w ngolo lik ahsan souris li t9der tchriha b had l flous f lMaghrib, w fin kayna b ar5es prix.</p>
   <p class="bq" id="bq1"><span>1</span>Khtar budget dyalek</p>
-  <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div>
-  <p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
-  <div class="bres" aria-live="polite">{picks}</div>
+  <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div></div>
+  <div class="br"><p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
+  <div class="bres" aria-live="polite">{picks}</div></div>
 </section>
 {rail(f"Top {N} Souris", keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
 {rail("Ahsan souris bla khit", wl, "blakhit")}
@@ -768,7 +770,7 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
   <ul>
     <li><span>{I['shop']}</span><div><b>{d['stores_checked']} boutique marocaine</b><p>Kan9arno les prix dyal {d['stores_checked']} boutique marocaine, w kanwerriwk ghir les offres li f stock. Prix checkina <span class="ago">{e(d['checked_label'])}</span>.</p></div></li>
     <li><span>{I['ban']}</span><div><b>Bla liens sponsorisés</b><p>7ta boutique ma kat5elless bach tban hna. Kol souris tkhtarat 7it hiya ahsan wa7da f budget dyalha, machi 7it chi wa7ed dfe3.</p></div></li>
-    <li><span><img src="{e(C['avatar'])}" alt="" width="56" height="56" referrerpolicy="no-referrer"></span><div><b>Mol Chi: {e(C['name'])}</b><p>{e(C['subs'])} abonné f YouTube, videos 3la setups gaming. Follow bach matfoutekch la liste jaya.</p>
+    <li><span><img src="{e(C['avatar'])}" alt="" width="56" height="56" referrerpolicy="no-referrer"></span><div><b>Mol Chi: {e(C['name'])}</b>
       <div class="aa"><a class="btn sm" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a><a class="btn ghost sm" href="{e(C['youtube'])}" {EXT}>YouTube</a><a class="btn ghost sm" href="{WA_URL}" {EXT}>Sift l s7abek</a></div></div></li>
   </ul>
 </section>
