@@ -113,6 +113,7 @@ I = {
     "quiz": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.3c-.7.4-1.1 1-1.1 1.7M12 17h.01"/></svg>',
     "chev": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
     "truck": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>',
+    "moon": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
     "filter": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>',
 }
 
@@ -155,7 +156,9 @@ button,input,select{font:inherit;color:inherit}
 .hnav{margin-left:auto;display:flex;gap:6px}
 .hnav a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 12px;border-radius:4px;color:#fff;text-decoration:none;font-size:12.5px;white-space:nowrap}
 .hnav a svg{font-size:22px;stroke-width:1.7}
-.hnav a:hover{background:rgba(255,255,255,.12)}
+.hnav a:hover,.hbt:hover{background:rgba(255,255,255,.12)}
+.hbt{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 12px;border:0;border-radius:4px;background:none;color:#fff;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.hbt svg{font-size:22px;stroke-width:1.7}
 .cats{background:var(--card);border-bottom:1px solid var(--line)}
 .cats .wrap{display:flex;align-items:center;gap:26px;overflow-x:auto;scrollbar-width:none;min-height:48px}
 .cats a,.cats span{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);text-decoration:none;white-space:nowrap}
@@ -164,7 +167,7 @@ button,input,select{font:inherit;color:inherit}
 .cats .top{flex-direction:column;gap:2px;font-size:12.5px;color:var(--ink)}
 .cats .top b{background:var(--or);color:#fff;font-size:11.5px;padding:1px 8px;border-radius:2px}
 .cats small{font-size:11px;background:var(--soft);color:var(--muted);border-radius:3px;padding:1px 6px}
-@media (max-width:760px){.hdr .wrap{flex-wrap:wrap;gap:10px;padding-block:10px}.search{order:3;flex-basis:100%;max-width:none}.hnav a{font-size:0;padding:6px}.hnav a svg{font-size:22px}}
+@media (max-width:760px){.hdr .wrap{flex-wrap:wrap;gap:10px;padding-block:10px}.search{order:3;flex-basis:100%;max-width:none}.hnav a,.hbt{font-size:0;padding:6px}.hnav a svg,.hbt svg{font-size:22px}}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 20px;border-radius:4px;border:1px solid transparent;background:var(--y);color:#151515;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;white-space:nowrap}
@@ -183,18 +186,31 @@ button,input,select{font:inherit;color:inherit}
 .note{display:inline-block;border:1px solid var(--blue);color:var(--blue);border-radius:999px;padding:0 9px;font-size:12px;line-height:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .stars{font-size:11px;letter-spacing:1px;background:linear-gradient(90deg,var(--ink) calc(var(--v)/5*100%),var(--line2) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* banner */
-.banner{position:relative;overflow:hidden;display:grid;gap:20px;align-items:center;margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(22px,3vw,44px)}
-.banner h1{font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,52px);line-height:1.04;letter-spacing:-.01em;max-width:18ch}
-.banner p{font-size:clamp(15px,1.15vw,18px);margin-top:12px;max-width:52ch}
-.banner .btn{margin-top:20px}
-.bpics{display:flex;justify-content:center;align-items:center;gap:14px}
-.bpics a{flex:0 1 180px;background:#fff;border-radius:8px;padding:12px;text-decoration:none;color:#151515;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.bpics img{width:100%;aspect-ratio:1;object-fit:contain}
-.bpics span{display:block;font-size:12.5px;color:#666;margin-top:6px}
-.bpics b{display:block;font-size:17px;color:var(--navy)}
-@media (min-width:980px){.banner{grid-template-columns:1fr auto}.bpics a{width:170px}}
-@media (max-width:600px){.bpics a{padding:8px}.bpics b{font-size:14px}}
+/* banner = budget picker */
+.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,44px) clamp(16px,3vw,44px);text-align:center}
+.banner h1{font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
+.banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
+.bq{font-weight:700;font-size:clamp(16px,1.3vw,19px);margin-top:24px}
+.bq span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#151515;color:var(--y);font-size:14px;margin-right:8px;vertical-align:1px}
+.bbud{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px auto 0;max-width:980px}
+.hb{min-height:44px;padding:0 18px;border:2px solid #151515;border-radius:999px;background:#fff;color:#151515;font-weight:700;font-size:15.5px;cursor:pointer;font-variant-numeric:tabular-nums;text-decoration:none;display:inline-flex;align-items:center}
+.hb:hover{background:#fff6c2}
+.hb.on{background:#151515;color:#fff}
+.bres{max-width:820px;margin:14px auto 0}
+.pick{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.pick img{width:100%;aspect-ratio:1;object-fit:contain}
+.pick>div{min-width:0}
+.pick .pl{font-size:13.5px;color:#666}
+.pick .pl b{color:#151515}
+.pick h2{font-size:clamp(20px,1.8vw,26px);font-weight:700;margin-top:4px;color:#151515}
+.pick .rt{margin-top:8px}
+.pick .note{border-color:#0771d0;color:#0771d0}
+.pick .stars{background:linear-gradient(90deg,#2d2d2d calc(var(--v)/5*100%),#c9c9c9 0);-webkit-background-clip:text;background-clip:text}
+.pick .why{margin-top:10px;font-size:15px}
+.pick .pp{margin-top:12px;font-size:14.5px}
+.pick .pp b{font-size:clamp(24px,2vw,30px);color:#f26b00;margin:0 4px}
+.pick .btn{margin-top:14px}
+@media (max-width:600px){.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
 
 /* rows of cards */
 .row{margin-top:40px}
@@ -224,8 +240,7 @@ button,input,select{font:inherit;color:inherit}
 .cpr b{font-size:20px;font-weight:700;color:var(--price);margin-left:4px}
 .bpics b{color:var(--or)!important}
 .cshops{display:none}
-.cdisc,.cdisc0{display:block;height:20px;margin-right:40px;font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
-.card .cimg{margin-top:6px}
+.card .cimg{margin-top:30px}
 .cmpi{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;background:var(--card);box-shadow:0 1px 6px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--blue);font-size:19px}
 .cmpi input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
 .cmpi:has(input:checked){background:var(--blue);color:#fff}
@@ -421,6 +436,8 @@ footer a:hover{text-decoration:underline}
 .social a{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line2);border-radius:4px;font-size:18px;color:var(--ink)}
 .fine{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;gap:8px 24px;margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .tgl{border:0;background:none;padding:0;cursor:pointer;font-size:12px;color:var(--blue)}
+.hdr .hbt.tgl{color:#fff;font-size:12.5px;padding:6px 12px}
+@media (max-width:760px){.hdr .hbt.tgl{font-size:0;padding:6px}}
 .prose{max-width:760px;padding-block:40px}
 .prose h1{font-size:30px;margin-bottom:16px}
 .prose p{margin:0 0 12px}
@@ -440,10 +457,16 @@ var hd=$('.hdr'),pb=$('.pbar'),pg=$('.pgrid');
 function hh(){if(hd)d.documentElement.style.setProperty('--hh',hd.offsetHeight+'px')}
 hh();addEventListener('resize',hh);
 if(pb&&pg&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var en=es[0];pb.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)}).observe(pg)}
+// banner: tap a budget, the card shows the best mouse for it
+var hbs=$$('.hb'),pks=$$('.pick');
+function pickB(a){hbs.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});pks.forEach(function(c){c.hidden=c.dataset.k!==a.dataset.k})}
+hbs.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();pickB(a)})});
+var qb0=q.get('b'),hb0=qb0&&$('.hb[data-b="'+qb0+'"]');if(hb0)pickB(hb0);
 // rails: arrow buttons
 $$('.rail-w').forEach(function(w){var r=$('.rail',w);$$('.arr',w).forEach(function(b){b.addEventListener('click',function(){r.scrollBy({left:(b.classList.contains('prev')?-1:1)*r.clientWidth*.8,behavior:'smooth'})})})});
 // light / dark switch
-var tg=$('.tgl');if(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||'light',nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx)})}
+function tglTxt(){var dk=d.documentElement.dataset.theme==='dark';$$('.tgl-t').forEach(function(t){t.textContent=dk?'Clair':'Sombre'})}
+$$('.tgl').forEach(function(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||'light',nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx);tglTxt()})});tglTxt();
 // "checked X days ago"
 var days=Math.max(0,Math.floor((Date.now()-new Date(CHECKED+'T12:00:00').getTime())/864e5));
 var ago=days===0?'lyoum':(days===1?'lbare7':'9bel '+days+' iyam');
@@ -466,7 +489,7 @@ if(rows.length){
  $('.search').addEventListener('submit',function(ev){ev.preventDefault();apply();var f=rows.filter(function(r){return !r.hidden})[0]||nores;f.scrollIntoView()});
  $$('.freset').forEach(function(b){b.addEventListener('click',function(){search.value='';apply()})});
  if(q.get('q')){search.value=q.get('q');apply();var f0=rows.filter(function(r){return !r.hidden})[0];if(f0)f0.scrollIntoView()}
- var qb=q.get('b'),bt=qb&&$('.bt[data-b="'+qb+'"]');if(bt){bt.classList.add('on');bt.scrollIntoView({block:'center'})}
+ var qb=q.get('b'),bt=qb&&$('.bt[data-b="'+qb+'"]');if(bt){bt.classList.add('on')}
 }
 
 // ---- compare ----
@@ -591,7 +614,7 @@ def header(root="", active="souris"):
     <input type="search" name="q" placeholder="Chno katgelleb? G305, Razer, bla khit..." aria-label="9elleb 3la souris" autocomplete="off">
     <button type="submit" aria-label="9elleb">{I['search']}</button>
   </form>
-  <nav class="hnav" aria-label="Raccourcis"><a href="{root}#top">{I['cmp']}Compari</a><a href="{root}#quiz">{I['quiz']}Chno tnasbek?</a><a href="{IG_URL}" {EXT}>{I['ig']}Follow</a></nav>
+  <nav class="hnav" aria-label="Raccourcis"><a href="{root}#top">{I['cmp']}Compari</a><a href="{root}#quiz">{I['quiz']}Chno tnasbek?</a><a href="{IG_URL}" {EXT}>{I['ig']}Follow</a><button class="hbt tgl" type="button" aria-label="Mode sombre">{I['moon']}<span class="tgl-t">Sombre</span></button></nav>
 </div></header>
 <nav class="cats" aria-label="Catégories"><div class="wrap"><a class="top" href="{root}#top"><b>Top {N}</b>Souris</a><a href="{root or './'}"{cur}>Souris gaming</a>{setup}{soon}</div></nav>
 <div class="fbar" role="status" hidden><span>Mzyan? Follow bach tchouf la liste jaya.</span><a class="btn sm" href="{IG_URL}" {EXT}>Follow</a><button class="x" type="button" aria-label="Sedd">✕</button></div>"""
@@ -660,7 +683,7 @@ def card(k, root=""):
     lab = f'<b>{e(p["badge"])}</b>' if p.get("badge") else ""
     return (f'<article class="card" data-k="{k}" data-name="{e(p["name"])}" data-brand="{e(p.get("brand_key", ""))}" '
             f'data-wire="{"wl" if p.get("wireless") else "wired"}" data-uses="{" ".join(tags(p)[1:])}" data-price="{best(k)}">'
-            f'{disc(k)}<label class="cmpi cmp" title="Compari"><input type="checkbox" value="{k}" aria-label="Compari {e(p["name"])}">{I["cmp"]}</label>'
+            f'<label class="cmpi cmp" title="Compari"><input type="checkbox" value="{k}" aria-label="Compari {e(p["name"])}">{I["cmp"]}</label>'
             f'<a class="cimg" href="{root}souris/{k}.html" tabindex="-1" aria-hidden="true">{img(k, root, size=300)}</a>'
             f'<p class="clab">{lab}{budget_label(t)}</p>'
             f'<a class="cname" href="{root}souris/{k}.html">{e(p["name"])}</a>'
@@ -687,8 +710,16 @@ def _pick(badge, fallback):
     return next((t["product"] for t in tiers if P[t["product"]].get("badge") == badge), tiers[fallback]["product"])
 
 
-bp = [(keys[0], "Ar5es"), (_pick("Ahsan khtiyar", 1), "Ahsan khtiyar"), (_pick("Pro", -2), "Niveau pro")]
-bpics = "".join(f'<a href="souris/{k}.html">{img(k, eager=True, size=300)}<span>{lab}</span><b>{dh(best(k))}</b></a>' for k, lab in bp)
+hk = _pick("Ahsan khtiyar", 1)
+hbud = "".join(f'<a class="hb{" on" if t["product"] == hk else ""}" href="souris/{t["product"]}.html" data-k="{t["product"]}" data-b="{t["id"]}" role="button" '
+               f'aria-pressed="{"true" if t["product"] == hk else "false"}">{num(t["id"])} DH</a>' for t in tiers)
+picks = "".join(f"""<article class="pick" data-k="{t['product']}"{'' if t['product'] == hk else ' hidden'}>{img(t['product'], eager=t['product'] == hk, size=440)}
+  <div><p class="pl">Ahsan souris <b>{budget_label(t)}</b> f lMaghrib</p><h2>{e(P[t['product']]['name'])}</h2>
+  <div class="rt">{stars(P[t['product']].get('level', 0))}</div><p class="why">{e(P[t['product']]['why'])}</p>
+  <p class="pp">men<b>{dh(best(t['product']))}</b>f {e(P[t['product']]['offers'][0]['shop'])}</p>
+  <a class="btn navy" href="souris/{t['product']}.html">Chouf les prix f {shops_word(P[t['product']]['stores_in_stock'])}</a></div></article>""" for t in tiers)
+bp = []
+
 
 budgets_q = "".join(f'<button type="button" data-v="{t["id"]}">{num(t["id"])} DH</button>' for t in tiers)
 quiz = f"""<section class="mid quiz" id="quiz" aria-labelledby="qz" hidden>
@@ -711,14 +742,14 @@ ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {N} s
 index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f lMaghrib', desc))}
 {header()}
 <main class="wrap">
-<section class="banner">
-  <div><h1>Ahsan souris gaming l kol budget f lMaghrib</h1>
-    <p>Khtar budget dyalek, w ngolo lik ahsan souris b had l flous w fin kayna b ar5es prix. {d['stores_checked']} boutique marocaine checkina.</p>
-    <a class="btn navy" href="#budgets">Khtar budget dyalek</a></div>
-  <div class="bpics">{bpics}</div>
+<section class="banner" aria-labelledby="bh">
+  <h1 id="bh">Ahsan souris gaming l kol budget f lMaghrib</h1>
+  <p class="lead">Golina ch7al 3andek, w ngolo lik ahsan souris li t9der tchriha b had l flous f lMaghrib, w fin kayna b ar5es prix. {d['stores_checked']} boutique marocaine checkina.</p>
+  <p class="bq" id="bq1"><span>1</span>Khtar budget dyalek</p>
+  <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div>
+  <p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
+  <div class="bres" aria-live="polite">{picks}</div>
 </section>
-<section class="row" id="budgets"><div class="row-h"><h2>Ch7al l budget dyalek?</h2><span style="color:var(--muted);font-size:14px">{num(lo)} 7tal {dh(hi)}</span></div>
-  <div class="tiles2">{btiles}</div></section>
 {rail(f"Top {N} Souris", keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
 {rail("Ahsan souris bla khit", wl, "blakhit")}
 {rail("Ahsan souris l FPS (CS2, Valorant, CoD)", fps, "fps")}
