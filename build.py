@@ -187,7 +187,7 @@ button,input,select{font:inherit;color:inherit}
 .stars{font-size:11px;letter-spacing:1px;background:linear-gradient(90deg,var(--ink) calc(var(--v)/5*100%),var(--line2) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* banner = budget picker */
-.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,48px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center}
+.banner{position:relative;overflow:hidden;isolation:isolate;margin-top:24px;background:linear-gradient(120deg,#ffe24a 0%,#ffd400 45%,#ffc800 100%);color:#151515;border-radius:var(--r);padding:clamp(28px,3.2vw,52px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center;box-shadow:inset 0 0 0 3px #151515}.banner::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='%23151515' stroke-width='3' stroke-linecap='round'%3E%3Cg transform='translate(28 22) rotate(-14)'%3E%3Crect x='0' y='0' width='34' height='52' rx='17'/%3E%3Cpath d='M17 0v18M17 7v5'/%3E%3C/g%3E%3Cg transform='translate(150 60)'%3E%3Ccircle r='15'/%3E%3Cpath d='M0-23v12M0 11v12M-23 0h12M11 0h12'/%3E%3C/g%3E%3Ctext x='40' y='170' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23151515' stroke='none' transform='rotate(-8 40 170)'%3EDH%3C/text%3E%3Cpath d='M170 160l14 14M184 160l-14 14'/%3E%3Cpath d='M110 120h12M116 114v12'/%3E%3Cg transform='translate(120 190) rotate(12)'%3E%3Crect x='-10' y='-14' width='20' height='28' rx='10'/%3E%3C/g%3E%3C/svg%3E") 0 0/220px 220px;opacity:.09;transform:rotate(-4deg) scale(1.15)}.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#151515 1.6px,transparent 1.9px) 0 0/13px 13px;-webkit-mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);opacity:.22}.bstk{position:absolute;top:16px;right:20px;width:92px;height:92px;border-radius:50%;background:#151515;color:var(--y);display:grid;place-content:center;font:800 12px/1.05 Inter,sans-serif;text-transform:none;transform:rotate(-14deg);box-shadow:0 0 0 4px var(--y),0 0 0 7px #151515}.bstk b{font:900 26px/1 "Brand",sans-serif;color:#fff;display:block;margin:2px 0}.banner .lead{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;font-weight:700;font-size:clamp(14px,1vw,16px);margin:18px auto 0;max-width:none}.banner .lead span{background:#fff;border:2px solid #151515;border-radius:999px;padding:6px 14px;box-shadow:0 3px 0 #151515}.banner .lead i{font-style:normal;font-weight:900;font-size:18px}.bstats{list-style:none;padding:0;margin:22px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:640px}.bstats li{background:#151515;color:#fff;border-radius:10px;padding:10px 8px;font-size:12.5px;line-height:1.25;display:grid;gap:3px}.bstats b{color:var(--y);font:900 clamp(17px,1.4vw,22px)/1 "Brand",sans-serif;letter-spacing:.01em}
 @media (min-width:1100px){.banner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.hb{justify-content:center;padding:0 8px}.br .bq{margin-top:0}}
 .banner h1{color:#fff;-webkit-text-stroke:7px #151515;paint-order:stroke fill;text-shadow:0 5px 0 #151515;letter-spacing:.01em!important;font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
 .banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
@@ -199,7 +199,7 @@ button,input,select{font:inherit;color:inherit}
 .hb.on{background:#151515;color:#fff}
 .bres{max-width:820px;margin:14px auto 0}
 .banner>div{min-width:0}
-.pick{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.pick{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;border:2px solid #151515;box-shadow:0 6px 0 #151515}
 .pick img{width:100%;aspect-ratio:1;object-fit:contain}
 .pick>div{min-width:0}
 .pick .pl{font-size:13.5px;color:#666}
@@ -212,7 +212,7 @@ button,input,select{font:inherit;color:inherit}
 .pick .pp{margin-top:12px;font-size:14.5px}
 .pick .pp b{font-size:clamp(24px,2vw,30px);color:#f26b00;margin:0 4px}
 .pick .btn{margin-top:14px}
-@media (max-width:600px){.banner h1{-webkit-text-stroke:5px #151515;text-shadow:0 3px 0 #151515;letter-spacing:.02em!important}.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
+@media (max-width:1300px){.bstk{display:none}}@media (max-width:600px){.banner .lead{gap:6px;font-size:13px}.banner .lead i{display:none}.banner .lead span{padding:5px 11px}.bstats li{font-size:11px;padding:8px 4px}.banner h1{-webkit-text-stroke:5px #151515;text-shadow:0 3px 0 #151515;letter-spacing:.02em!important}.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
 
 /* rows of cards */
 .row{margin-top:40px}
@@ -566,7 +566,7 @@ if(vb&&API){var opts=$('.opts',vb),out=$('.vres',vb);
 (ROOT / "assets" / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
 (ROOT / "assets" / "site.js").write_text(JS.strip() + "\n", encoding="utf-8")
 VER = hashlib.md5((CSS + JS).encode()).hexdigest()[:8]
-WA_TEXT = "Ahsan souris gaming l kol budget f lMaghrib, b les prix dyal les boutiques 👇 " + SITE_URL + "?r=whatsapp"
+WA_TEXT = "Ahsan souris gaming l kol budget f l’Mghrib, b les prix dyal les boutiques 👇 " + SITE_URL + "?r=whatsapp"
 WA_URL = "https://wa.me/?text=" + urllib.parse.quote(WA_TEXT)
 
 
@@ -635,7 +635,7 @@ def footer(root="", scripts=True):
     return f"""<footer><div class="wrap">
   <div class="fgrid">
     <div><a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
-      <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f lMaghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
+      <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f l’Mghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
       <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
     <div><h4>Pages</h4><ul><li><a href="{root or './'}">Top souris</a></li><li><a href="{root}#quiz">Chno souris tnasbek?</a></li><li><a href="{root}#vote">Vote</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li></ul></div>
     <div><h4>9rib</h4><ul>{soon}</ul></div>
@@ -716,7 +716,7 @@ hk = _pick("Ahsan khtiyar", 1)
 hbud = "".join(f'<a class="hb{" on" if t["product"] == hk else ""}" href="souris/{t["product"]}.html" data-k="{t["product"]}" data-b="{t["id"]}" role="button" '
                f'aria-pressed="{"true" if t["product"] == hk else "false"}">{num(t["id"])} DH</a>' for t in tiers)
 picks = "".join(f"""<article class="pick" data-k="{t['product']}"{'' if t['product'] == hk else ' hidden'}>{img(t['product'], eager=t['product'] == hk, size=440)}
-  <div><p class="pl">Ahsan souris <b>{budget_label(t)}</b> f lMaghrib</p><h2>{e(P[t['product']]['name'])}</h2>
+  <div><p class="pl">Ahsan souris <b>{budget_label(t)}</b> f l’Mghrib</p><h2>{e(P[t['product']]['name'])}</h2>
   <div class="rt">{stars(P[t['product']].get('level', 0))}</div><p class="why">{e(P[t['product']]['why'])}</p>
   <p class="pp">men<b>{dh(best(t['product']))}</b>f {e(P[t['product']]['offers'][0]['shop'])}</p>
   <a class="btn navy" href="souris/{t['product']}.html">Chouf les prix f {shops_word(P[t['product']]['stores_in_stock'])}</a></div></article>""" for t in tiers)
@@ -738,17 +738,19 @@ wl = [k for k in keys if P[k].get("wireless")]
 fps = [k for k in keys if "fps" in tags(P[k])]
 cheap = [k for k in keys if best(k) <= 450]
 
-title = f"Top {N} souris gaming l kol budget f lMaghrib (2026) | Setup Motafar"
+title = f"Top {N} souris gaming l kol budget f l’Mghrib (2026) | Setup Motafar"
 desc = f"Top {N} souris gaming men {lo} 7tal {hi} DH. Compari les prix dyal {d['stores_checked']} boutique marocaine w chouf fin kayna f stock."
-ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {N} souris gaming f lMaghrib", "itemListElement": ld_items}
-index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f lMaghrib', desc))}
+ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {N} souris gaming f l’Mghrib", "itemListElement": ld_items}
+index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f l’Mghrib', desc))}
 {header()}
 <main class="wrap">
 <section class="banner" aria-labelledby="bh">
-  <div class="bl"><h1 id="bh">Ahsan souris gaming l kol budget f lMaghrib</h1>
-  <p class="lead">Golina ch7al 3andek, w ngolo lik ahsan souris li t9der tchriha b had l flous f lMaghrib, w fin kayna b ar5es prix.</p>
+  <span class="bstk" aria-hidden="true">Prix<b>2026</b>f DH</span>
+  <div class="bl"><h1 id="bh">Ahsan souris gaming l kol budget f l’Mghrib</h1>
+  <p class="lead"><span>Golina ch7al 3andek</span><i aria-hidden="true">→</i><span>Ngolo lik ahsan souris</span><i aria-hidden="true">→</i><span>W fin kayna ar5es</span></p>
   <p class="bq" id="bq1"><span>1</span>Khtar budget dyalek</p>
-  <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div></div>
+  <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div>
+  <ul class="bstats"><li><b>{N}</b>souris f la liste</li><li><b>{lo}–{hi}</b>DH, men l ar5es l ghla</li><li><b>{e(' '.join(d['checked_label'].split()[:2]))}</b>akhir check dyal les prix</li></ul></div>
   <div class="br"><p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
   <div class="bres" aria-live="polite">{picks}</div></div>
 </section>
@@ -766,7 +768,7 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
   <div class="vres" hidden></div>
 </section>
 <section class="about" aria-labelledby="ab">
-  <h2 id="ab">Setup Motafar: ahsan souris b ar5es prix f lMaghrib</h2>
+  <h2 id="ab">Setup Motafar: ahsan souris b ar5es prix f l’Mghrib</h2>
   <ul>
     <li><span>{I['shop']}</span><div><b>{d['stores_checked']} boutique marocaine</b><p>Kan9arno les prix dyal {d['stores_checked']} boutique marocaine, w kanwerriwk ghir les offres li f stock. Prix checkina <span class="ago">{e(d['checked_label'])}</span>.</p></div></li>
     <li><span>{I['ban']}</span><div><b>Bla liens sponsorisés</b><p>7ta boutique ma kat5elless bach tban hna. Kol souris tkhtarat 7it hiya ahsan wa7da f budget dyalha, machi 7it chi wa7ed dfe3.</p></div></li>
@@ -836,14 +838,14 @@ for i, t in enumerate(tiers):
         more_note = f" Kayna f {p['stores_in_stock']} boutiques, hna {len(o)} li ar5es."
     hi_p = max(x["price"] for x in o)
     rng = f" 7tal {dh(hi_p)}" if hi_p > o[0]["price"] else ""
-    ptitle = f"{p['name']}: prix f lMaghrib men {o[0]['price']} DH | Setup Motafar"
+    ptitle = f"{p['name']}: prix f l’Mghrib men {o[0]['price']} DH | Setup Motafar"
     pdesc = f"{p['name']} men {o[0]['price']} DH f {shops_word(p['stores_in_stock'])} marocaines. {p['why']}"
     pld = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "description": p["why"],
            "image": SITE_URL + img_src(k) if img_src(k).startswith("assets/") else img_src(k),
            "brand": {"@type": "Brand", "name": p.get("brand_key", "")},
            "offers": {"@type": "AggregateOffer", "priceCurrency": "MAD", "lowPrice": o[0]["price"],
                       "highPrice": max(x["price"] for x in o), "offerCount": len(o), "availability": "https://schema.org/InStock"}}
-    wa_p = "https://wa.me/?text=" + urllib.parse.quote(f"{p['name']} men {o[0]['price']} DH f lMaghrib 👇 {SITE_URL}souris/{k}.html?r=whatsapp")
+    wa_p = "https://wa.me/?text=" + urllib.parse.quote(f"{p['name']} men {o[0]['price']} DH f l’Mghrib 👇 {SITE_URL}souris/{k}.html?r=whatsapp")
     sp = [("Khit", "Bla khit" if p.get("wireless") else "B lkhit"), ("Wazn", p.get("weight") or "—"),
           ("Capteur", f"{num(p['dpi'])} DPI"), ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch")]
     alts = "".join(card(x["product"], R) for x in tiers if x["product"] != k)
