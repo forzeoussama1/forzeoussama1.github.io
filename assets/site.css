@@ -96,6 +96,22 @@ button,input,select{font:inherit;color:inherit}
 
 /* rows of cards */
 .row{margin-top:40px}
+.blist{margin-top:28px}
+.blist .row-h{flex-wrap:wrap;align-items:center}
+.blist h2{font-size:22px;font-weight:600}
+.blb{background:var(--y);color:#151515;padding:0 8px;border-radius:6px}
+.blc{font-size:15px;color:var(--muted);font-weight:500}
+.bltools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 13.5px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:#151515;border-color:#151515;color:var(--y)}
+.blsl{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted)}
+.blsort{font:600 13.5px Inter,sans-serif;padding:6px 8px;border:1.5px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink)}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card.bo,.card.fo{display:none}
+.srch .blist .card.bo{display:flex}
+.blnone{padding:24px;text-align:center;color:var(--muted)}
+@media (max-width:600px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.blist h2{font-size:18px}}
 .row-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:12px}
 .row-h h2{font-size:20px;font-weight:500}
 .row-h a{font-size:14px}

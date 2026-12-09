@@ -13,7 +13,7 @@ hh();addEventListener('resize',hh);
 if(pb&&pg&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var en=es[0];pb.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)}).observe(pg)}
 // banner: tap a budget, the card shows the best mouse for it
 var hbs=$$('.hb'),pks=$$('.pick');
-function pickB(a){hbs.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});pks.forEach(function(c){c.hidden=c.dataset.k!==a.dataset.k})}
+function pickB(a){hbs.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});pks.forEach(function(c){c.hidden=c.dataset.k!==a.dataset.k});if(window.blSet)blSet(a.dataset.b)}
 hbs.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();pickB(a)})});
 var qb0=q.get('b'),hb0=qb0&&$('.hb[data-b="'+qb0+'"]');if(hb0)pickB(hb0);
 // rails: arrow buttons
@@ -31,12 +31,24 @@ $$('a[data-shop]').forEach(function(a){a.addEventListener('click',function(){bea
 d.addEventListener('visibilitychange',function(){if(d.visibilityState==='visible'&&away&&fbar&&!ls('sm_fbar')){ls('sm_fbar','1');fbar.hidden=false;requestAnimationFrame(function(){fbar.classList.add('on')})}});
 if(fbar){$('.x',fbar).addEventListener('click',function(){fbar.classList.remove('on')})}
 
+// ---- budget list: every mouse within the chosen budget ----
+var bl=$('.blist');
+if(bl){var bg=$('.bgrid',bl),bcs=$$('.card',bg),bF={},hbon=$('.hb.on'),bB=hbon?+hbon.dataset.b:1e9,bsel=$('.blsort',bl);
+ function blU(){var n=0;bcs.forEach(function(c){var D=c.dataset,ok=+D.price<=bB,f=(!bF.wl||D.wire==='wl')&&(!bF.fps||D.uses.indexOf('fps')>-1)&&(!bF.light||(+D.w>0&&+D.w<70))&&(!bF.mmo||D.uses.indexOf('mmo')>-1);c.classList.toggle('bo',!ok);c.classList.toggle('fo',!f);if(ok&&f)n++});
+  $('.blc',bl).textContent='('+n+' souris)';$('.blnone',bl).hidden=n>0;var s=bsel.value;
+  bcs.slice().sort(function(a,b){var A=a.dataset,B=b.dataset;return s==='pa'?A.price-B.price:s==='pd'?B.price-A.price:(B.lv-A.lv)||(B.price-A.price)}).forEach(function(c){bg.appendChild(c)})}
+ window.blSet=function(b){bB=+b;$('.blb',bl).textContent=(+b).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' DH';blU()};
+ $$('.chip',bl).forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on?'true':'false');bF[c.dataset.f]=on;blU()})});
+ bsel.addEventListener('change',blU);
+ $$('.blreset',bl).forEach(function(b){b.addEventListener('click',function(){bF={};$$('.chip',bl).forEach(function(c){c.setAttribute('aria-pressed','false')});blU()})});
+ blU()}
+
 // ---- search: filter the rows of cards ----
 var rows=$$('[data-row]'),nores=$('.nores');
 if(rows.length){
  var search=$('.search input');
  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
- function apply(){var term=norm(search.value.trim()),any=false;
+ function apply(){var term=norm(search.value.trim()),any=false;document.body.classList.toggle('srch',!!term);
   rows.forEach(function(r){var n=0;$$('.card',r).forEach(function(c){var D=c.dataset,ok=!term||norm(D.name+' '+D.brand+' '+(D.wire==='wl'?'bla khit sans fil wireless':'b lkhit filaire')+' '+D.uses).indexOf(term)>-1;c.hidden=!ok;if(ok)n++});r.hidden=n===0;if(n)any=true});
   if(nores)nores.hidden=any}
  search.addEventListener('input',apply);
