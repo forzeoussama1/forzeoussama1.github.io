@@ -105,7 +105,8 @@ button,input,select{font:inherit;color:inherit}
 .cpr b{font-size:20px;font-weight:700;color:var(--price);margin-left:4px}
 .bpics b{color:var(--or)!important}
 .cshops{display:none}
-.cdisc{position:absolute;top:12px;left:12px;z-index:1;font-size:13px;color:var(--muted);font-weight:500}
+.cdisc,.cdisc0{display:block;height:20px;margin-right:40px;font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.card .cimg{margin-top:6px}
 .cmpi{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;background:var(--card);box-shadow:0 1px 6px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--blue);font-size:19px}
 .cmpi input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
 .cmpi:has(input:checked){background:var(--blue);color:#fff}
