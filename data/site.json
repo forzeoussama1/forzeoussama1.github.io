@@ -190,25 +190,47 @@
   "dae": {
    "name": "Razer DeathAdder Essential",
    "cat": "souris",
-   "img": "https://www.ultrapc.ma/18889-large_default/razer-deathadder-essential-noir.jpg",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": false,
+   "dpi": "6400",
+   "weight": "96 g",
+   "sensor": "Optique 6400 DPI",
+   "hz": "1000 Hz",
+   "ips": "220 IPS",
+   "buttons": "5",
+   "switches": "Mécaniques Razer (10 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "127 × 73 × 43 mm",
+   "conn": "USB (câble 1,8 m)",
+   "rgb": "Vert (1 couleur)",
+   "battery": "",
+   "level": 2.5,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "Sessions twal, yed kbira",
+   "why": "Chkel DeathAdder l m3rouf b prix sghir.",
+   "pros": [
+    "Chkel mri7 bzaf",
+    "Marque Razer, solide"
+   ],
+   "cons": [
+    "Ghir l droitiers",
+    "Capteur 3adi"
+   ],
+   "pick_if": [
+    "Bghiti chkel ergonomique rkhis",
+    "Yedek kbira"
+   ],
+   "bat_h": 0,
+   "extra": "",
    "offers": [
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 249,
-     "url": "https://www.ultrapc.ma/souris/1880-razer-deathadder-essential-noir.html"
-    },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 249,
      "url": "https://setupgame.ma/produit/razer-deathadder-essential/"
-    },
-    {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 249,
-     "url": "https://nextlevelpc.ma/souris/4633-razer-deathadder-essential-noir.html"
     },
     {
      "shop": "Techspace",
@@ -239,26 +261,64 @@
      "domain": "espacegamers.ma",
      "price": 249,
      "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 249,
+     "url": "https://gaminglab.ma/produit/razer-deathadder-essential-noir/"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 249,
+     "url": "https://lehardware.com/produit/razer-deathadder-essential-blanc/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 249,
+     "url": "https://pcportable.ma/product/razer-deathadder-essential-blanc-souris/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 249,
+     "url": "https://pcstore.ma/produit/razer-deathadder-essential-blanc-pcstorema/"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 299,
+     "url": "https://idergame.ma/produit/razer-deathadder-essential-blanc/"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 299,
+     "url": "https://inbit.ma/product/razer-deathadder-essential-souris-gamer-filaire-blanc-6400-dpi/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 299,
+     "url": "https://maxpc.ma/index.php/product/razer-deathadder-essential/"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 299,
+     "url": "https://osaka.ma/product/razer-deathadder-essential-noir/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 399,
+     "url": "https://progear.ma/produit/razer-deathadder-essential-noir/"
     }
    ],
-   "stores_in_stock": 17,
-   "wireless": false,
-   "dpi": "6400",
-   "weight": "96 g",
-   "extra": "Ergonomique",
-   "uses": [
-    "Kolchi"
-   ],
-   "for_": "Sessions twal, yed kbira",
-   "pros": [
-    "Chkel mri7 bzaf",
-    "Marque Razer, solide"
-   ],
-   "cons": [
-    "Ghir l droitiers",
-    "Ghir 5 boutons"
-   ],
-   "why": "Chkelha mri7 l les sessions twal, w men marque kbira."
+   "stores_in_stock": 15,
+   "img": "https://www.ultrapc.ma/18889-large_default/razer-deathadder-essential-noir.jpg"
   },
   "viper": {
    "name": "Razer Viper V3 HyperSpeed",
@@ -348,19 +408,46 @@
   "dav3": {
    "name": "Razer DeathAdder V3",
    "cat": "souris",
-   "img": "https://www.ultrapc.ma/23005-large_default/razer-deathadder-v3.jpg",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": false,
+   "dpi": "30000",
+   "weight": "59 g",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "750 IPS",
+   "buttons": "6",
+   "switches": "Razer optiques Gen-3",
+   "shape": "Ergonomique (droitier)",
+   "dims": "128 × 68 × 44 mm",
+   "conn": "USB (Speedflex 1,8 m)",
+   "rgb": "La",
+   "battery": "",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS compétitif b lkhit",
+   "why": "DeathAdder V3 b lkhit: 59 g w 8000 Hz.",
+   "pros": [
+    "Khfifa bzaf: 59 g",
+    "Capteur 30K + 8000 Hz"
+   ],
+   "cons": [
+    "B lkhit",
+    "Ghir l droitiers"
+   ],
+   "pick_if": [
+    "FPS compétitif b lkhit"
+   ],
+   "bat_h": 0,
+   "extra": "",
    "offers": [
     {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
-     "price": 599,
-     "url": "https://nextlevelpc.ma/souris/31972-razer-deathadder-v3.html"
-    },
-    {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
-     "price": 799,
-     "url": "https://www.ultrapc.ma/souris/5397-razer-deathadder-v3.html"
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 790,
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/"
     },
     {
      "shop": "SetupGame",
@@ -373,12 +460,6 @@
      "domain": "techspace.ma",
      "price": 799,
      "url": "https://techspace.ma/products/razer-deathadder-v3"
-    },
-    {
-     "shop": "PCStore",
-     "domain": "pcstore.ma",
-     "price": 790,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/"
     },
     {
      "shop": "AgaGaming",
@@ -397,26 +478,34 @@
      "domain": "bestmark.ma",
      "price": 799,
      "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 799,
+     "url": "https://idergame.ma/produit/13262/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 799,
+     "url": "https://maxpc.ma/index.php/product/razer-deathadder-v3/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 799,
+     "url": "https://pcportable.ma/product/razer-deathadder-v3-souris-gaming/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 799,
+     "url": "https://progear.ma/produit/souris-gaming-razer-deathadder-v3-noir/"
     }
    ],
-   "stores_in_stock": 12,
-   "wireless": false,
-   "dpi": "30000",
-   "weight": "59 g",
-   "extra": "8000 Hz",
-   "uses": [
-    "FPS"
-   ],
-   "for_": "FPS compétitif",
-   "pros": [
-    "Khfifa bzaf: 59 g",
-    "Capteur 30K + 8000 Hz"
-   ],
-   "cons": [
-    "B lkhit",
-    "Ghir l droitiers"
-   ],
-   "why": "Souris dyal les pros b prix ma7doud. Ila ma ky7tajch bla khit, hadi hiya."
+   "stores_in_stock": 10,
+   "img": "https://www.ultrapc.ma/23005-large_default/razer-deathadder-v3.jpg"
   },
   "sl2": {
    "name": "Logitech G Pro X Superlight 2",
@@ -1610,77 +1699,476 @@
   "gm300": {
    "name": "MSI Forge GM300",
    "cat": "souris",
-   "img": null,
+   "brand": "MSI",
+   "brand_key": "MSI",
+   "wireless": false,
+   "dpi": "7200",
+   "weight": "~86 g",
+   "sensor": "PixArt PAW3519",
+   "hz": "1000 Hz",
+   "ips": "—",
+   "buttons": "6",
+   "switches": "Omron (10 M clics)",
+   "shape": "Symétrique (droitier w gaucher)",
+   "dims": "125 × 66 × 40 mm",
+   "conn": "USB (câble 1,8 m)",
+   "rgb": "Ah (RGB)",
+   "battery": "",
+   "level": 2,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "L li bda f gaming",
+   "why": "Ar5es souris MSI m3a RGB w chkel ambidextre.",
+   "pros": [
+    "Rkhisa bzaf",
+    "Gauchers w droitiers"
+   ],
+   "cons": [
+    "Capteur 3adi",
+    "Machi l compétition"
+   ],
+   "pick_if": [
+    "Budget sghir bzaf",
+    "Nta gaucher"
+   ],
+   "bat_h": 0,
+   "extra": "",
    "offers": [
     {
-     "shop": "NextLevel PC",
-     "domain": "nextlevelpc.ma",
+     "shop": "Techspace",
+     "domain": "techspace.ma",
      "price": 149,
-     "url": "https://nextlevelpc.ma/souris/69487-msi-forge-gm300.html"
+     "url": "https://techspace.ma/products/msi-forge-gm300"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 149,
+     "url": "https://idergame.ma/produit/msi-forge-gm300-rgb/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 149,
+     "url": "https://maxpc.ma/index.php/product/msi-forge-gm300/"
+    },
+    {
+     "shop": "Myordi",
+     "domain": "myordi.ma",
+     "price": 149,
+     "url": "https://myordi.ma/product/msi-forge-gm300-optical-souris-gaming-gm300/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 149,
+     "url": "https://progear.ma/produit/msi-forge-gm300/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 169,
+     "url": "https://pcstore.ma/produit/msi-forge-gm300-noir-pcstorema/"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 179,
+     "url": "https://osaka.ma/product/souris-msi-forge-gm300/"
     }
    ],
-   "stores_in_stock": 9,
-   "wireless": null
+   "stores_in_stock": 7,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/msi-forge-gm300-souris.png?width=600"
   },
   "cobra": {
    "name": "Razer Cobra",
    "cat": "souris",
-   "img": null,
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": false,
+   "dpi": "8500",
+   "weight": "58 g",
+   "sensor": "Optique Razer 8500 DPI",
+   "hz": "1000 Hz",
+   "ips": "300 IPS",
+   "buttons": "6",
+   "switches": "Optiques Razer Gen-3",
+   "shape": "Symétrique (droitier)",
+   "dims": "119 × 62 × 38 mm",
+   "conn": "USB (Speedflex 1,8 m)",
+   "rgb": "Ah (Chroma)",
+   "battery": "",
+   "level": 3,
+   "uses": [
+    "FPS",
+    "Débutant"
+   ],
+   "for_": "FPS b budget sghir",
+   "why": "58 g w switches optiques b prix sghir.",
+   "pros": [
+    "Khfifa: 58 g",
+    "Switches optiques"
+   ],
+   "cons": [
+    "Sghira 3la yed kbira",
+    "Capteur 8500 DPI 3adi"
+   ],
+   "pick_if": [
+    "Yedek sghira wla mtwassta",
+    "Bghiti Razer khfifa rkhisa"
+   ],
+   "bat_h": 0,
+   "extra": "",
    "offers": [
     {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
      "price": 439,
-     "url": "https://www.ultrapc.ma/souris/5849-razer-cobra.html"
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 439,
+     "url": "https://techspace.ma/products/razer-cobra"
+    },
+    {
+     "shop": "Africa Gaming",
+     "domain": "africagaming.ma",
+     "price": 439,
+     "url": "https://africagaming.ma/razer-cobra/"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 439,
+     "url": "https://www.asus-store.ma/products/razer-cobra-noir"
+    },
+    {
+     "shop": "Espace Gamers",
+     "domain": "espacegamers.ma",
+     "price": 439,
+     "url": "https://espacegamers.ma/product/razer-cobra/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 439,
+     "url": "https://pcstore.ma/produit/razer-cobra-pcstorema/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 449,
+     "url": "https://gaminglab.ma/produit/razer-cobra-noir/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 490,
+     "url": "https://maxpc.ma/index.php/product/razer-cobra/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 499,
+     "url": "https://agagaming.ma/products/razer-cobra"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 499,
+     "url": "https://www.bestmark.ma/souris-avec-fil-gaming-razer-cobra-rz01-04650100-r3m18886419334095.html"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 499,
+     "url": "https://idergame.ma/produit/razer-cobra/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 499,
+     "url": "https://pcportable.ma/product/pcportable-ma-noir-souris-gaming-au-maroc/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 579,
+     "url": "https://progear.ma/produit/razer-cobra-souris-gaming-filaire-legere-8500-dpi/"
     }
    ],
-   "stores_in_stock": 15,
-   "wireless": null
+   "stores_in_stock": 13,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-cobra_82c2e08d-1e0c-4448-9141-39d9b22ecddf.jpg?width=600"
   },
   "v3prose": {
    "name": "Razer Viper V3 Pro SE",
    "cat": "souris",
-   "img": null,
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "35000",
+   "weight": "54 g",
+   "sensor": "Razer Focus Pro 35K Gen-2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "750 IPS",
+   "buttons": "6",
+   "switches": "Optiques Razer Gen-3",
+   "shape": "Symétrique (droitier)",
+   "dims": "127,1 × 63,9 × 39,9 mm",
+   "conn": "HyperSpeed 2.4G + USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~95 h)",
+   "level": 5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS pro, khfifa bzaf",
+   "why": "Viper V3 Pro b design SE: 54 g w 8000 Hz.",
+   "pros": [
+    "Khfifa bzaf: 54 g",
+    "8000 Hz bla khit"
+   ],
+   "cons": [
+    "Bla RGB",
+    "Ghir 6 boutons"
+   ],
+   "pick_if": [
+    "Katl3ab FPS b jdiya",
+    "Bghiti a khaff souris pro"
+   ],
+   "bat_h": 95,
+   "extra": "",
    "offers": [
     {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
+     "shop": "Techspace",
+     "domain": "techspace.ma",
      "price": 999,
-     "url": "https://www.ultrapc.ma/souris/12184-razer-viper-v3-pro-se-noir.html"
+     "url": "https://techspace.ma/products/razer-viper-v3-pro-se-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 999,
+     "url": "https://www.asus-store.ma/products/razer-viper-v3-pro-se"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 999,
+     "url": "https://pcportable.ma/product/razer-viper-v3-pro-se-noir-souris-gaming/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 999,
+     "url": "https://pcstore.ma/produit/razer-viper-v3-pro-se/"
     }
    ],
-   "stores_in_stock": 6,
-   "wireless": null
+   "stores_in_stock": 4,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-viper-v3-pro-se-98133-1.jpg?width=600"
   },
   "dav3pro": {
    "name": "Razer DeathAdder V3 Pro",
    "cat": "souris",
-   "img": null,
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "30000",
+   "weight": "63 g",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "1000 Hz (4000/8000 b dongle)",
+   "ips": "750 IPS",
+   "buttons": "5",
+   "switches": "Razer optiques Gen-3",
+   "shape": "Ergonomique (droitier)",
+   "dims": "128 × 68 × 44 mm",
+   "conn": "HyperSpeed 2.4G + USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~90 h)",
+   "level": 4.5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS pro bla khit",
+   "why": "Souris dyal bzaf dyal les pros: chkel DeathAdder bla khit.",
+   "pros": [
+    "Bla khit w 63 g",
+    "Capteur 30K"
+   ],
+   "cons": [
+    "Ghir 5 boutons",
+    "V4 Pro jdida w ahsan"
+   ],
+   "pick_if": [
+    "Bghiti DeathAdder pro b a9al mn V4",
+    "Yedek kbira"
+   ],
+   "bat_h": 90,
+   "extra": "",
    "offers": [
     {
-     "shop": "UltraPC",
-     "domain": "ultrapc.ma",
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
      "price": 1249,
-     "url": "https://www.ultrapc.ma/souris/5065-razer-deathadder-v3-pro-noir.html"
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-pro-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1249,
+     "url": "https://techspace.ma/products/razer-deathadder-v3-pro-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1249,
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-pro-noir"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 1249,
+     "url": "https://lehardware.com/produit/razer-deathadder-v3-pro-noir/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1249,
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-pro-pcstorema/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1299,
+     "url": "https://pcportable.ma/product/razer-deathadder-v3-pro-blanc-souris-gaming/"
+    },
+    {
+     "shop": "Qwerty",
+     "domain": "qwerty.ma",
+     "price": 1399,
+     "url": "https://qwerty.ma/product/razer-deathadder-v3-pro-fortnite-edition/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1599,
+     "url": "https://agagaming.ma/products/razer-deathadder-v3-pro-noir"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1849,
+     "url": "https://progear.ma/produit/razer-deathadder-v3-pro-noir/"
     }
    ],
-   "stores_in_stock": 10,
-   "wireless": null
+   "stores_in_stock": 9,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/https_3A_2F_2Fmedias-p1.phoenix.razer.com_2Fsys-master-phoenix-images-container_2Fh79_2Fhaf_2F9529652674590_2Fdeathadder-v3-2-500x500.png?width=600"
   },
   "x2ss": {
    "name": "Logitech G Pro X2 Superstrike",
    "cat": "souris",
-   "img": null,
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "44000",
+   "weight": "61 g",
+   "sensor": "Logitech HERO 2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "888 IPS",
+   "buttons": "5",
+   "switches": "HITS inductifs analogiques (haptique)",
+   "shape": "Symétrique (droitier)",
+   "dims": "125 × 63,5 × 40 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~90 h)",
+   "level": 5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS compétitif",
+   "why": "Clics analogiques: t9der tbdel 9adach khassek tbrek bach yclicki.",
+   "pros": [
+    "Clic sri3 bzaf (analogique)",
+    "HERO 2 + 8000 Hz"
+   ],
+   "cons": [
+    "Ghalya bzaf",
+    "Ghir 5 boutons"
+   ],
+   "pick_if": [
+    "Bghiti a7dath technologie",
+    "Katl3ab compétition"
+   ],
+   "bat_h": 0,
+   "extra": "",
    "offers": [
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1849,
      "url": "https://pcstore.ma/produit/logitech-g-pro-x2-superstrike/"
+    },
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1899,
+     "url": "https://setupgame.ma/produit/souris-logitech-g-pro-x2-superstrike-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1899,
+     "url": "https://techspace.ma/products/logitech-g-pro-x2-superstrike"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1899,
+     "url": "https://agagaming.ma/products/logitech-g-pro-x2-superstrike-lightspeed"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1899,
+     "url": "https://www.asus-store.ma/products/logitech-g-pro-x2-superstrike"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 1899,
+     "url": "https://idergame.ma/produit/logitech-g-pro-x2-superstrike/"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 1899,
+     "url": "https://lehardware.com/produit/logitech-g203-lightsync/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1899,
+     "url": "https://pcportable.ma/product/logitech-g-pro-x2-superstrike/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1899,
+     "url": "https://progear.ma/produit/logitech-pro-x2-superstrike-lightspeed/"
+    },
+    {
+     "shop": "Qwerty",
+     "domain": "qwerty.ma",
+     "price": 2599,
+     "url": "https://qwerty.ma/product/logitech-g-pro-x2-superstrike/"
     }
    ],
-   "stores_in_stock": 12,
-   "wireless": null
+   "stores_in_stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/logitech-g-pro-x2-superstrike-98030-1.jpg?width=600"
   },
   "gk110": {
    "name": "MSI Forge GK110",
@@ -2109,6 +2597,2175 @@
    "stores_in_stock": 14,
    "img_src": "https://cdn.shopify.com/s/files/1/0551/1253/2125/files/p1.png?v=1762266395&width=800",
    "img_local": "assets/img/g413.webp"
+  },
+  "g502x": {
+   "name": "Logitech G502 X",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": false,
+   "dpi": "25600",
+   "weight": "89 g",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "13",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Ergonomique (droitier)",
+   "dims": "131,4 × 79,2 × 41,1 mm",
+   "conn": "USB (câble 2,1 m)",
+   "rgb": "La",
+   "battery": "",
+   "level": 3.5,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO w raccourcis",
+   "why": "G502 jdida: khfif mn l Hero b 30 g, w 13 bouton.",
+   "pros": [
+    "13 bouton t9der tprogrammihom",
+    "Khfif l chkel dyalo: 89 g"
+   ],
+   "cons": [
+    "B lkhit",
+    "Kbira 3la yed sghira"
+   ],
+   "pick_if": [
+    "Bghiti bzaf dyal les boutons",
+    "Katl3ab MMO wla katdir montage"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 499,
+     "url": "https://setupgame.ma/produit/logitech-g502x-blanc-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 499,
+     "url": "https://techspace.ma/products/logitech-g-g502x-blanc"
+    },
+    {
+     "shop": "Africa Gaming",
+     "domain": "africagaming.ma",
+     "price": 499,
+     "url": "https://africagaming.ma/logitech-g502-x-white/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 499,
+     "url": "https://www.bestmark.ma/souris-gamer-avec-fil-logitech-g502x-blanc-910-006147.html"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 499,
+     "url": "https://osaka.ma/product/logitech-g-g502x-blanc/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 499,
+     "url": "https://pcstore.ma/produit/logitech-g502-x-blanc/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 499,
+     "url": "https://progear.ma/produit/logitech-g502-x-blanc/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 569,
+     "url": "https://agagaming.ma/products/logitech-g-g502x-blanc"
+    },
+    {
+     "shop": "Espace Gamers",
+     "domain": "espacegamers.ma",
+     "price": 569,
+     "url": "https://espacegamers.ma/product/logitech-g-g502x-black/"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 569,
+     "url": "https://inbit.ma/product/logitech-g502-x-souris-filaire-gaming-blanc/"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 569,
+     "url": "https://lehardware.com/produit/logitech-g-g502x-noir/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 569,
+     "url": "https://pcportable.ma/product/logitech-g-g502x-blanc/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 690,
+     "url": "https://maxpc.ma/index.php/product/logitech-g-g502x/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 699,
+     "url": "https://gaminglab.ma/produit/logitech-g-g502x-noir/"
+    },
+    {
+     "shop": "Myordi",
+     "domain": "myordi.ma",
+     "price": 799,
+     "url": "https://myordi.ma/product/logitech-g502-x-gaming-souris-hero-25k-910-006136/"
+    }
+   ],
+   "stores_in_stock": 15,
+   "img": "https://cdn.shopify.com/s/files/1/0823/4840/9153/files/logitech-g-g502x-noir-souris.jpg?width=600"
+  },
+  "g502xls": {
+   "name": "Logitech G502 X Lightspeed",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "25600",
+   "weight": "102 g",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "13",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Ergonomique (droitier)",
+   "dims": "131,4 × 79,2 × 41,1 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~140 h)",
+   "level": 4,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO bla khit",
+   "why": "G502 X bla khit, batterie katdom bzaf.",
+   "pros": [
+    "Bla khit w 13 bouton",
+    "Batterie ~140 sa3a"
+   ],
+   "cons": [
+    "T9ila: 102 g",
+    "Ghalya 3la MMO"
+   ],
+   "pick_if": [
+    "Bghiti G502 bla khit",
+    "Ma bghitich RGB"
+   ],
+   "bat_h": 140,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 1190,
+     "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-lightspeed-blanc/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1199,
+     "url": "https://www.bestmark.ma/souris-gamer-sans-fil-logitech-g502-x-lightspeed-noir-910-006181.html"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 1199,
+     "url": "https://inbit.ma/product/logitech-g502-x-lightspeed-souris-sans-fil-gaming-blanc/"
+    },
+    {
+     "shop": "Qwerty",
+     "domain": "qwerty.ma",
+     "price": 1250,
+     "url": "https://qwerty.ma/product/logitech-g-g502-x-lightspeed-souris-gaming-sans-fil/"
+    }
+   ],
+   "stores_in_stock": 4,
+   "img": "https://cdn.shopify.com/s/files/1/0823/4840/9153/files/logitech-g-g502x-noir-souris.jpg?width=600"
+  },
+  "g502xplus": {
+   "name": "Logitech G502 X Plus",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "25600",
+   "weight": "106 g",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "13",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Ergonomique (droitier)",
+   "dims": "131,4 × 79,2 × 41,1 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "Ah (LIGHTSYNC)",
+   "battery": "Katcharji (~130 h)",
+   "level": 4,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO bla khit m3a RGB",
+   "why": "A9wa G502: bla khit, RGB w 13 bouton.",
+   "pros": [
+    "Bla khit + RGB",
+    "13 bouton"
+   ],
+   "cons": [
+    "T9ila: 106 g",
+    "Ghalya"
+   ],
+   "pick_if": [
+    "Bghiti G502 kamla b RGB",
+    "Katl3ab MMO/MOBA"
+   ],
+   "bat_h": 130,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1289,
+     "url": "https://pcstore.ma/produit/logitech-g502x-plus-lightspeed-wireless-rgb-noir/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 1290,
+     "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-plus-noir/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1299,
+     "url": "https://techspace.ma/products/logitech-g-g502x-plus-blanc"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1299,
+     "url": "https://agagaming.ma/products/logitech-g502x-plus-lightspeed-rgb-blanc"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1299,
+     "url": "https://www.asus-store.ma/products/logitech-g-g502x-plus-noir"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1299,
+     "url": "https://www.bestmark.ma/logitech-souris-gaming-g502-x-plus-blanc-910-006172.html"
+    },
+    {
+     "shop": "Espace Gamers",
+     "domain": "espacegamers.ma",
+     "price": 1299,
+     "url": "https://espacegamers.ma/product/logitech-g-g502x-plus-black-gaming-mouse/"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 1299,
+     "url": "https://osaka.ma/product/logitech-g502-x-plus-lightspeed-white-souris-gaming-sans-fil/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1299,
+     "url": "https://pcportable.ma/product/logitech-g-g502-x-plus-noir/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1469,
+     "url": "https://progear.ma/produit/souris-gamer-logitech-g502-x-plus-technologie-lightforce/"
+    }
+   ],
+   "stores_in_stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/logitech-g-g502x-plus-noir.jpg?width=600"
+  },
+  "g502ls": {
+   "name": "Logitech G502 Lightspeed",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "25600",
+   "weight": "114 g",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "11",
+   "switches": "Mécaniques",
+   "shape": "Ergonomique (droitier)",
+   "dims": "132 × 75 × 40 mm",
+   "conn": "LIGHTSPEED 2.4G",
+   "rgb": "Ah (LIGHTSYNC)",
+   "battery": "Katcharji (~60 h)",
+   "level": 3.5,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO bla khit",
+   "why": "L G502 l9dima bla khit. Lyoum G502 X Lightspeed ahsan.",
+   "pros": [
+    "Bla khit w 11 bouton",
+    "Poids t9der tbdlhom"
+   ],
+   "cons": [
+    "T9ila: 114 g",
+    "G502 X Lightspeed jdida w mzyana ktar"
+   ],
+   "pick_if": [
+    "L9itiha b prix mzyan",
+    "Bghiti chkel G502 l9dim"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1449,
+     "url": "https://agagaming.ma/products/logitech-wireless-g502-lightspeed-gaming-mouse-prix-maroc"
+    },
+    {
+     "shop": "Petitsprix",
+     "domain": "petitsprix.ma",
+     "price": 1590,
+     "url": "https://www.petitsprix.ma/logitech-g502-lightspeed-wireless-gaming-mouse-black-ewr2/"
+    }
+   ],
+   "stores_in_stock": 2,
+   "img_local": "assets/img/g502h.webp"
+  },
+  "g309": {
+   "name": "Logitech G309 Lightspeed",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "25600",
+   "weight": "86 g (m3a pile)",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "6",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Symétrique (droitier)",
+   "dims": "117 × 62 × 39 mm",
+   "conn": "LIGHTSPEED 2.4G + Bluetooth",
+   "rgb": "La",
+   "battery": "Pile AA (~600 h)",
+   "level": 4,
+   "uses": [
+    "FPS",
+    "Débutant"
+   ],
+   "for_": "Kolchi, bla khit",
+   "why": "L jdida dyal G305: capteur 25K w pile katdom ~600 sa3a.",
+   "pros": [
+    "Pile wa7da katdom ~600 sa3a",
+    "Bluetooth + LIGHTSPEED"
+   ],
+   "cons": [
+    "Ma katcharjich: pile",
+    "86 g m3a pile"
+   ],
+   "pick_if": [
+    "Bghiti bla khit ma tcharjich",
+    "Bghiti mzyana ktar mn G305"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 449,
+     "url": "https://setupgame.ma/produit/logitech-g309-lightspeed-noir/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 449,
+     "url": "https://techspace.ma/products/logitech-g-g309-lightspeed-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 449,
+     "url": "https://www.asus-store.ma/products/logitech-g-g309-lightspeed-blanc"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 449,
+     "url": "https://www.bestmark.ma/logitech-g309-lightspeed-blanc-910-007208.html"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 449,
+     "url": "https://osaka.ma/product/logitech-g309-lightspeed-white-wireless-gaming-mouse/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 449,
+     "url": "https://pcstore.ma/produit/logitech-g309-lightspeed-noir-maroc-pcstore/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 449,
+     "url": "https://progear.ma/produit/logitech-g309-lightspeed-black-sans-fil-ultra-rapide/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 599,
+     "url": "https://agagaming.ma/products/logitech-g-g309-lightspeed-noir"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 599,
+     "url": "https://gaminglab.ma/produit/logitech-g-g309-lightspeed-noir/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 599,
+     "url": "https://pcportable.ma/product/logitech-g309-lightspeed-blanche-sans-fil-ultra-rapide-precision-hero-25k/"
+    },
+    {
+     "shop": "Maydan",
+     "domain": "maydan.ma",
+     "price": 690,
+     "url": "https://www.maydan.ma/products/souris-logitech-g309-sans-fil-blanc-910-007208"
+    }
+   ],
+   "stores_in_stock": 11,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/logitech-g-g309-lightspeed-noir-94117-1.jpg?width=600"
+  },
+  "gpro2": {
+   "name": "Logitech G Pro 2 Lightspeed",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "44000",
+   "weight": "80 g",
+   "sensor": "Logitech HERO 2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "888 IPS",
+   "buttons": "8",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Ambidextre (droitier w gaucher)",
+   "dims": "125 × 63,5 × 40 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "Ah (LIGHTSYNC)",
+   "battery": "Katcharji (~95 h)",
+   "level": 4.5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS, droitier w gaucher",
+   "why": "Pro dyal les gauchers: boutons jnab kayt7aydo w kayrj3o.",
+   "pros": [
+    "Mzyana l gauchers",
+    "HERO 2 + 8000 Hz"
+   ],
+   "cons": [
+    "80 g: t9ila mn Superlight",
+    "Ghalya"
+   ],
+   "pick_if": [
+    "Nta gaucher",
+    "Bghiti RGB f souris pro"
+   ],
+   "bat_h": 95,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1249,
+     "url": "https://setupgame.ma/produit/souris-wireless-logitech-pro-2-lightspeed-rose/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1249,
+     "url": "https://techspace.ma/products/logitech-pro-2-lightspeed-wireless-pink"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1249,
+     "url": "https://agagaming.ma/products/logitech-pro-2-lightspeed-rgb-blanc"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1249,
+     "url": "https://www.asus-store.ma/products/logitech-pro-2-lightspeed-wireless-noir"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1249,
+     "url": "https://www.bestmark.ma/logitech-g-pro-2-lightspeed-souris-gaming-sans-fil-blanc-910-007303.html"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 1249,
+     "url": "https://osaka.ma/product/logitech-g-pro-2-lightspeed-black-souris-gaming-sans-fil/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1249,
+     "url": "https://pcstore.ma/produit/logitech-pro-2-lightspeed-wireless-noir-pcstorema/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1249,
+     "url": "https://progear.ma/produit/logitech-pro-2-lightspeed-wireless-noir/"
+    }
+   ],
+   "stores_in_stock": 8,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/logitech-pro-2-lightspeed-rgb-rose-97454-1.jpg?width=600"
+  },
+  "sl2dex": {
+   "name": "Logitech G Pro X Superlight 2 DEX",
+   "cat": "souris",
+   "brand": "Logitech",
+   "brand_key": "Logitech",
+   "wireless": true,
+   "dpi": "44000",
+   "weight": "60 g",
+   "sensor": "Logitech HERO 2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "888 IPS",
+   "buttons": "5",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Ergonomique (droitier)",
+   "dims": "125,8 × 67,7 × 43,9 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~95 h)",
+   "level": 5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS pro, yed kbira",
+   "why": "Superlight 2 b chkel ergonomique, l chi yed kbira.",
+   "pros": [
+    "60 g w HERO 2",
+    "Chkel mri7 l droitiers"
+   ],
+   "cons": [
+    "Ghir l droitiers",
+    "Ghalya"
+   ],
+   "pick_if": [
+    "Katchedd souris b palm/claw",
+    "Bghiti Superlight b chkel DeathAdder"
+   ],
+   "bat_h": 95,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1499,
+     "url": "https://techspace.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-white"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1499,
+     "url": "https://www.asus-store.ma/products/logitech-pro-x-superlight-2-dex-blanc"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1499,
+     "url": "https://www.bestmark.ma/souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-dex-910-007358.html"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 1499,
+     "url": "https://lehardware.com/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-white/"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 1499,
+     "url": "https://osaka.ma/product/logitech-g-pro-x-superlight-2-dex-black-souris-gaming-sans-fil/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1499,
+     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-dex-blanc-pcstorema-maroc/"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 1599,
+     "url": "https://idergame.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-noir/"
+    },
+    {
+     "shop": "Maydan",
+     "domain": "maydan.ma",
+     "price": 1690,
+     "url": "https://www.maydan.ma/products/souris-logitech-pro-x-superlight-2-dex-sans-fil-gaming-blanc-910-007366"
+    },
+    {
+     "shop": "Africa Gaming",
+     "domain": "africagaming.ma",
+     "price": 1699,
+     "url": "https://africagaming.ma/logitech-pro-x-superlight-2-dex/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1699,
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-black"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 1699,
+     "url": "https://gaminglab.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 1699,
+     "url": "https://maxpc.ma/index.php/product/logitech-g-pro-x-superlight-2-dex-lightspeed-blanc/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1699,
+     "url": "https://pcportable.ma/product/logitech-g-pro-x-superlight-2-lightspeed-dex-black/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1699,
+     "url": "https://progear.ma/produit/logitech-g-pro-x-superlight-2-dex-blanc/"
+    }
+   ],
+   "stores_in_stock": 14,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/pro-x-superlight-2-dex-mouse-top-angle-white-gallery-1.png?width=600"
+  },
+  "dav2x": {
+   "name": "Razer DeathAdder V2 X HyperSpeed",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "14000",
+   "weight": "76 g (m3a pile)",
+   "sensor": "Razer 5G Advanced 14K",
+   "hz": "1000 Hz",
+   "ips": "300 IPS",
+   "buttons": "7",
+   "switches": "Mécaniques Razer Gen-2",
+   "shape": "Ergonomique (droitier)",
+   "dims": "127 × 61,7 × 42,7 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth",
+   "rgb": "La",
+   "battery": "Pile AA (~235 h)",
+   "level": 3,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "Bla khit, budget mtwasset",
+   "why": "DeathAdder bla khit b pile, katdom bzaf.",
+   "pros": [
+    "Bla khit + Bluetooth",
+    "Pile katdom ~235 sa3a"
+   ],
+   "cons": [
+    "Capteur 9dim chwiya",
+    "Ghir l droitiers"
+   ],
+   "pick_if": [
+    "Bghiti Razer bla khit rkhisa",
+    "Katkhdem 3la PC w laptop"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 499,
+     "url": "https://setupgame.ma/produit/razer-deathadder-v2-x-hyperspeed/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 499,
+     "url": "https://techspace.ma/products/razer-deathadder-v2-x-hyperspeed"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 499,
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v2-x-hyperspeed"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 499,
+     "url": "https://pcstore.ma/produit/razer-deathadder-v2-x-hyperspeed-pcstorema/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 599,
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gamer-razer-deathadder-v2-x-hyperspeed-8886419333630rz01-04130100-r3u1.html"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 829,
+     "url": "https://agagaming.ma/products/razer-deathadder-v2-x-hyperspeed-prix-maroc"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 829,
+     "url": "https://pcportable.ma/product/razer-deathadder-v2-x-hyperspeed-souris/"
+    }
+   ],
+   "stores_in_stock": 7,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/https_3A_2F_2Fmedias-p1.phoenix.razer.com_2Fsys-master-phoenix-images-container_2Fhe8_2Fh51_2F9250345058334_2Fdeathadder-v2-x-hyperspeed-500x500.png?width=600"
+  },
+  "basx": {
+   "name": "Razer Basilisk V3 X HyperSpeed",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "18000",
+   "weight": "83 g (m3a pile)",
+   "sensor": "Razer 5G Advanced 18K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "9",
+   "switches": "Mécaniques Razer Gen-2",
+   "shape": "Ergonomique (droitier)",
+   "dims": "130 × 60 × 42 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth",
+   "rgb": "Ah (Chroma, 1 zone)",
+   "battery": "Pile AA (~285 h)",
+   "level": 3.5,
+   "uses": [
+    "MMO",
+    "Débutant"
+   ],
+   "for_": "Kolchi bla khit, bzaf dyal boutons",
+   "why": "Basilisk bla khit b 9 bouton w pile katdom.",
+   "pros": [
+    "9 bouton + Bluetooth",
+    "Pile ~285 sa3a"
+   ],
+   "cons": [
+    "Ghir l droitiers",
+    "Molette 3adiya (bla free-spin)"
+   ],
+   "pick_if": [
+    "Bghiti bla khit b boutons ktar",
+    "Katl3ab w katkhdem"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 669,
+     "url": "https://techspace.ma/products/razer-basilisk-v3-x-hyperspeed"
+    },
+    {
+     "shop": "Espace Gamers",
+     "domain": "espacegamers.ma",
+     "price": 669,
+     "url": "https://espacegamers.ma/product/razer-basilisk-v3-x-hyperspeed-wireless/"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 669,
+     "url": "https://lehardware.com/produit/razer-basilisk-v3-x-hyperspeed/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 669,
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-x-hyperspeed-pcstorema/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 699,
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-basilisk-v3-x-hyperspeed-8886419334316rz01-04870100-r3g1.html"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 699,
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-x-hyperspeed-souris/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 790,
+     "url": "https://gaminglab.ma/produit/razer-basilisk-v3-x-hyperspeed/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 790,
+     "url": "https://maxpc.ma/index.php/product/razer-basilisk-v3-x-hyperspeed/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 799,
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-x-hyperspeed-prix-maroc"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 799,
+     "url": "https://inbit.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gamer-sans-fil/"
+    },
+    {
+     "shop": "Myordi",
+     "domain": "myordi.ma",
+     "price": 799,
+     "url": "https://myordi.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gaming-8886419334316/"
+    },
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 799,
+     "url": "https://osaka.ma/product/razer-basilisk-v3-x-hyperspeed/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 799,
+     "url": "https://progear.ma/produit/razer-souris-basilisk-v3-x-hyperspeed/"
+    }
+   ],
+   "stores_in_stock": 13,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-basilisk-v3-x-hyperspeed_1.jpg?width=600"
+  },
+  "basv3": {
+   "name": "Razer Basilisk V3",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": false,
+   "dpi": "26000",
+   "weight": "101 g",
+   "sensor": "Razer Focus+ 26K",
+   "hz": "1000 Hz",
+   "ips": "650 IPS",
+   "buttons": "11",
+   "switches": "Optiques Razer Gen-2",
+   "shape": "Ergonomique (droitier)",
+   "dims": "130 × 60 × 42,5 mm",
+   "conn": "USB (Speedflex 1,8 m)",
+   "rgb": "Ah (Chroma, 11 zones)",
+   "battery": "",
+   "level": 4,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO, RGB, molette smart",
+   "why": "11 bouton, molette katdor b rasha w RGB zwin.",
+   "pros": [
+    "11 bouton + molette free-spin",
+    "RGB 11 zones"
+   ],
+   "cons": [
+    "B lkhit",
+    "T9ila: 101 g"
+   ],
+   "pick_if": [
+    "Bghiti bzaf dyal boutons b prix mzyan",
+    "Kat7ebb RGB"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 449,
+     "url": "https://techspace.ma/products/razer-basilisk-v3"
+    },
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 499,
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/"
+    },
+    {
+     "shop": "Africa Gaming",
+     "domain": "africagaming.ma",
+     "price": 499,
+     "url": "https://africagaming.ma/razer-basilisk-v3/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 499,
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 499,
+     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1"
+    },
+    {
+     "shop": "Espace Gamers",
+     "domain": "espacegamers.ma",
+     "price": 499,
+     "url": "https://espacegamers.ma/product/razer-basilisk-v3/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 499,
+     "url": "https://gaminglab.ma/produit/razer-basilisk-v3/"
+    },
+    {
+     "shop": "Lehardware",
+     "domain": "lehardware.com",
+     "price": 499,
+     "url": "https://lehardware.com/produit/razer-basilisk-v3-2/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 499,
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-souris-gaming/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 499,
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pcstorema/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 599,
+     "url": "https://www.bestmark.ma/souris-avec-fil-razer-basilisk-v3-8886419333487rz01-04000100-r3m1.html"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 599,
+     "url": "https://idergame.ma/produit/razer-basilisk-v3/"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 599,
+     "url": "https://inbit.ma/product/razer-basilisk-v3-souris-gamer-26000-dpi-rgb/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 599,
+     "url": "https://progear.ma/produit/razer-basilisk-v3/"
+    },
+    {
+     "shop": "SmartMarket",
+     "domain": "smartmarket.ma",
+     "price": 679,
+     "url": "https://smartmarket.ma/p/razer-basilisk-v3-2/"
+    }
+   ],
+   "stores_in_stock": 15,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-basilisk-v3-og-image.jpg?width=600"
+  },
+  "basv3pro": {
+   "name": "Razer Basilisk V3 Pro",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "30000",
+   "weight": "112 g",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "1000 Hz",
+   "ips": "750 IPS",
+   "buttons": "11",
+   "switches": "Optiques Razer Gen-3",
+   "shape": "Ergonomique (droitier)",
+   "dims": "130 × 75,4 × 42,5 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth + USB-C",
+   "rgb": "Ah (Chroma, 13 zones)",
+   "battery": "Katcharji (~90 h)",
+   "level": 4.5,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO bla khit premium",
+   "why": "A9wa Basilisk: bla khit, 11 bouton w RGB.",
+   "pros": [
+    "Bla khit + Bluetooth",
+    "11 bouton, molette smart"
+   ],
+   "cons": [
+    "T9ila: 112 g",
+    "Ghalya"
+   ],
+   "pick_if": [
+    "Bghiti souris MMO premium",
+    "Kat7ebb RGB"
+   ],
+   "bat_h": 90,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1299,
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3-pro-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1299,
+     "url": "https://techspace.ma/products/razer-basilisk-v3-pro"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1299,
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pro-pcstorema/"
+    },
+    {
+     "shop": "Myordi",
+     "domain": "myordi.ma",
+     "price": 1699,
+     "url": "https://myordi.ma/product/razer-basilisk-v3-pro-black-souris-gaming-8886419333487/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1699,
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-pro-noir-souris-gamer/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1699,
+     "url": "https://progear.ma/produit/razer-souris-sans-fil-basilisk-v3-pro/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1799,
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-pro"
+    }
+   ],
+   "stores_in_stock": 7,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-basilisk-v3-pro-blanc-95695-1.jpg?width=600"
+  },
+  "cobrapro": {
+   "name": "Razer Cobra Pro",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "30000",
+   "weight": "77 g",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "1000 Hz (4000 b dongle)",
+   "ips": "750 IPS",
+   "buttons": "8",
+   "switches": "Optiques Razer Gen-3",
+   "shape": "Symétrique (droitier)",
+   "dims": "119,6 × 62,5 × 38,1 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth + USB-C",
+   "rgb": "Ah (Chroma, 11 zones)",
+   "battery": "Katcharji (~170 h)",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "Bla khit + RGB, yed sghira",
+   "why": "Cobra bla khit b capteur 30K w RGB.",
+   "pros": [
+    "Bla khit + Bluetooth",
+    "Capteur 30K w RGB"
+   ],
+   "cons": [
+    "77 g",
+    "Sghira 3la yed kbira"
+   ],
+   "pick_if": [
+    "Yedek sghira",
+    "Bghiti RGB f souris bla khit"
+   ],
+   "bat_h": 170,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1390,
+     "url": "https://pcstore.ma/produit/razer-cobra-pro-pcstorema/"
+    },
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1399,
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-pro-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1399,
+     "url": "https://techspace.ma/products/razer-cobra-pro-blanc"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 1399,
+     "url": "https://agagaming.ma/products/razer-cobra-pro"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1399,
+     "url": "https://www.asus-store.ma/products/razer-cobra-pro-blanc"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1399,
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-cobra-pro-rz01-04660100-r3g18886419334125.html"
+    },
+    {
+     "shop": "Inbit",
+     "domain": "inbit.ma",
+     "price": 1399,
+     "url": "https://inbit.ma/product/razer-cobra-pro-souris-sans-fil-gamer-30000-dpi/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1399,
+     "url": "https://pcportable.ma/product/razer-cobra-pro-blanc-souris-gaming/"
+    },
+    {
+     "shop": "SmartMarket",
+     "domain": "smartmarket.ma",
+     "price": 1699,
+     "url": "https://smartmarket.ma/p/razer-cobra-pro-blanc/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1749,
+     "url": "https://progear.ma/produit/razer-cobra-pro-souris-gaming-sans-fil-rgb-chroma/"
+    }
+   ],
+   "stores_in_stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-cobra-pro.jpg?width=600"
+  },
+  "orochi": {
+   "name": "Razer Orochi V2",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "18000",
+   "weight": "~70 g m3a pile (60 g bla pile)",
+   "sensor": "Razer 5G Advanced 18K",
+   "hz": "1000 Hz",
+   "ips": "450 IPS",
+   "buttons": "6",
+   "switches": "Mécaniques Razer Gen-2",
+   "shape": "Symétrique (droitier)",
+   "dims": "108 × 60 × 38 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth",
+   "rgb": "La",
+   "battery": "Pile AA/AAA (~950 h)",
+   "level": 3.5,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "Laptop w safar, bla khit",
+   "why": "Sghira, bla khit, w pile katdom chhour.",
+   "pros": [
+    "Pile ~950 sa3a",
+    "Bluetooth + 2.4G"
+   ],
+   "cons": [
+    "Sghira bzaf 3la yed kbira",
+    "Machi l compétition"
+   ],
+   "pick_if": [
+    "Katl3ab 3la laptop",
+    "Bghiti souris sghira katsafer m3ak"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 499,
+     "url": "https://techspace.ma/products/razer-orochi-v2-wireless-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 499,
+     "url": "https://www.asus-store.ma/products/razer-orochi-v2-noir-2026"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 499,
+     "url": "https://pcstore.ma/produit/razer-orochi-v2-noir/"
+    },
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 799,
+     "url": "https://setupgame.ma/produit/razer-sans-fil-orochi-v2-blanc/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 799,
+     "url": "https://progear.ma/produit/razer-souris-sans-fil-orochi-v2-noir/"
+    }
+   ],
+   "stores_in_stock": 5,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-orochi-v2-noir-2026-98552-1.jpg?width=600"
+  },
+  "nagav2": {
+   "name": "Razer Naga V2 HyperSpeed",
+   "cat": "souris",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": true,
+   "dpi": "30000",
+   "weight": "95 g (m3a pile)",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "1000 Hz",
+   "ips": "750 IPS",
+   "buttons": "19",
+   "switches": "Mécaniques Razer Gen-2",
+   "shape": "Ergonomique (droitier)",
+   "dims": "119 × 75 × 43 mm",
+   "conn": "HyperSpeed 2.4G + Bluetooth",
+   "rgb": "La",
+   "battery": "Pile AA (~400 h)",
+   "level": 4,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "MMO (WoW, LoL...)",
+   "why": "12 bouton f jnab l MMO, bla khit.",
+   "pros": [
+    "19 bouton (12 f jnab)",
+    "Pile ~400 sa3a"
+   ],
+   "cons": [
+    "Ghir l MMO",
+    "T9ila: 95 g"
+   ],
+   "pick_if": [
+    "Katl3ab MMO b bzaf dyal sorts",
+    "Bghiti macros 3la souris"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1099,
+     "url": "https://setupgame.ma/produit/souris-razer-naga-v2-hyperspeed-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1099,
+     "url": "https://techspace.ma/products/razer-naga-v2-hyperspeed"
+    },
+    {
+     "shop": "Africa Gaming",
+     "domain": "africagaming.ma",
+     "price": 1099,
+     "url": "https://africagaming.ma/razer-naga-v2-hyperspeed-maroc/"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1099,
+     "url": "https://www.asus-store.ma/products/razer-naga-v2-hyperspeed"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 1099,
+     "url": "https://pcportable.ma/product/razer-naga-v2-hyperspeed-souris-gaming/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1099,
+     "url": "https://pcstore.ma/produit/razer-naga-v2-hyperspeed/"
+    }
+   ],
+   "stores_in_stock": 6,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/razer-naga-v2-hyperspeed.jpg?width=600"
+  },
+  "gm51": {
+   "name": "MSI Clutch GM51 Lightweight",
+   "cat": "souris",
+   "brand": "MSI",
+   "brand_key": "MSI",
+   "wireless": false,
+   "dpi": "26000",
+   "weight": "75 g",
+   "sensor": "PixArt PAW3395",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "Omron (60 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "122 × 65 × 45 mm",
+   "conn": "USB (câble 2 m)",
+   "rgb": "Ah (3 zones)",
+   "battery": "",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS b lkhit, 8000 Hz",
+   "why": "Capteur PAW3395 w 8000 Hz b lkhit.",
+   "pros": [
+    "8000 Hz w PAW3395",
+    "RGB"
+   ],
+   "cons": [
+    "B lkhit",
+    "75 g"
+   ],
+   "pick_if": [
+    "FPS b lkhit, 8000 Hz"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 899,
+     "url": "https://techspace.ma/products/msi-clutch-gm51-lightweight"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 949,
+     "url": "https://www.asus-store.ma/products/msi-clutch-gm51-lightweight"
+    },
+    {
+     "shop": "SmartMarket",
+     "domain": "smartmarket.ma",
+     "price": 949,
+     "url": "https://smartmarket.ma/p/msi-clutch-gm51-lightweight/"
+    }
+   ],
+   "stores_in_stock": 3,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/msi-clutch-gm51-lightweight-93644-1.jpg?width=600"
+  },
+  "x11": {
+   "name": "Attack Shark X11",
+   "cat": "souris",
+   "brand": "Attack Shark (chinoise)",
+   "brand_key": "Attack",
+   "wireless": true,
+   "dpi": "22000",
+   "weight": "59 g",
+   "sensor": "PixArt PAW3311",
+   "hz": "1000 Hz",
+   "ips": "300 IPS",
+   "buttons": "6",
+   "switches": "Huano (20 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "128 × 64 × 40 mm",
+   "conn": "2.4G, Bluetooth 5.2 w USB-C",
+   "rgb": "Ah (dock RGB)",
+   "battery": "Katcharji (~65 h, dock)",
+   "level": 3,
+   "uses": [
+    "FPS",
+    "Débutant"
+   ],
+   "for_": "Bla khit rkhisa m3a dock",
+   "why": "Bla khit m3a dock dyal charge b prix sghir.",
+   "pros": [
+    "Dock magnétique RGB",
+    "3 modes: khit, 2.4G, Bluetooth"
+   ],
+   "cons": [
+    "Marque chinoise",
+    "Batterie ~65 h"
+   ],
+   "pick_if": [
+    "Bghiti bla khit m3a dock",
+    "Budget ta7t 350 DH"
+   ],
+   "bat_h": 65,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 319,
+     "url": "https://idergame.ma/produit/attack-shark-x11-avec-station-de-charge-souris-de-jeu-sans-fil/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 319,
+     "url": "https://pcstore.ma/produit/attack-shark-x11-noir/"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 329,
+     "url": "https://gaminglab.ma/produit/attack-shark-x11-wired-2-4g-bt-connections-white/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 349,
+     "url": "https://techspace.ma/products/attack-shark-x11-rouge"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 349,
+     "url": "https://agagaming.ma/products/attack-shark-x11-white"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 349,
+     "url": "https://www.asus-store.ma/products/attack-shark-x11-red"
+    }
+   ],
+   "stores_in_stock": 6,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/attack-shark-x11-red.jpg?width=600"
+  },
+  "x3": {
+   "name": "Attack Shark X3",
+   "cat": "souris",
+   "brand": "Attack Shark (chinoise)",
+   "brand_key": "Attack",
+   "wireless": true,
+   "dpi": "26000",
+   "weight": "49 g",
+   "sensor": "PixArt PAW3395",
+   "hz": "1000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "Kailh GM 8.0 (80 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "118,5 × 61 × 39,7 mm",
+   "conn": "2.4G, Bluetooth 5.2 w USB-C",
+   "rgb": "La",
+   "battery": "Katcharji (~200 h)",
+   "level": 3.5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS, khfifa bzaf b budget",
+   "why": "49 g w PAW3395 b prix sghir.",
+   "pros": [
+    "Khfifa bzaf: 49 g",
+    "Batterie ~200 h"
+   ],
+   "cons": [
+    "Marque chinoise",
+    "Sghira 3la yed kbira"
+   ],
+   "pick_if": [
+    "Bghiti a khaff souris b a9al prix",
+    "Katl3ab FPS"
+   ],
+   "bat_h": 200,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 399,
+     "url": "https://techspace.ma/products/attack-shark-x3-rouge"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 399,
+     "url": "https://www.asus-store.ma/products/attack-shark-x3-red"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 449,
+     "url": "https://agagaming.ma/products/attack-shark-x3-lavender"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 449,
+     "url": "https://idergame.ma/produit/attack-shark-x3-paw3395-ultra-legere-souris-gaming-sans-fil/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 449,
+     "url": "https://pcstore.ma/produit/attack-shark-x3-violet/"
+    }
+   ],
+   "stores_in_stock": 5,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/attack-shark-x3-red.jpg?width=600"
+  },
+  "x6": {
+   "name": "Attack Shark X6",
+   "cat": "souris",
+   "brand": "Attack Shark (chinoise)",
+   "brand_key": "Attack",
+   "wireless": true,
+   "dpi": "26000",
+   "weight": "49 g",
+   "sensor": "PixArt PAW3395",
+   "hz": "1000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "Huano (80 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "—",
+   "conn": "2.4G, Bluetooth 5.2 w USB-C",
+   "rgb": "Ah (dock RGB)",
+   "battery": "Katcharji (~200 h, dock)",
+   "level": 3.5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS khfifa m3a dock",
+   "why": "X3 m3a dock magnétique RGB.",
+   "pros": [
+    "49 g w PAW3395",
+    "Dock dyal charge RGB"
+   ],
+   "cons": [
+    "Marque chinoise",
+    "Logiciel 3adi"
+   ],
+   "pick_if": [
+    "Bghiti dock dyal charge",
+    "Katl3ab FPS"
+   ],
+   "bat_h": 200,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 499,
+     "url": "https://techspace.ma/products/attack-shark-x6-blanc"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 499,
+     "url": "https://agagaming.ma/products/attack-shark-x6-red"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 499,
+     "url": "https://www.asus-store.ma/products/attack-shark-x6-white"
+    }
+   ],
+   "stores_in_stock": 3,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/attack-shark-x6-red_1eea6fee-18a7-41f0-844a-9bfd0cda8653.jpg?width=600"
+  },
+  "r5ultra": {
+   "name": "Attack Shark R5 Ultra",
+   "cat": "souris",
+   "brand": "Attack Shark (chinoise)",
+   "brand_key": "Attack",
+   "wireless": true,
+   "dpi": "42000",
+   "weight": "39 g",
+   "sensor": "PixArt PAW3950MAX",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "750 IPS",
+   "buttons": "5",
+   "switches": "Omron (100 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "119,5 × 61 × 36,3 mm",
+   "conn": "2.4G, Bluetooth 5.2 w USB-C",
+   "rgb": "La",
+   "battery": "Katcharji",
+   "level": 4.5,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS, carbone 39 g",
+   "why": "Fibre de carbone, 39 g w 8000 Hz b nass prix dyal Logitech/Razer.",
+   "pros": [
+    "39 g, carbone",
+    "PAW3950MAX + 8000 Hz"
+   ],
+   "cons": [
+    "Marque chinoise",
+    "Sghira chwiya"
+   ],
+   "pick_if": [
+    "FPS, carbone 39 g"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 749,
+     "url": "https://gaminglab.ma/produit/attack-shark-r5-ultra-paw3950max-wired-2-4g-bt-tri-mode-connection-black/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 749,
+     "url": "https://pcstore.ma/produit/attack-shark-r5-ultra-noir/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 799,
+     "url": "https://agagaming.ma/products/attack-shark-r5-ultra-red"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 799,
+     "url": "https://www.asus-store.ma/products/attack-shark-r5-ultra-red"
+    },
+    {
+     "shop": "IderGame",
+     "domain": "idergame.ma",
+     "price": 799,
+     "url": "https://idergame.ma/produit/attack-shark-r5-ultra-en-fibre-de-carbone-8k-paw3950max-souris-de-jeu-sans-fil/"
+    }
+   ],
+   "stores_in_stock": 5,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/attack-shark-r5-ultra-red_b8409baa-a92f-43f1-bd94-6c6a8397666a.jpg?width=600"
+  },
+  "r3": {
+   "name": "Attack Shark R3",
+   "cat": "souris",
+   "brand": "Attack Shark (chinoise)",
+   "brand_key": "Attack",
+   "wireless": true,
+   "dpi": "26000",
+   "weight": "46 g",
+   "sensor": "PixArt PAW3395",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "Huano",
+   "shape": "Symétrique (droitier)",
+   "dims": "—",
+   "conn": "2.4G, Bluetooth w USB-C",
+   "rgb": "La",
+   "battery": "Katcharji",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS, magnésium 46 g",
+   "why": "Coque magnésium, 46 g w 8000 Hz.",
+   "pros": [
+    "46 g magnésium",
+    "8000 Hz bla khit"
+   ],
+   "cons": [
+    "Marque chinoise",
+    "R5 Ultra 7sen b chwiya dyal flous"
+   ],
+   "pick_if": [
+    "FPS, magnésium 46 g"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 799,
+     "url": "https://techspace.ma/products/attack-shark-r3-white"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 799,
+     "url": "https://www.asus-store.ma/products/attack-shark-r3-purple-blue"
+    }
+   ],
+   "stores_in_stock": 2,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/attack-shark-r3-grey_ff9f2af7-3724-4bfc-aa07-115156b5a6fb.jpg?width=600"
+  },
+  "pulsefire": {
+   "name": "HyperX Pulsefire Haste 2",
+   "cat": "souris",
+   "brand": "HyperX",
+   "brand_key": "HyperX",
+   "wireless": false,
+   "dpi": "26000",
+   "weight": "53 g",
+   "sensor": "HyperX 26K",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "TTC Golden Micro Dustproof",
+   "shape": "Symétrique (droitier)",
+   "dims": "124,3 × 66,8 × 38,2 mm",
+   "conn": "USB (HyperFlex 2)",
+   "rgb": "Ah (RGB)",
+   "battery": "",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS b lkhit, khfifa",
+   "why": "53 g w 8000 Hz b lkhit.",
+   "pros": [
+    "Khfifa: 53 g",
+    "8000 Hz"
+   ],
+   "cons": [
+    "B lkhit",
+    "Prix ktar mn Cobra"
+   ],
+   "pick_if": [
+    "FPS b lkhit, khfifa"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 649,
+     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-noir"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 649,
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-noir"
+    },
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 819,
+     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-haste-2-maroc/"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 819,
+     "url": "https://agagaming.ma/products/hyperx-pulsefire-haste-2-noir"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 819,
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-pcstorema/"
+    },
+    {
+     "shop": "Bestmark",
+     "domain": "bestmark.ma",
+     "price": 1199,
+     "url": "https://www.bestmark.ma/hyperx-pulsefire-haste-2-6n0b0aa.html"
+    }
+   ],
+   "stores_in_stock": 6,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/hyperx-pulsefire-haste-2-noir_06706468-6782-45d9-8710-f70aef3f556c.jpg?width=600"
+  },
+  "haste2wl": {
+   "name": "HyperX Pulsefire Haste 2 Wireless",
+   "cat": "souris",
+   "brand": "HyperX",
+   "brand_key": "HyperX",
+   "wireless": true,
+   "dpi": "26000",
+   "weight": "61 g",
+   "sensor": "HyperX 26K",
+   "hz": "1000 Hz",
+   "ips": "650 IPS",
+   "buttons": "6",
+   "switches": "TTC Golden Micro Dustproof",
+   "shape": "Symétrique (droitier)",
+   "dims": "124,3 × 66,8 × 38,2 mm",
+   "conn": "2.4G, Bluetooth w USB-C",
+   "rgb": "Ah (RGB)",
+   "battery": "Katcharji (~100 h)",
+   "level": 4,
+   "uses": [
+    "FPS"
+   ],
+   "for_": "FPS bla khit",
+   "why": "Haste 2 bla khit: 61 g w 100 sa3a batterie.",
+   "pros": [
+    "Bla khit + Bluetooth",
+    "61 g"
+   ],
+   "cons": [
+    "1000 Hz ghir",
+    "Ghalya 3la specs dyalha"
+   ],
+   "pick_if": [
+    "Bghiti HyperX bla khit",
+    "Katl3ab FPS"
+   ],
+   "bat_h": 100,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1099,
+     "url": "https://setupgame.ma/produit/hyperx-pulsefire-haste-2-wireless-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 1099,
+     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-wireless-black"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 1099,
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-wireless-noir"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 1099,
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-wireless-pcstorema/"
+    }
+   ],
+   "stores_in_stock": 4,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/hyperx_pulsefire_haste_2_wireless_black_main_1_fa6caf47-fbb1-4322-b62e-e026a8fcd241.jpg?width=600"
+  },
+  "hxsurge": {
+   "name": "HyperX Pulsefire Surge",
+   "cat": "souris",
+   "brand": "HyperX",
+   "brand_key": "HyperX",
+   "wireless": false,
+   "dpi": "16000",
+   "weight": "100 g",
+   "sensor": "PixArt PMW3389",
+   "hz": "1000 Hz",
+   "ips": "450 IPS",
+   "buttons": "6",
+   "switches": "Omron (50 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "120,2 × 62,9 × 40,9 mm",
+   "conn": "USB (câble 1,8 m)",
+   "rgb": "Ah (anneau RGB 360°)",
+   "battery": "",
+   "level": 3,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "RGB w chkel symétrique",
+   "why": "Anneau RGB 360° w capteur 3389.",
+   "pros": [
+    "RGB zwin bzaf",
+    "Capteur PMW3389 s7i7"
+   ],
+   "cons": [
+    "T9ila: 100 g",
+    "9dima chwiya"
+   ],
+   "pick_if": [
+    "RGB w chkel symétrique"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 490,
+     "url": "https://progear.ma/produit/hyperx-pulsefire-surge-rgb/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 649,
+     "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-surge-rgb/"
+    }
+   ],
+   "stores_in_stock": 2,
+   "img": "https://cdn.shopify.com/s/files/1/0823/4840/9153/files/hyperx-pulsefire-surge-rgb-souris.jpg?width=600"
+  },
+  "hxcore": {
+   "name": "HyperX Pulsefire Core",
+   "cat": "souris",
+   "brand": "HyperX",
+   "brand_key": "HyperX",
+   "wireless": false,
+   "dpi": "6200",
+   "weight": "87 g",
+   "sensor": "PixArt PAW3327",
+   "hz": "1000 Hz",
+   "ips": "220 IPS",
+   "buttons": "7",
+   "switches": "Mécaniques (20 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "119,3 × 63,9 × 41,3 mm",
+   "conn": "USB (câble 1,8 m)",
+   "rgb": "Ah (RGB)",
+   "battery": "",
+   "level": 2.5,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "L li bda f gaming",
+   "why": "Souris HyperX rkhisa m3a RGB w 7 boutons.",
+   "pros": [
+    "Rkhisa",
+    "7 boutons + RGB"
+   ],
+   "cons": [
+    "Capteur 3adi",
+    "T9ila chwiya"
+   ],
+   "pick_if": [
+    "L li bda f gaming"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 259,
+     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-core-maroc/"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 259,
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-core-noir"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 259,
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-core-noir-pcstorema/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 349,
+     "url": "https://techspace.ma/products/hyperx-pulsefire-core-rgb"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 349,
+     "url": "https://agagaming.ma/products/hyperx-pulsefire-core-rgb"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 350,
+     "url": "https://progear.ma/produit/hyperx-pulsefire-core/"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 390,
+     "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-core/"
+    },
+    {
+     "shop": "SmartMarket",
+     "domain": "smartmarket.ma",
+     "price": 399,
+     "url": "https://smartmarket.ma/p/hyperx-pulsefire-core-noir/"
+    }
+   ],
+   "stores_in_stock": 8,
+   "img": "https://cdn.shopify.com/s/files/1/0556/5041/8855/files/hyperx_pulsefire_core_1_main.jpg?width=600"
+  },
+  "harpoon": {
+   "name": "Corsair Harpoon RGB Pro",
+   "cat": "souris",
+   "brand": "Corsair",
+   "brand_key": "Corsair",
+   "wireless": false,
+   "dpi": "12000",
+   "weight": "85 g",
+   "sensor": "PixArt PMW3327",
+   "hz": "1000 Hz",
+   "ips": "300 IPS",
+   "buttons": "6",
+   "switches": "Omron (20 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "115,3 × 68,4 × 40,4 mm",
+   "conn": "USB (câble 1,8 m)",
+   "rgb": "Ah (RGB)",
+   "battery": "",
+   "level": 2.5,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "Yed sghira, budget sghir",
+   "why": "Sghira w rkhisa, m3a RGB.",
+   "pros": [
+    "Rkhisa",
+    "Sghira w mri7a"
+   ],
+   "cons": [
+    "Capteur 3adi",
+    "Sghira 3la yed kbira"
+   ],
+   "pick_if": [
+    "Yed sghira, budget sghir"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "Osaka Gaming",
+     "domain": "osaka.ma",
+     "price": 389,
+     "url": "https://osaka.ma/product/corsair-harpoon-rgb-pro/"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 389,
+     "url": "https://pcportable.ma/product/corsair-gaming-harpoon-rgb-pro/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 699,
+     "url": "https://progear.ma/produit/corsair-harpoon-rgb-pro-souris-gaming-12-000-dpi-rgb/"
+    }
+   ],
+   "stores_in_stock": 3,
+   "img": "https://pcportable.ma/wp-content/uploads/2026/04/corsair-gaming-harpoon-rgb-pro.jpg"
+  },
+  "katar": {
+   "name": "Corsair Katar Pro Wireless",
+   "cat": "souris",
+   "brand": "Corsair",
+   "brand_key": "Corsair",
+   "wireless": true,
+   "dpi": "10000",
+   "weight": "96 g (m3a pile)",
+   "sensor": "PixArt PAW3311",
+   "hz": "1000 Hz",
+   "ips": "300 IPS",
+   "buttons": "6",
+   "switches": "Omron",
+   "shape": "Symétrique (droitier)",
+   "dims": "116,5 × 64,6 × 38,1 mm",
+   "conn": "2.4G + Bluetooth",
+   "rgb": "La",
+   "battery": "Pile AA (~135 h)",
+   "level": 2.5,
+   "uses": [
+    "Débutant"
+   ],
+   "for_": "Yed sghira, bla khit",
+   "why": "Sghira, bla khit b pile.",
+   "pros": [
+    "Bla khit + Bluetooth",
+    "Sghira"
+   ],
+   "cons": [
+    "T9ila m3a pile",
+    "Prix ghali 3la specs dyalha"
+   ],
+   "pick_if": [
+    "Yed sghira, bla khit"
+   ],
+   "bat_h": 0,
+   "extra": "",
+   "offers": [
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 649,
+     "url": "https://pcportable.ma/product/corsair-katar-pro-wireless/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 849,
+     "url": "https://progear.ma/produit/corsair-katar-pro-wireless-noir/"
+    }
+   ],
+   "stores_in_stock": 2,
+   "img": "https://pcportable.ma/wp-content/uploads/2026/04/maxgaming-maroc-rabat-sale-Corsair-Katar-Pro-Wireless-1.webp"
   }
  },
  "tiers": [
@@ -2134,8 +4791,8 @@
   },
   {
    "id": "500",
-   "product": "g502h",
-   "backup": "cobra"
+   "product": "g309",
+   "backup": "g502h"
   },
   {
    "id": "700",
@@ -2144,8 +4801,8 @@
   },
   {
    "id": "1000",
-   "product": "sl1",
-   "backup": "v3prose"
+   "product": "v3prose",
+   "backup": "sl1"
   },
   {
    "id": "1200",
@@ -2256,5 +4913,50 @@
  "setup_live": false,
  "setup_note": "Setup items picked from the 2026-12-06 database audit; verify live prices/stock and add images before setup_live=true.",
  "api": "https://setupmotafar-api.forzedude.workers.dev",
- "cf_beacon": "335218ee5b574f17b78972612ecb7b27"
+ "cf_beacon": "335218ee5b574f17b78972612ecb7b27",
+ "catalog": [
+  "gm100",
+  "g102",
+  "dae",
+  "viper",
+  "dav3",
+  "sl2",
+  "dav4p",
+  "r1",
+  "g305",
+  "g502h",
+  "sl1",
+  "dav3hs",
+  "gm300",
+  "cobra",
+  "v3prose",
+  "dav3pro",
+  "x2ss",
+  "g502x",
+  "g502xls",
+  "g502xplus",
+  "g502ls",
+  "g309",
+  "gpro2",
+  "sl2dex",
+  "dav2x",
+  "basx",
+  "basv3",
+  "basv3pro",
+  "cobrapro",
+  "orochi",
+  "nagav2",
+  "gm51",
+  "x11",
+  "x3",
+  "x6",
+  "r5ultra",
+  "r3",
+  "pulsefire",
+  "haste2wl",
+  "hxsurge",
+  "hxcore",
+  "harpoon",
+  "katar"
+ ]
 }
