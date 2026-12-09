@@ -1,12 +1,20 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "changes": [
   {
-   "product": "viper",
-   "name": "Razer Viper V3 HyperSpeed",
+   "product": "gk110",
+   "name": "MSI Forge GK110",
+   "shop": "Techspace",
+   "url": "https://techspace.ma/products/msi-forge-gk110-fr",
+   "site_price": 149,
+   "what": "out of stock"
+  },
+  {
+   "product": "g413",
+   "name": "Logitech G413 SE",
    "shop": "SetupGame",
-   "url": "https://setupgame.ma/produit/souris-wireless-razer-viper-v3-hyperspeed/",
-   "site_price": 639,
+   "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g413-se-noir-maroc/",
+   "site_price": 449,
    "what": "out of stock"
   }
  ],
@@ -17,21 +25,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "gm100",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm100",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm100",
-   "shop": "Bestmark",
-   "why": "HTTPError"
-  },
-  {
    "product": "g102",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -52,11 +45,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "dae",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
    "product": "viper",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -67,11 +55,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "viper",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
    "product": "dav3",
    "shop": "NextLevel PC",
    "why": "HTTPError"
@@ -79,11 +62,6 @@
   {
    "product": "dav3",
    "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3",
-   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
@@ -102,11 +80,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "dav4p",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
    "product": "hmini",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -114,11 +87,6 @@
   {
    "product": "hmini",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "hmini",
-   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
@@ -142,16 +110,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "studio",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "studio",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
    "product": "gig",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -159,16 +117,6 @@
   {
    "product": "gig",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "AgaGaming",
    "why": "HTTPError"
   },
   {
@@ -182,18 +130,8 @@
    "why": "HTTPError"
   },
   {
-   "product": "mag245",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
    "product": "r1",
    "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r1",
-   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
@@ -214,21 +152,6 @@
   {
    "product": "g502h",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g502h",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl1",
-   "shop": "Bestmark",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl1",
-   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
@@ -272,16 +195,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "gk110",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "kv3x",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
    "product": "kv3x",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -297,16 +210,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "g240",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "cloud3",
-   "shop": "Bestmark",
-   "why": "HTTPError"
-  },
-  {
    "product": "cloud3",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -323,17 +226,7 @@
   },
   {
    "product": "g413",
-   "shop": "SetupGame",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g413",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g413",
-   "shop": "Techspace",
    "why": "HTTPError"
   }
  ],
