@@ -67,7 +67,8 @@ button,input,select{font:inherit;color:inherit}
 .stars{font-size:11px;letter-spacing:1px;background:linear-gradient(90deg,var(--ink) calc(var(--v)/5*100%),var(--line2) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* banner = budget picker */
-.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,44px) clamp(16px,3vw,44px);text-align:center}
+.banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,48px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center}
+@media (min-width:1100px){.banner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.hb{justify-content:center;padding:0 8px}.br .bq{margin-top:0}}
 .banner h1{font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
 .banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
 .bq{font-weight:700;font-size:clamp(16px,1.3vw,19px);margin-top:24px}
@@ -77,7 +78,8 @@ button,input,select{font:inherit;color:inherit}
 .hb:hover{background:#fff6c2}
 .hb.on{background:#151515;color:#fff}
 .bres{max-width:820px;margin:14px auto 0}
-.pick{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.banner>div{min-width:0}
+.pick{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:24px;align-items:center;text-align:left;background:#fff;color:#2d2d2d;border-radius:10px;padding:20px 24px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 .pick img{width:100%;aspect-ratio:1;object-fit:contain}
 .pick>div{min-width:0}
 .pick .pl{font-size:13.5px;color:#666}
