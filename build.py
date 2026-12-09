@@ -821,10 +821,13 @@ for i, t in enumerate(tiers):
     keys.append(f'<li>{I["dpi"]}Capteur {num(p["dpi"])} DPI</li>')
     if p.get("wireless") and p.get("battery"):
         keys.append(f'<li>{I["bat"]}{e(p["battery"])}</li>')
-    spec_rows = [("Marque", p.get("brand", "")), ("Khit", "Bla khit" if p.get("wireless") else "B lkhit"),
-                 ("Capteur", f"{num(p['dpi'])} DPI"), ("Wazn", p.get("weight") or "—"),
+    spec_rows = [("Marque", p.get("brand", "")), ("Connexion", p.get("conn") or ("Bla khit" if p.get("wireless") else "B lkhit")),
+                 ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"), ("Vitesse max", p.get("ips") or "—"),
+                 ("Polling rate", p.get("hz") or "—"), ("Wazn", p.get("weight") or "—"), ("Dimensions", p.get("dims") or "—"),
+                 ("Boutons", p.get("buttons") or "—"), ("Switches", p.get("switches") or "—"), ("Chkel", p.get("shape") or "—"),
+                 ("RGB", p.get("rgb") or "—"),
                  ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch (b lkhit)"),
-                 ("Zyada", p.get("extra") or "—"), ("Mzyana l", p["for_"]), ("Niveau", f"{str(p.get('level', 0)).replace('.', ',')}/5")]
+                 ("Mzyana l", p["for_"]), ("Niveau", f"{str(p.get('level', 0)).replace('.', ',')}/5")]
     backup = ""
     if t.get("backup"):
         b = P[t["backup"]]
@@ -847,7 +850,9 @@ for i, t in enumerate(tiers):
                       "highPrice": max(x["price"] for x in o), "offerCount": len(o), "availability": "https://schema.org/InStock"}}
     wa_p = "https://wa.me/?text=" + urllib.parse.quote(f"{p['name']} men {o[0]['price']} DH f l’Mghrib 👇 {SITE_URL}souris/{k}.html?r=whatsapp")
     sp = [("Khit", "Bla khit" if p.get("wireless") else "B lkhit"), ("Wazn", p.get("weight") or "—"),
-          ("Capteur", f"{num(p['dpi'])} DPI"), ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch")]
+          ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"),
+          ("Polling rate", p.get("hz") or "—"), ("Boutons", p.get("buttons") or "—"),
+          ("Chkel", p.get("shape") or "—"), ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch")]
     alts = "".join(card(x["product"], R) for x in tiers if x["product"] != k)
     page = f"""{head(ptitle, pdesc, R, og_tags(p['name'] + ' men ' + dh(o[0]['price']), pdesc, f'souris/{k}.html'))}
 {header(R, active='')}
