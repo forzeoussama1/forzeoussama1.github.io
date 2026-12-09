@@ -187,7 +187,7 @@ button,input,select{font:inherit;color:inherit}
 .stars{font-size:11px;letter-spacing:1px;background:linear-gradient(90deg,var(--ink) calc(var(--v)/5*100%),var(--line2) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* banner = budget picker */
-.banner{position:relative;overflow:hidden;isolation:isolate;margin-top:24px;background:linear-gradient(120deg,#ffe24a 0%,#ffd400 45%,#ffc800 100%);color:#151515;border-radius:var(--r);padding:clamp(28px,3.2vw,52px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center;box-shadow:inset 0 0 0 3px #151515}.banner::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='%23151515' stroke-width='3' stroke-linecap='round'%3E%3Cg transform='translate(28 22) rotate(-14)'%3E%3Crect x='0' y='0' width='34' height='52' rx='17'/%3E%3Cpath d='M17 0v18M17 7v5'/%3E%3C/g%3E%3Cg transform='translate(150 60)'%3E%3Ccircle r='15'/%3E%3Cpath d='M0-23v12M0 11v12M-23 0h12M11 0h12'/%3E%3C/g%3E%3Ctext x='40' y='170' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23151515' stroke='none' transform='rotate(-8 40 170)'%3EDH%3C/text%3E%3Cpath d='M170 160l14 14M184 160l-14 14'/%3E%3Cpath d='M110 120h12M116 114v12'/%3E%3Cg transform='translate(120 190) rotate(12)'%3E%3Crect x='-10' y='-14' width='20' height='28' rx='10'/%3E%3C/g%3E%3C/svg%3E") 0 0/220px 220px;opacity:.09;transform:rotate(-4deg) scale(1.15)}.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#151515 1.6px,transparent 1.9px) 0 0/13px 13px;-webkit-mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);opacity:.22}.bstk{position:absolute;top:16px;right:20px;width:92px;height:92px;border-radius:50%;background:#151515;color:var(--y);display:grid;place-content:center;font:800 12px/1.05 Inter,sans-serif;text-transform:none;transform:rotate(-14deg);box-shadow:0 0 0 4px var(--y),0 0 0 7px #151515}.bstk b{font:900 26px/1 "Brand",sans-serif;color:#fff;display:block;margin:2px 0}.banner .lead{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;font-weight:700;font-size:clamp(14px,1vw,16px);margin:18px auto 0;max-width:none}.banner .lead span{background:#fff;border:2px solid #151515;border-radius:999px;padding:6px 14px;box-shadow:0 3px 0 #151515}.banner .lead i{font-style:normal;font-weight:900;font-size:18px}.bstats{list-style:none;padding:0;margin:22px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:640px}.bstats li{background:#151515;color:#fff;border-radius:10px;padding:10px 8px;font-size:12.5px;line-height:1.25;display:grid;gap:3px}.bstats b{color:var(--y);font:900 clamp(17px,1.4vw,22px)/1 "Brand",sans-serif;letter-spacing:.01em}
+.banner{position:relative;overflow:hidden;isolation:isolate;margin-top:24px;background:linear-gradient(120deg,#ffe24a 0%,#ffd400 45%,#ffc800 100%);color:#151515;border-radius:var(--r);padding:clamp(28px,3.2vw,52px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center;box-shadow:inset 0 0 0 3px #151515}.banner::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='%23151515' stroke-width='3' stroke-linecap='round'%3E%3Cg transform='translate(28 22) rotate(-14)'%3E%3Crect x='0' y='0' width='34' height='52' rx='17'/%3E%3Cpath d='M17 0v18M17 7v5'/%3E%3C/g%3E%3Cg transform='translate(150 60)'%3E%3Ccircle r='15'/%3E%3Cpath d='M0-23v12M0 11v12M-23 0h12M11 0h12'/%3E%3C/g%3E%3Ctext x='40' y='170' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23151515' stroke='none' transform='rotate(-8 40 170)'%3EDH%3C/text%3E%3Cpath d='M170 160l14 14M184 160l-14 14'/%3E%3Cpath d='M110 120h12M116 114v12'/%3E%3Cg transform='translate(120 190) rotate(12)'%3E%3Crect x='-10' y='-14' width='20' height='28' rx='10'/%3E%3C/g%3E%3C/svg%3E") 0 0/220px 220px;opacity:.09;transform:rotate(-4deg) scale(1.15)}.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#151515 1.6px,transparent 1.9px) 0 0/13px 13px;-webkit-mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);mask:radial-gradient(circle at 0 100%,#000 0,transparent 32%),radial-gradient(circle at 100% 0,#000 0,transparent 30%);opacity:.22}.bstk{position:absolute;top:16px;right:20px;width:92px;height:92px;border-radius:50%;background:#151515;color:var(--y);display:grid;place-content:center;font:800 12px/1.05 Inter,sans-serif;text-transform:none;transform:rotate(-14deg);box-shadow:0 0 0 4px var(--y),0 0 0 7px #151515}.bstk b{font:900 26px/1 "Brand",sans-serif;color:#fff;display:block;margin:2px 0}.banner .lead{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;font-weight:700;font-size:clamp(14px,1vw,16px);margin:18px auto 0;max-width:none}.banner .lead span{background:#fff;border:2px solid #151515;border-radius:999px;padding:6px 14px;box-shadow:0 3px 0 #151515}.banner .lead i{font-style:normal;font-weight:900;font-size:18px}.bstats{list-style:none;padding:0;margin:22px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:440px}.bstats li{background:#151515;color:#fff;border-radius:10px;padding:10px 8px;font-size:12.5px;line-height:1.25;display:grid;gap:3px}.bstats b{color:var(--y);font:900 clamp(17px,1.4vw,22px)/1 "Brand",sans-serif;letter-spacing:.01em}
 @media (min-width:1100px){.banner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.hb{justify-content:center;padding:0 8px}.br .bq{margin-top:0}}
 .banner h1{color:#fff;-webkit-text-stroke:7px #151515;paint-order:stroke fill;text-shadow:0 5px 0 #151515;letter-spacing:.01em!important;font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
 .banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
@@ -610,7 +610,7 @@ def header(root="", active="souris"):
     cur = ' aria-current="page"' if active == "souris" else ""
     setup = (f'<a href="{root}setup.html">Setup kamel</a>' if SETUP_LIVE else '<span>Setup kamel<small>9rib</small></span>')
     soon = "".join(f'<span>{e(c["name"].replace(" gaming", ""))}<small>9rib</small></span>' for c in d["coming"] if c["id"] != "setup")
-    return f"""<header class="hdr"><nav class="tabs" aria-label="Sections"><a class="on" href="{root or './'}">SOURIS</a><a href="{root}#vote">SETUP KAMEL</a><a href="{e(C['youtube'])}" {EXT}>YOUTUBE</a></nav><div class="wrap">
+    return f"""<header class="hdr"><div class="wrap">
   <a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
   <form class="search" action="{root or './'}" method="get" role="search">
     <input type="search" name="q" placeholder="Chno katgelleb? G305, Razer, bla khit..." aria-label="9elleb 3la souris" autocomplete="off">
@@ -745,22 +745,22 @@ index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f
 {header()}
 <main class="wrap">
 <section class="banner" aria-labelledby="bh">
-  <span class="bstk" aria-hidden="true">Prix<b>2026</b>f DH</span>
+  <span class="bstk" aria-hidden="true">Prix<b>2026</b></span>
   <div class="bl"><h1 id="bh">Ahsan souris gaming l kol budget f l’Mghrib</h1>
   <p class="lead"><span>Golina ch7al 3andek</span><i aria-hidden="true">→</i><span>Ngolo lik ahsan souris</span><i aria-hidden="true">→</i><span>W fin kayna ar5es</span></p>
   <p class="bq" id="bq1"><span>1</span>Khtar budget dyalek</p>
   <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div>
-  <ul class="bstats"><li><b>{N}</b>souris f la liste</li><li><b>{lo}–{hi}</b>DH, men l ar5es l ghla</li><li><b>{e(' '.join(d['checked_label'].split()[:2]))}</b>akhir check dyal les prix</li></ul></div>
+  <ul class="bstats"><li><b>{N}</b>souris f la liste</li><li><b>{lo}–{hi}</b>DH, men l ar5es l ghla</li></ul></div>
   <div class="br"><p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
   <div class="bres" aria-live="polite">{picks}</div></div>
 </section>
 {rail(f"Top {N} Souris", keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
+{quiz}
 {rail("Ahsan souris bla khit", wl, "blakhit")}
 {rail("Ahsan souris l FPS (CS2, Valorant, CoD)", fps, "fps")}
 {rail("Budget sghir: ta7t 450 DH", cheap, "sghir")}
 <section class="news"><h2>Ahsan souris, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
 <p class="nores" hidden>Ma l9ina 7ta souris b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
-{quiz}
 <section class="mid vote" id="vote" aria-labelledby="vt">
   <h2 id="vt">Chno nzidou mn b3d? Vote 3la li bghiti l2wel</h2>
   <ul class="soon">{coming}</ul>
@@ -796,7 +796,7 @@ def offer_row(o, k, first):
   <div><div class="sn">{e(o['shop'])}</div>{trusted}</div>
   <div class="st"><span class="dot"></span>F stock</div>
   <div class="pr">{dh(o['price'])}{cheap}</div>
-  <a class="btn{'' if first else ' ghost'}" href="{e(out_url(o))}" target="_blank" rel="nofollow noopener" data-shop="{e(o['shop'])}" data-p="{k}">Sir l boutique</a>
+  <a class="btn{'' if first else ' ghost'}" href="{e(out_url(o))}" target="_blank" rel="nofollow noopener" data-shop="{e(o['shop'])}" data-p="{k}">{e(o['shop'])}</a>
 </div>"""
 
 
@@ -866,7 +866,7 @@ for i, t in enumerate(tiers):
     <span class="lbl">Ar5es prix</span>
     <span class="big num">{dh(o[0]['price'])}</span>
     <span class="at">f <b>{e(o[0]['shop'])}</b>{(', l prix kaywslo ' + dh(hi_p)) if hi_p > o[0]['price'] else ''}</span>
-    <a class="btn" href="{e(out_url(o[0]))}" target="_blank" rel="nofollow noopener" data-shop="{e(o[0]['shop'])}" data-p="{k}">Sir l {e(o[0]['shop'])}</a>
+    <a class="btn" href="{e(out_url(o[0]))}" target="_blank" rel="nofollow noopener" data-shop="{e(o[0]['shop'])}" data-p="{k}">{e(o[0]['shop'])}</a>
     <a class="lnk" href="#offres" style="justify-self:center;font-size:14.5px">Chouf les prix f {shops_word(len(o))}</a>
     <div class="meta"><span class="ok"><span class="dot"></span>F stock f {shops_word(p['stores_in_stock'])}</span><span>Prix checkina <span class="ago">{e(d['checked_label'])}</span></span><a href="{wa_p}" {EXT}>Sift l s7abek f WhatsApp</a></div>
   </aside>
