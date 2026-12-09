@@ -60,7 +60,7 @@
    "stores_in_stock": 5,
    "wireless": false,
    "dpi": "6400",
-   "weight": null,
+   "weight": "108 g",
    "extra": "RGB",
    "uses": [
     "Débutant"
@@ -83,7 +83,16 @@
    "brand": "MSI",
    "level": 2,
    "img_local": "assets/img/gm100.webp",
-   "brand_key": "MSI"
+   "brand_key": "MSI",
+   "sensor": "Optique (MSI)",
+   "hz": "1000 Hz",
+   "ips": null,
+   "buttons": "7",
+   "switches": "Micro switches (10 M clics)",
+   "shape": "Symétrique (droitier w gaucher)",
+   "dims": "120 × 60 × 40 mm",
+   "conn": "USB (câble 1,5 m)",
+   "rgb": "Ah (6 modes)"
   },
   "g102": {
    "name": "Logitech G102 Lightsync",
@@ -167,7 +176,16 @@
    "brand": "Logitech",
    "level": 3,
    "img_local": "assets/img/g102.webp",
-   "brand_key": "Logitech"
+   "brand_key": "Logitech",
+   "sensor": "Logitech Mercury",
+   "hz": "1000 Hz",
+   "ips": "200 IPS",
+   "buttons": "6",
+   "switches": "Mécaniques",
+   "shape": "Symétrique (droitier)",
+   "dims": "116,6 × 62,2 × 38,2 mm",
+   "conn": "USB (câble 2,1 m)",
+   "rgb": "Ah (LIGHTSYNC)"
   },
   "dae": {
    "name": "Razer DeathAdder Essential",
@@ -293,7 +311,7 @@
    "stores_in_stock": 9,
    "wireless": true,
    "dpi": "30000",
-   "weight": "82 g",
+   "weight": "82 g (m3a pile)",
    "extra": "Pile AA",
    "uses": [
     "FPS"
@@ -312,11 +330,20 @@
     "Bghiti bla khit khfifa l FPS",
     "Ma bghitich tcharji: pile AA"
    ],
-   "battery": "Pile AA",
+   "battery": "Pile AA (~280 h)",
    "brand": "Razer",
    "level": 4,
    "img_local": "assets/img/viper.webp",
-   "brand_key": "Razer"
+   "brand_key": "Razer",
+   "sensor": "Razer Focus Pro 30K",
+   "hz": "1000 Hz (8000 b dongle)",
+   "ips": "750 IPS",
+   "buttons": "6",
+   "switches": "Razer mécaniques Gen-2 (60 M clics)",
+   "shape": "Symétrique (droitier)",
+   "dims": "127,1 × 63,9 × 39,9 mm",
+   "conn": "HyperSpeed 2.4G (dongle USB)",
+   "rgb": "La"
   },
   "dav3": {
    "name": "Razer DeathAdder V3",
@@ -474,7 +501,16 @@
    "bat_h": 95,
    "level": 5,
    "img_local": "assets/img/sl2.webp",
-   "brand_key": "Logitech"
+   "brand_key": "Logitech",
+   "sensor": "Logitech HERO 2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "500+ IPS",
+   "buttons": "5",
+   "switches": "LIGHTFORCE hybrides",
+   "shape": "Symétrique (droitier)",
+   "dims": "125 × 63,5 × 40 mm",
+   "conn": "LIGHTSPEED 2.4G + USB-C",
+   "rgb": "La"
   },
   "dav4p": {
    "name": "Razer DeathAdder V4 Pro",
@@ -553,11 +589,20 @@
     "Bghiti a9wa souris f la liste",
     "Katl3ab compétition"
    ],
-   "battery": "Katcharji",
+   "battery": "Katcharji (~150 h)",
    "brand": "Razer",
    "level": 5,
    "img_local": "assets/img/dav4p.webp",
-   "brand_key": "Razer"
+   "brand_key": "Razer",
+   "sensor": "Razer Focus Pro 45K Gen-2",
+   "hz": "Jusqu'à 8000 Hz",
+   "ips": "900 IPS",
+   "buttons": "6",
+   "switches": "Razer optiques Gen-4 (100 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "128 × 68 × 44 mm",
+   "conn": "HyperSpeed 2.4G + USB-C",
+   "rgb": "La"
   },
   "hmini": {
    "name": "Razer Huntsman Mini",
@@ -1065,7 +1110,16 @@
    "bat_h": 65,
    "level": 3,
    "img_local": "assets/img/r1.webp",
-   "brand_key": "Attack Shark"
+   "brand_key": "Attack Shark",
+   "sensor": "PixArt PAW3311",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "6",
+   "switches": "Huano (20 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "123 × 64 × 41 mm",
+   "conn": "2.4G, Bluetooth 5.2 w USB-C",
+   "rgb": "La"
   },
   "g305": {
    "name": "Logitech G305 Lightspeed",
@@ -1178,7 +1232,7 @@
    "stores_in_stock": 17,
    "wireless": true,
    "dpi": "12000",
-   "weight": "99 g",
+   "weight": "99 g (m3a pile)",
    "extra": "Pile AA ~250 h",
    "uses": [
     "FPS",
@@ -1204,7 +1258,16 @@
    "bat_h": 250,
    "level": 3.5,
    "img_local": "assets/img/g305.webp",
-   "brand_key": "Logitech"
+   "brand_key": "Logitech",
+   "sensor": "Logitech HERO 12K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "6",
+   "switches": "Mécaniques",
+   "shape": "Symétrique (droitier)",
+   "dims": "116,6 × 62,2 × 38,2 mm",
+   "conn": "LIGHTSPEED 2.4G (dongle USB)",
+   "rgb": "La"
   },
   "g502h": {
    "name": "Logitech G502 Hero",
@@ -1317,7 +1380,7 @@
    "stores_in_stock": 17,
    "wireless": false,
    "dpi": "25600",
-   "weight": "121 g",
+   "weight": "121 g (+18 g poids)",
    "extra": "11 boutons",
    "uses": [
     "MMO"
@@ -1341,7 +1404,16 @@
    "brand": "Logitech",
    "level": 3.5,
    "img_local": "assets/img/g502h.webp",
-   "brand_key": "Logitech"
+   "brand_key": "Logitech",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "11",
+   "switches": "Mécaniques",
+   "shape": "Ergonomique (droitier)",
+   "dims": "132 × 75 × 40 mm",
+   "conn": "USB (câble 2,1 m)",
+   "rgb": "Ah (LIGHTSYNC)"
   },
   "sl1": {
    "name": "Logitech G Pro X Superlight",
@@ -1387,7 +1459,7 @@
    ],
    "stores_in_stock": 7,
    "wireless": true,
-   "dpi": "25000",
+   "dpi": "25600",
    "weight": "63 g",
    "extra": "Batterie ~70 h",
    "uses": [
@@ -1414,7 +1486,16 @@
    "bat_h": 70,
    "level": 4.5,
    "img_local": "assets/img/sl1.webp",
-   "brand_key": "Logitech"
+   "brand_key": "Logitech",
+   "sensor": "Logitech HERO 25K",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "5",
+   "switches": "Mécaniques",
+   "shape": "Symétrique (droitier)",
+   "dims": "125 × 63,5 × 40 mm",
+   "conn": "LIGHTSPEED 2.4G + câble",
+   "rgb": "La"
   },
   "dav3hs": {
    "name": "Razer DeathAdder V3 HyperSpeed",
@@ -1511,11 +1592,20 @@
     "Katl3ab FPS w 3andek yed kbira",
     "Bghiti bla khit w khfifa bzaf"
    ],
-   "battery": "Katcharji",
+   "battery": "Katcharji (~100 h)",
    "brand": "Razer",
    "level": 4.5,
    "img_local": "assets/img/dav3hs.webp",
-   "brand_key": "Razer"
+   "brand_key": "Razer",
+   "sensor": "Razer Focus X 26K",
+   "hz": "1000 Hz (8000 b dongle)",
+   "ips": "500 IPS",
+   "buttons": "6",
+   "switches": "Razer optiques Gen-3",
+   "shape": "Ergonomique (droitier)",
+   "dims": "122 × 65 × 41 mm",
+   "conn": "HyperSpeed 2.4G + USB-C",
+   "rgb": "La"
   },
   "gm300": {
    "name": "MSI Forge GM300",
