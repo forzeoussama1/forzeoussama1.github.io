@@ -11,10 +11,8 @@ var hd=$('.hdr'),pb=$('.pbar'),pg=$('.pgrid');
 function hh(){if(hd)d.documentElement.style.setProperty('--hh',hd.offsetHeight+'px')}
 hh();addEventListener('resize',hh);
 if(pb&&pg&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var en=es[0];pb.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)}).observe(pg)}
-// home: tap a budget on the scale, the card shows the mouse for it
-var stops=$$('.stop'),cards=$$('.pcard');
-function pickStop(a){stops.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});cards.forEach(function(c){c.hidden=c.dataset.k!==a.dataset.k})}
-stops.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();pickStop(a)})});
+// rails: arrow buttons
+$$('.rail-w').forEach(function(w){var r=$('.rail',w);$$('.arr',w).forEach(function(b){b.addEventListener('click',function(){r.scrollBy({left:(b.classList.contains('prev')?-1:1)*r.clientWidth*.8,behavior:'smooth'})})})});
 // light / dark switch
 var tg=$('.tgl');if(tg){tg.addEventListener('click',function(){var r=d.documentElement,cur=r.dataset.theme||'light',nx=cur==='dark'?'light':'dark';r.dataset.theme=nx;ls('sm_theme',nx)})}
 // "checked X days ago"
@@ -27,42 +25,24 @@ $$('a[data-shop]').forEach(function(a){a.addEventListener('click',function(){bea
 d.addEventListener('visibilitychange',function(){if(d.visibilityState==='visible'&&away&&fbar&&!ls('sm_fbar')){ls('sm_fbar','1');fbar.hidden=false;requestAnimationFrame(function(){fbar.classList.add('on')})}});
 if(fbar){$('.x',fbar).addEventListener('click',function(){fbar.classList.remove('on')})}
 
-// ---- listing: search, filters, budget, sort ----
-var tiles=$$('.tile'),list=$('.tiles');
-if(list){
- var search=$('.search input'),sortSel=$('#sort'),budSel=$('#budget'),wSel=$('#wire'),uSel=$('#use'),brSel=$('#brand'),count=$('.count'),empty=$('.empty'),rs=$$('.freset');
+// ---- search: filter the rows of cards ----
+var rows=$$('[data-row]'),nores=$('.nores');
+if(rows.length){
+ var search=$('.search input');
  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
- function apply(){
-  var b=+budSel.value||0,w=wSel.value,u=uSel.value,br=brSel.value,term=norm(search.value.trim()),shown=[],pick=null;
-  tiles.forEach(function(t){var D=t.dataset,ok=true;
-   if(w&&D.wire!==w)ok=false;
-   if(u&&D.uses.split(' ').indexOf(u)<0)ok=false;
-   if(br&&D.brand!==br)ok=false;
-   if(b&&+D.price>b)ok=false;
-   if(term&&norm(D.name+' '+D.brand+' '+(D.wire==='wl'?'bla khit sans fil wireless':'b lkhit filaire')+' '+D.uses).indexOf(term)<0)ok=false;
-   t.hidden=!ok;t.classList.remove('pick');var pl=$('.pickline',t);if(pl)pl.remove();
-   if(ok){shown.push(t);if(b&&(!pick||+D.price>+pick.dataset.price))pick=t}});
-  var s=sortSel.value;
-  shown.sort(function(x,y){var X=x.dataset,Y=y.dataset;return s==='desc'?Y.price-X.price:(s==='level'?(Y.level-X.level)||(X.price-Y.price):X.price-Y.price)});
-  shown.forEach(function(t,i){t.style.order=i+1});
-  if(pick){pick.style.order=0;pick.classList.add('pick');var p=d.createElement('div');p.className='pickline';p.textContent='Ahsan khtiyar l budget dyalek ('+b+' DH)';pick.insertBefore(p,pick.firstChild)}
-  count.textContent=shown.length+' souris';empty.hidden=shown.length>0;
-  var active=!!(b||w||u||br||term);rs[0].hidden=!active;
- }
- [budSel,wSel,uSel,brSel,sortSel].forEach(function(el){el.addEventListener('change',apply)});
+ function apply(){var term=norm(search.value.trim()),any=false;
+  rows.forEach(function(r){var n=0;$$('.card',r).forEach(function(c){var D=c.dataset,ok=!term||norm(D.name+' '+D.brand+' '+(D.wire==='wl'?'bla khit sans fil wireless':'b lkhit filaire')+' '+D.uses).indexOf(term)>-1;c.hidden=!ok;if(ok)n++});r.hidden=n===0;if(n)any=true});
+  if(nores)nores.hidden=any}
  search.addEventListener('input',apply);
- $('.search').addEventListener('submit',function(ev){ev.preventDefault();apply();$('#top').scrollIntoView()});
- rs.forEach(function(r){r.addEventListener('click',function(){[budSel,wSel,uSel,brSel].forEach(function(x){x.value=''});search.value='';apply()})});
- if(q.get('q')){search.value=q.get('q')}
- var qb=q.get('b');
- if(qb&&$('option[value="'+qb+'"]',budSel)){budSel.value=qb;var st=$('.stop[data-b="'+qb+'"]');if(st)pickStop(st)}
- apply();
- if(q.get('q'))$('#top').scrollIntoView();
+ $('.search').addEventListener('submit',function(ev){ev.preventDefault();apply();var f=rows.filter(function(r){return !r.hidden})[0]||nores;f.scrollIntoView()});
+ $$('.freset').forEach(function(b){b.addEventListener('click',function(){search.value='';apply()})});
+ if(q.get('q')){search.value=q.get('q');apply();var f0=rows.filter(function(r){return !r.hidden})[0];if(f0)f0.scrollIntoView()}
+ var qb=q.get('b'),bt=qb&&$('.bt[data-b="'+qb+'"]');if(bt){bt.classList.add('on');bt.scrollIntoView({block:'center'})}
 }
 
 // ---- compare ----
 var dataEl=d.getElementById('cmpdata'),data=dataEl?JSON.parse(dataEl.textContent):{},sel=[],bar=$('.cmpbar'),dlg=$('dialog');
-function stars(v){return '<span class="meter" style="--v:'+v+'"></span><span class="lv">'+String(v).replace('.',',')+'/5</span>'}
+function stars(v){return '<span class="note">Niveau '+String(v).replace('.',',')+'/5</span>'}
 function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  function cell(win,txt){return '<td class="'+(win?'win':'')+'">'+(win?'<span class="okdot">✓</span>':'')+txt+'</td>'}
  function r(label,hint,fa,fb,wa,wb){return '<tr><th>'+label+(hint?'<small>'+hint+'</small>':'')+'</th>'+cell(wa,fa)+cell(wb,fb)+'</tr>'}
@@ -90,14 +70,15 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  dlg.showModal()}
 function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar souris akhra':'2 souris m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
+ function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
  $$('.cmp input').forEach(function(c){c.addEventListener('change',function(){var k=c.value;
-  if(c.checked){if(sel.length===2){var old=sel.shift(),oc=$('.cmp input[value="'+old+'"]');if(oc)oc.checked=false}sel.push(k)}else{sel=sel.filter(function(x){return x!==k})}updBar()})});
+  if(c.checked){if(sel.indexOf(k)<0){if(sel.length===2){mark(sel.shift(),false)}sel.push(k)}mark(k,true)}else{sel=sel.filter(function(x){return x!==k});mark(k,false)}updBar()})});
  $('.x',bar).addEventListener('click',function(){sel=[];$$('.cmp input').forEach(function(c){c.checked=false});updBar()});
  $('.go',bar).addEventListener('click',openCmp);
  $('.close',dlg).addEventListener('click',function(){dlg.close()});
  dlg.addEventListener('click',function(ev){if(ev.target===dlg)dlg.close()});
  var m=location.hash.match(/^#cmp=([\w]+),([\w]+)$/);
- if(m&&data[m[1]]&&data[m[2]]){sel=[m[1],m[2]];sel.forEach(function(k){var c=$('.cmp input[value="'+k+'"]');if(c)c.checked=true});updBar();openCmp()}
+ if(m&&data[m[1]]&&data[m[2]]){sel=[m[1],m[2]];sel.forEach(function(k){mark(k,true)});updBar();openCmp()}
 }
 
 // ---- quiz ----
