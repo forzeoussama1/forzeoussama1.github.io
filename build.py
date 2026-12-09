@@ -189,7 +189,7 @@ button,input,select{font:inherit;color:inherit}
 /* banner = budget picker */
 .banner{margin-top:24px;background:var(--y);color:#151515;border-radius:var(--r);padding:clamp(24px,3vw,48px) clamp(16px,3vw,56px);text-align:center;display:grid;gap:28px 56px;align-items:center}
 @media (min-width:1100px){.banner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.hb{justify-content:center;padding:0 8px}.br .bq{margin-top:0}}
-.banner h1{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.28),0 0 14px rgba(0,0,0,.18);font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
+.banner h1{color:#fff;-webkit-text-stroke:7px #151515;paint-order:stroke fill;text-shadow:0 5px 0 #151515;letter-spacing:.01em!important;font-family:"Brand",sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em;max-width:22ch;margin:0 auto}
 .banner .lead{font-size:clamp(15px,1.15vw,18px);margin:12px auto 0;max-width:60ch}
 .bq{font-weight:700;font-size:clamp(16px,1.3vw,19px);margin-top:24px}
 .bq span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#151515;color:var(--y);font-size:14px;margin-right:8px;vertical-align:1px}
@@ -212,7 +212,7 @@ button,input,select{font:inherit;color:inherit}
 .pick .pp{margin-top:12px;font-size:14.5px}
 .pick .pp b{font-size:clamp(24px,2vw,30px);color:#f26b00;margin:0 4px}
 .pick .btn{margin-top:14px}
-@media (max-width:600px){.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
+@media (max-width:600px){.banner h1{-webkit-text-stroke:5px #151515;text-shadow:0 3px 0 #151515;letter-spacing:.02em!important}.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
 
 /* rows of cards */
 .row{margin-top:40px}
