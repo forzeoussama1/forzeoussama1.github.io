@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "changes": [
   {
    "product": "g413",
@@ -46,6 +46,11 @@
   },
   {
    "product": "dae",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "dae",
    "shop": "AgaGaming",
    "why": "HTTPError"
   },
@@ -63,6 +68,11 @@
    "product": "viper",
    "shop": "Techspace",
    "why": "HTTPError"
+  },
+  {
+   "product": "dav3",
+   "shop": "PCStore",
+   "why": "TimeoutError"
   },
   {
    "product": "dav3",
@@ -102,11 +112,6 @@
   {
    "product": "hmini",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "hmini",
-   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
@@ -270,11 +275,6 @@
    "why": "HTTPError"
   },
   {
-   "product": "x2ss",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
    "product": "gk110",
    "shop": "UltraPC",
    "why": "HTTPError"
@@ -376,6 +376,11 @@
   },
   {
    "product": "gpro2",
+   "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "gpro2",
    "shop": "AgaGaming",
    "why": "HTTPError"
   },
@@ -440,6 +445,11 @@
    "why": "HTTPError"
   },
   {
+   "product": "orochi",
+   "shop": "Asus Store",
+   "why": "HTTPError"
+  },
+  {
    "product": "nagav2",
    "shop": "Techspace",
    "why": "HTTPError"
@@ -457,11 +467,21 @@
   {
    "product": "gm51",
    "shop": "Asus Store",
+   "why": "HTTPError"
+  },
+  {
+   "product": "x11",
+   "shop": "Techspace",
    "why": "HTTPError"
   },
   {
    "product": "x3",
    "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "x3",
+   "shop": "Asus Store",
    "why": "HTTPError"
   },
   {
@@ -472,6 +492,11 @@
   {
    "product": "x6",
    "shop": "Techspace",
+   "why": "HTTPError"
+  },
+  {
+   "product": "x6",
+   "shop": "AgaGaming",
    "why": "HTTPError"
   },
   {
