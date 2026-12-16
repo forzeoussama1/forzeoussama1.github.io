@@ -1,7 +1,7 @@
 {
  "site": "Setup Motafar",
  "checked": "2026-12-06",
- "checked_label": "6 décembre 2026",
+ "checked_label": "16 décembre 2026",
  "instagram": "forze.oussama",
  "creator": {
   "name": "ForZe Oussama",
@@ -36,19 +36,22 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 129,
-     "url": "https://techspace.ma/products/msi-forge-gm100"
+     "url": "https://techspace.ma/products/msi-forge-gm100",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 129,
-     "url": "https://www.asus-store.ma/products/msi-forge-gm100"
+     "url": "https://www.asus-store.ma/products/msi-forge-gm100",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 129,
-     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html"
+     "url": "https://www.bestmark.ma/msi-souris-gaming-filaire-forge-gm100-usb-s12-0402310-hh9.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -103,7 +106,8 @@
      "shop": "CasaConfig",
      "domain": "casaconfig.ma",
      "price": 190,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/"
+     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g102-lightsync-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "UltraPC",
@@ -115,7 +119,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 199,
-     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g102-noir-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "NextLevel PC",
@@ -127,25 +132,29 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 199,
-     "url": "https://techspace.ma/products/logitech-g102-lightsync-rgb-bleu"
+     "url": "https://techspace.ma/products/logitech-g102-lightsync-rgb-bleu",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 199,
-     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/"
+     "url": "https://africagaming.ma/logitech-g102-white-souris-gaming-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 199,
-     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir"
+     "url": "https://www.asus-store.ma/products/logitech-g102-lightsync-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 199,
-     "url": "https://www.bestmark.ma/logitech-souris-gaming-g102-lightsync-noir-5099206089235.html"
+     "url": "https://www.bestmark.ma/logitech-souris-gaming-g102-lightsync-noir-5099206089235.html",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 21,
@@ -230,73 +239,86 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 249,
-     "url": "https://setupgame.ma/produit/razer-deathadder-essential/"
+     "url": "https://setupgame.ma/produit/razer-deathadder-essential/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 249,
-     "url": "https://techspace.ma/products/razer-deathadder-essential-blanc"
+     "url": "https://techspace.ma/products/razer-deathadder-essential-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 249,
-     "url": "https://africagaming.ma/razer-deathadder-essential-noir/"
+     "url": "https://africagaming.ma/razer-deathadder-essential-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 249,
-     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir"
+     "url": "https://agagaming.ma/products/razer-deathadder-essential-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 249,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-essential-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 249,
-     "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/"
+     "url": "https://espacegamers.ma/product/razer-deathadder-essential-black/",
+     "oos": true,
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 249,
-     "url": "https://gaminglab.ma/produit/razer-deathadder-essential-noir/"
+     "url": "https://gaminglab.ma/produit/razer-deathadder-essential-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 249,
-     "url": "https://lehardware.com/produit/razer-deathadder-essential-blanc/"
+     "url": "https://lehardware.com/produit/razer-deathadder-essential-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 249,
-     "url": "https://pcportable.ma/product/razer-deathadder-essential-blanc-souris/"
+     "url": "https://pcportable.ma/product/razer-deathadder-essential-blanc-souris/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 249,
-     "url": "https://pcstore.ma/produit/razer-deathadder-essential-blanc-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-essential-blanc-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 299,
-     "url": "https://idergame.ma/produit/razer-deathadder-essential-blanc/"
+     "url": "https://idergame.ma/produit/razer-deathadder-essential-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 299,
-     "url": "https://inbit.ma/product/razer-deathadder-essential-souris-gamer-filaire-blanc-6400-dpi/"
+     "url": "https://inbit.ma/product/razer-deathadder-essential-souris-gamer-filaire-blanc-6400-dpi/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -308,13 +330,15 @@
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 299,
-     "url": "https://osaka.ma/product/razer-deathadder-essential-noir/"
+     "url": "https://osaka.ma/product/razer-deathadder-essential-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 399,
-     "url": "https://progear.ma/produit/razer-deathadder-essential-noir/"
+     "url": "https://progear.ma/produit/razer-deathadder-essential-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 15,
@@ -341,31 +365,36 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 639,
-     "url": "https://techspace.ma/products/razer-viper-v3-hyperspeed-noir"
+     "url": "https://techspace.ma/products/razer-viper-v3-hyperspeed-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 639,
-     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/"
+     "url": "https://africagaming.ma/razer-viper-v3-hyperspeed-souris-ultra-performante/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 639,
-     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir"
+     "url": "https://www.asus-store.ma/products/razer-viper-v3-hyperspeed-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 749,
-     "url": "https://pcportable.ma/product/razer-viper-v3-hyperspeed-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-viper-v3-hyperspeed-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 799,
-     "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html"
+     "url": "https://www.bestmark.ma/razer-souris-sans-fil-viper-v3-hyperspeed-8886419334248-01.html",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 9,
@@ -447,43 +476,50 @@
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 790,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-noir-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 799,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 799,
-     "url": "https://techspace.ma/products/razer-deathadder-v3"
+     "url": "https://techspace.ma/products/razer-deathadder-v3",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/razer-deathadder-v3-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-deathadder-v3-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-noir"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 799,
-     "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html"
+     "url": "https://www.bestmark.ma/souris-avec-fil-gamer-razer-deathadder-v3-8886419334071.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 799,
-     "url": "https://idergame.ma/produit/13262/"
+     "url": "https://idergame.ma/produit/13262/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -495,13 +531,15 @@
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 799,
-     "url": "https://pcportable.ma/product/razer-deathadder-v3-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-deathadder-v3-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 799,
-     "url": "https://progear.ma/produit/souris-gaming-razer-deathadder-v3-noir/"
+     "url": "https://progear.ma/produit/souris-gaming-razer-deathadder-v3-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 10,
@@ -516,19 +554,22 @@
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 1399,
-     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-2-lightspeed-blanc/"
+     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-2-lightspeed-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1419,
-     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-blanc-mpcstorema-maroc/"
+     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-blanc-mpcstorema-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 1440,
-     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/"
+     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "UltraPC",
@@ -546,19 +587,22 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1449,
-     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-2-white"
+     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-2-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 1449,
-     "url": "https://africagaming.ma/logitech-pro-x-superlight-2/"
+     "url": "https://africagaming.ma/logitech-pro-x-superlight-2/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1449,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 17,
@@ -616,7 +660,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1699,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v4-pro-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v4-pro-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "NextLevel PC",
@@ -628,31 +673,36 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1699,
-     "url": "https://techspace.ma/products/razer-deathadder-v4-pro-noir"
+     "url": "https://techspace.ma/products/razer-deathadder-v4-pro-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1699,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v4-pro-noir"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v4-pro-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1699,
-     "url": "https://pcportable.ma/product/razer-deathadder-v4-pro-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-deathadder-v4-pro-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1699,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v4-pro/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-v4-pro/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1999,
-     "url": "https://agagaming.ma/products/razer-deathadder-v4-pro-noir"
+     "url": "https://agagaming.ma/products/razer-deathadder-v4-pro-noir",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 8,
@@ -1130,13 +1180,15 @@
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 279,
-     "url": "https://gaminglab.ma/produit/attack-shark-r1-wired-2-4g-bt5-2-connections-white/"
+     "url": "https://gaminglab.ma/produit/attack-shark-r1-wired-2-4g-bt5-2-connections-white/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 289,
-     "url": "https://pcstore.ma/produit/attack-shark-r1-blanc/"
+     "url": "https://pcstore.ma/produit/attack-shark-r1-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "UltraPC",
@@ -1148,25 +1200,29 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 299,
-     "url": "https://techspace.ma/products/attack-shark-r1"
+     "url": "https://techspace.ma/products/attack-shark-r1",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 299,
-     "url": "https://agagaming.ma/products/attack-shark-r1-white"
+     "url": "https://agagaming.ma/products/attack-shark-r1-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 299,
-     "url": "https://www.asus-store.ma/products/attack-shark-r1-white"
+     "url": "https://www.asus-store.ma/products/attack-shark-r1-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 299,
-     "url": "https://idergame.ma/produit/attack-shark-r1-souris-de-jeu-sans-fil/"
+     "url": "https://idergame.ma/produit/attack-shark-r1-souris-de-jeu-sans-fil/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 7,
@@ -1225,7 +1281,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 399,
-     "url": "https://setupgame.ma/produit/logitech-g305-lightspeed-wireless/"
+     "url": "https://setupgame.ma/produit/logitech-g305-lightspeed-wireless/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "NextLevel PC",
@@ -1237,43 +1294,50 @@
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 399,
-     "url": "https://africagaming.ma/souris-gamer-logitech-g305/"
+     "url": "https://africagaming.ma/souris-gamer-logitech-g305/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 399,
-     "url": "https://agagaming.ma/products/logitech-g305-lightspeed-wireless-gaming-mouse-blue"
+     "url": "https://agagaming.ma/products/logitech-g305-lightspeed-wireless-gaming-mouse-blue",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 399,
-     "url": "https://www.asus-store.ma/products/logitech-g305-lightspeed-bleu"
+     "url": "https://www.asus-store.ma/products/logitech-g305-lightspeed-bleu",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 399,
-     "url": "https://www.bestmark.ma/logitech-souris-gaming-g305-sans-fil-lightspeed-noir-910-005283.html"
+     "url": "https://www.bestmark.ma/logitech-souris-gaming-g305-sans-fil-lightspeed-noir-910-005283.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 399,
-     "url": "https://gaminglab.ma/produit/logitech-g-g305-lightspeed-wireless-gaming-mouse-noir/"
+     "url": "https://gaminglab.ma/produit/logitech-g-g305-lightspeed-wireless-gaming-mouse-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 399,
-     "url": "https://idergame.ma/produit/logitech-g305-lightspeed-wireless-gaming-mouse-white/"
+     "url": "https://idergame.ma/produit/logitech-g305-lightspeed-wireless-gaming-mouse-white/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 399,
-     "url": "https://lehardware.com/produit/logitech-g305-lightspeed-wireless-gaming-blanc/"
+     "url": "https://lehardware.com/produit/logitech-g305-lightspeed-wireless-gaming-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -1285,37 +1349,43 @@
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 399,
-     "url": "https://osaka.ma/product/logitech-g305-lightspeed-wireless-gaming-mouse-noir/"
+     "url": "https://osaka.ma/product/logitech-g305-lightspeed-wireless-gaming-mouse-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 399,
-     "url": "https://pcportable.ma/product/logitech-g305-lightspeed-wireless-gaming-mouse-bleu-copy/"
+     "url": "https://pcportable.ma/product/logitech-g305-lightspeed-wireless-gaming-mouse-bleu-copy/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 399,
-     "url": "https://pcstore.ma/produit/logitech-g305-lightspeed-blanc-pcstorema-maroc/"
+     "url": "https://pcstore.ma/produit/logitech-g305-lightspeed-blanc-pcstorema-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 399,
-     "url": "https://progear.ma/produit/souris-gaming-logitech-g305-lightspeed-noir/"
+     "url": "https://progear.ma/produit/souris-gaming-logitech-g305-lightspeed-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "CasaConfig",
      "domain": "casaconfig.ma",
      "price": 440,
-     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g305-lightspeed-wireless-gaming-mouse-noir/"
+     "url": "https://casaconfig.ma/pc-gamer/maroc/logitech-g305-lightspeed-wireless-gaming-mouse-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Myordi",
      "domain": "myordi.ma",
      "price": 449,
-     "url": "https://myordi.ma/product/logitech-g305-lightspeed-wireless-souris-gaming/"
+     "url": "https://myordi.ma/product/logitech-g305-lightspeed-wireless-souris-gaming/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 17,
@@ -1373,7 +1443,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 449,
-     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g502-hero-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-logitech-g502-hero-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "NextLevel PC",
@@ -1385,61 +1456,71 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/logitech-g502-hero-rgb"
+     "url": "https://techspace.ma/products/logitech-g502-hero-rgb",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 449,
-     "url": "https://africagaming.ma/logitech-g502-hero-maroc/"
+     "url": "https://africagaming.ma/logitech-g502-hero-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 449,
-     "url": "https://agagaming.ma/products/logitech-g502-hero-rgb-prix-maroc"
+     "url": "https://agagaming.ma/products/logitech-g502-hero-rgb-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 449,
-     "url": "https://www.asus-store.ma/products/souris-gamer-logitech-g502-hero"
+     "url": "https://www.asus-store.ma/products/souris-gamer-logitech-g502-hero",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 449,
-     "url": "https://idergame.ma/produit/logitech-g502-hero-rgb/"
+     "url": "https://idergame.ma/produit/logitech-g502-hero-rgb/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 449,
-     "url": "https://lehardware.com/produit/corsair-m65-rgb-elite/"
+     "url": "https://lehardware.com/produit/corsair-m65-rgb-elite/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 449,
-     "url": "https://osaka.ma/product/logitech-g502-hero-souris-gaming-filaire-haute-performance/"
+     "url": "https://osaka.ma/product/logitech-g502-hero-souris-gaming-filaire-haute-performance/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 449,
-     "url": "https://pcportable.ma/product/logitech-g502-hero-rgb-caracteristiques-principales/"
+     "url": "https://pcportable.ma/product/logitech-g502-hero-rgb-caracteristiques-principales/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 449,
-     "url": "https://pcstore.ma/produit/logitech-g502-hero-noir-maroc-pcstore/"
+     "url": "https://pcstore.ma/produit/logitech-g502-hero-noir-maroc-pcstore/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 490,
-     "url": "https://inbit.ma/product/logitech-g502-hero/"
+     "url": "https://inbit.ma/product/logitech-g502-hero/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -1451,19 +1532,22 @@
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 499,
-     "url": "https://gaminglab.ma/produit/logitech-g502-hero/"
+     "url": "https://gaminglab.ma/produit/logitech-g502-hero/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 499,
-     "url": "https://progear.ma/produit/logitech-g502-hero-rgb/"
+     "url": "https://progear.ma/produit/logitech-g502-hero-rgb/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Myordi",
      "domain": "myordi.ma",
      "price": 500,
-     "url": "https://myordi.ma/product/logitech-g502-hero-souris-de-gaming-910-005471/"
+     "url": "https://myordi.ma/product/logitech-g502-hero-souris-de-gaming-910-005471/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 17,
@@ -1513,37 +1597,43 @@
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 999,
-     "url": "https://www.bestmark.ma/souris-gamer-sans-fil-logitech-g-pro-x-superlight-noir-910-005881.html"
+     "url": "https://www.bestmark.ma/souris-gamer-sans-fil-logitech-g-pro-x-superlight-noir-910-005881.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 999,
-     "url": "https://inbit.ma/product/logitech-g-pro-x-superlight-souris-sans-fil-gaming-noir-25000-dpi/"
+     "url": "https://inbit.ma/product/logitech-g-pro-x-superlight-souris-sans-fil-gaming-noir-25000-dpi/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-blanc"
+     "url": "https://techspace.ma/products/logitech-g-wireless-gaming-pro-x-superlight-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 1320,
-     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-wireless-gaming-mouse/"
+     "url": "https://qwerty.ma/product/logitech-g-pro-x-superlight-wireless-gaming-mouse/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 1449,
-     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-noir/"
+     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 1490,
-     "url": "https://www.maydan.ma/products/souris-logitech-g-pro-x-superlight-sans-fil-gaming-blanc-910-006639"
+     "url": "https://www.maydan.ma/products/souris-logitech-g-pro-x-superlight-sans-fil-gaming-blanc-910-006639",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 7,
@@ -1595,7 +1685,8 @@
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1190,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-hyperspeed-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-hyperspeed-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "UltraPC",
@@ -1607,7 +1698,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1199,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-hyperspeed-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-hyperspeed-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "NextLevel PC",
@@ -1619,43 +1711,50 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1199,
-     "url": "https://techspace.ma/products/razer-deathadder-v3-hyperspeed"
+     "url": "https://techspace.ma/products/razer-deathadder-v3-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1199,
-     "url": "https://agagaming.ma/products/razer-deathadder-v3-hyperspeed"
+     "url": "https://agagaming.ma/products/razer-deathadder-v3-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1199,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-hyperspeed"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 1199,
-     "url": "https://osaka.ma/product/razer-deathadder-v3-hyperspeed/"
+     "url": "https://osaka.ma/product/razer-deathadder-v3-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1199,
-     "url": "https://pcportable.ma/product/razer-deathadder-v3-hyperspeed-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-deathadder-v3-hyperspeed-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SmartMarket",
      "domain": "smartmarket.ma",
      "price": 1199,
-     "url": "https://smartmarket.ma/p/razer-deathadder-v3-hyperspeed/"
+     "url": "https://smartmarket.ma/p/razer-deathadder-v3-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1399,
-     "url": "https://progear.ma/produit/razer-deathadder-v3-hyperspeed-souris-sans-fil/"
+     "url": "https://progear.ma/produit/razer-deathadder-v3-hyperspeed-souris-sans-fil/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 11,
@@ -1739,13 +1838,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 149,
-     "url": "https://techspace.ma/products/msi-forge-gm300"
+     "url": "https://techspace.ma/products/msi-forge-gm300",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 149,
-     "url": "https://idergame.ma/produit/msi-forge-gm300-rgb/"
+     "url": "https://idergame.ma/produit/msi-forge-gm300-rgb/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -1757,25 +1858,29 @@
      "shop": "Myordi",
      "domain": "myordi.ma",
      "price": 149,
-     "url": "https://myordi.ma/product/msi-forge-gm300-optical-souris-gaming-gm300/"
+     "url": "https://myordi.ma/product/msi-forge-gm300-optical-souris-gaming-gm300/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 149,
-     "url": "https://progear.ma/produit/msi-forge-gm300/"
+     "url": "https://progear.ma/produit/msi-forge-gm300/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 169,
-     "url": "https://pcstore.ma/produit/msi-forge-gm300-noir-pcstorema/"
+     "url": "https://pcstore.ma/produit/msi-forge-gm300-noir-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 179,
-     "url": "https://osaka.ma/product/souris-msi-forge-gm300/"
+     "url": "https://osaka.ma/product/souris-msi-forge-gm300/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 7,
@@ -1825,43 +1930,50 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 439,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 439,
-     "url": "https://techspace.ma/products/razer-cobra"
+     "url": "https://techspace.ma/products/razer-cobra",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 439,
-     "url": "https://africagaming.ma/razer-cobra/"
+     "url": "https://africagaming.ma/razer-cobra/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 439,
-     "url": "https://www.asus-store.ma/products/razer-cobra-noir"
+     "url": "https://www.asus-store.ma/products/razer-cobra-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 439,
-     "url": "https://espacegamers.ma/product/razer-cobra/"
+     "url": "https://espacegamers.ma/product/razer-cobra/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 439,
-     "url": "https://pcstore.ma/produit/razer-cobra-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-cobra-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 449,
-     "url": "https://gaminglab.ma/produit/razer-cobra-noir/"
+     "url": "https://gaminglab.ma/produit/razer-cobra-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -1873,31 +1985,36 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/razer-cobra"
+     "url": "https://agagaming.ma/products/razer-cobra",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 499,
-     "url": "https://www.bestmark.ma/souris-avec-fil-gaming-razer-cobra-rz01-04650100-r3m18886419334095.html"
+     "url": "https://www.bestmark.ma/souris-avec-fil-gaming-razer-cobra-rz01-04650100-r3m18886419334095.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 499,
-     "url": "https://idergame.ma/produit/razer-cobra/"
+     "url": "https://idergame.ma/produit/razer-cobra/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 499,
-     "url": "https://pcportable.ma/product/pcportable-ma-noir-souris-gaming-au-maroc/"
+     "url": "https://pcportable.ma/product/pcportable-ma-noir-souris-gaming-au-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 579,
-     "url": "https://progear.ma/produit/razer-cobra-souris-gaming-filaire-legere-8500-dpi/"
+     "url": "https://progear.ma/produit/razer-cobra-souris-gaming-filaire-legere-8500-dpi/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 13,
@@ -1946,25 +2063,29 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 999,
-     "url": "https://techspace.ma/products/razer-viper-v3-pro-se-noir"
+     "url": "https://techspace.ma/products/razer-viper-v3-pro-se-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/razer-viper-v3-pro-se"
+     "url": "https://www.asus-store.ma/products/razer-viper-v3-pro-se",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 999,
-     "url": "https://pcportable.ma/product/razer-viper-v3-pro-se-noir-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-viper-v3-pro-se-noir-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 999,
-     "url": "https://pcstore.ma/produit/razer-viper-v3-pro-se/"
+     "url": "https://pcstore.ma/produit/razer-viper-v3-pro-se/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 4,
@@ -2013,55 +2134,64 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1249,
-     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-pro-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-pro-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1249,
-     "url": "https://techspace.ma/products/razer-deathadder-v3-pro-noir"
+     "url": "https://techspace.ma/products/razer-deathadder-v3-pro-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1249,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-pro-noir"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v3-pro-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 1249,
-     "url": "https://lehardware.com/produit/razer-deathadder-v3-pro-noir/"
+     "url": "https://lehardware.com/produit/razer-deathadder-v3-pro-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1249,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v3-pro-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-v3-pro-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1299,
-     "url": "https://pcportable.ma/product/razer-deathadder-v3-pro-blanc-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-deathadder-v3-pro-blanc-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 1399,
-     "url": "https://qwerty.ma/product/razer-deathadder-v3-pro-fortnite-edition/"
+     "url": "https://qwerty.ma/product/razer-deathadder-v3-pro-fortnite-edition/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1599,
-     "url": "https://agagaming.ma/products/razer-deathadder-v3-pro-noir"
+     "url": "https://agagaming.ma/products/razer-deathadder-v3-pro-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1849,
-     "url": "https://progear.ma/produit/razer-deathadder-v3-pro-noir/"
+     "url": "https://progear.ma/produit/razer-deathadder-v3-pro-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 9,
@@ -2110,61 +2240,71 @@
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1849,
-     "url": "https://pcstore.ma/produit/logitech-g-pro-x2-superstrike/"
+     "url": "https://pcstore.ma/produit/logitech-g-pro-x2-superstrike/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1899,
-     "url": "https://setupgame.ma/produit/souris-logitech-g-pro-x2-superstrike-maroc/"
+     "url": "https://setupgame.ma/produit/souris-logitech-g-pro-x2-superstrike-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1899,
-     "url": "https://techspace.ma/products/logitech-g-pro-x2-superstrike"
+     "url": "https://techspace.ma/products/logitech-g-pro-x2-superstrike",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1899,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x2-superstrike-lightspeed"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x2-superstrike-lightspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1899,
-     "url": "https://www.asus-store.ma/products/logitech-g-pro-x2-superstrike"
+     "url": "https://www.asus-store.ma/products/logitech-g-pro-x2-superstrike",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 1899,
-     "url": "https://idergame.ma/produit/logitech-g-pro-x2-superstrike/"
+     "url": "https://idergame.ma/produit/logitech-g-pro-x2-superstrike/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 1899,
-     "url": "https://lehardware.com/produit/logitech-g203-lightsync/"
+     "url": "https://lehardware.com/produit/logitech-g203-lightsync/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1899,
-     "url": "https://pcportable.ma/product/logitech-g-pro-x2-superstrike/"
+     "url": "https://pcportable.ma/product/logitech-g-pro-x2-superstrike/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1899,
-     "url": "https://progear.ma/produit/logitech-pro-x2-superstrike-lightspeed/"
+     "url": "https://progear.ma/produit/logitech-pro-x2-superstrike-lightspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 2599,
-     "url": "https://qwerty.ma/product/logitech-g-pro-x2-superstrike/"
+     "url": "https://qwerty.ma/product/logitech-g-pro-x2-superstrike/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 10,
@@ -2641,73 +2781,85 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 499,
-     "url": "https://setupgame.ma/produit/logitech-g502x-blanc-maroc/"
+     "url": "https://setupgame.ma/produit/logitech-g502x-blanc-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/logitech-g-g502x-blanc"
+     "url": "https://techspace.ma/products/logitech-g-g502x-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 499,
-     "url": "https://africagaming.ma/logitech-g502-x-white/"
+     "url": "https://africagaming.ma/logitech-g502-x-white/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 499,
-     "url": "https://www.bestmark.ma/souris-gamer-avec-fil-logitech-g502x-blanc-910-006147.html"
+     "url": "https://www.bestmark.ma/souris-gamer-avec-fil-logitech-g502x-blanc-910-006147.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 499,
-     "url": "https://osaka.ma/product/logitech-g-g502x-blanc/"
+     "url": "https://osaka.ma/product/logitech-g-g502x-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 499,
-     "url": "https://pcstore.ma/produit/logitech-g502-x-blanc/"
+     "url": "https://pcstore.ma/produit/logitech-g502-x-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 499,
-     "url": "https://progear.ma/produit/logitech-g502-x-blanc/"
+     "url": "https://progear.ma/produit/logitech-g502-x-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 569,
-     "url": "https://agagaming.ma/products/logitech-g-g502x-blanc"
+     "url": "https://agagaming.ma/products/logitech-g-g502x-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 569,
-     "url": "https://espacegamers.ma/product/logitech-g-g502x-black/"
+     "url": "https://espacegamers.ma/product/logitech-g-g502x-black/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 569,
-     "url": "https://inbit.ma/product/logitech-g502-x-souris-filaire-gaming-blanc/"
+     "url": "https://inbit.ma/product/logitech-g502-x-souris-filaire-gaming-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 569,
-     "url": "https://lehardware.com/produit/logitech-g-g502x-noir/"
+     "url": "https://lehardware.com/produit/logitech-g-g502x-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 569,
-     "url": "https://pcportable.ma/product/logitech-g-g502x-blanc/"
+     "url": "https://pcportable.ma/product/logitech-g-g502x-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -2719,7 +2871,8 @@
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 699,
-     "url": "https://gaminglab.ma/produit/logitech-g-g502x-noir/"
+     "url": "https://gaminglab.ma/produit/logitech-g-g502x-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Myordi",
@@ -2780,19 +2933,22 @@
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1199,
-     "url": "https://www.bestmark.ma/souris-gamer-sans-fil-logitech-g502-x-lightspeed-noir-910-006181.html"
+     "url": "https://www.bestmark.ma/souris-gamer-sans-fil-logitech-g502-x-lightspeed-noir-910-006181.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 1199,
-     "url": "https://inbit.ma/product/logitech-g502-x-lightspeed-souris-sans-fil-gaming-blanc/"
+     "url": "https://inbit.ma/product/logitech-g502-x-lightspeed-souris-sans-fil-gaming-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Qwerty",
      "domain": "qwerty.ma",
      "price": 1250,
-     "url": "https://qwerty.ma/product/logitech-g-g502-x-lightspeed-souris-gaming-sans-fil/"
+     "url": "https://qwerty.ma/product/logitech-g-g502-x-lightspeed-souris-gaming-sans-fil/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 4,
@@ -2841,7 +2997,8 @@
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1289,
-     "url": "https://pcstore.ma/produit/logitech-g502x-plus-lightspeed-wireless-rgb-noir/"
+     "url": "https://pcstore.ma/produit/logitech-g502x-plus-lightspeed-wireless-rgb-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -2853,49 +3010,57 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/logitech-g-g502x-plus-blanc"
+     "url": "https://techspace.ma/products/logitech-g-g502x-plus-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1299,
-     "url": "https://agagaming.ma/products/logitech-g502x-plus-lightspeed-rgb-blanc"
+     "url": "https://agagaming.ma/products/logitech-g502x-plus-lightspeed-rgb-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/logitech-g-g502x-plus-noir"
+     "url": "https://www.asus-store.ma/products/logitech-g-g502x-plus-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1299,
-     "url": "https://www.bestmark.ma/logitech-souris-gaming-g502-x-plus-blanc-910-006172.html"
+     "url": "https://www.bestmark.ma/logitech-souris-gaming-g502-x-plus-blanc-910-006172.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 1299,
-     "url": "https://espacegamers.ma/product/logitech-g-g502x-plus-black-gaming-mouse/"
+     "url": "https://espacegamers.ma/product/logitech-g-g502x-plus-black-gaming-mouse/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 1299,
-     "url": "https://osaka.ma/product/logitech-g502-x-plus-lightspeed-white-souris-gaming-sans-fil/"
+     "url": "https://osaka.ma/product/logitech-g502-x-plus-lightspeed-white-souris-gaming-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1299,
-     "url": "https://pcportable.ma/product/logitech-g-g502-x-plus-noir/"
+     "url": "https://pcportable.ma/product/logitech-g-g502-x-plus-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1469,
-     "url": "https://progear.ma/produit/souris-gamer-logitech-g502-x-plus-technologie-lightforce/"
+     "url": "https://progear.ma/produit/souris-gamer-logitech-g502-x-plus-technologie-lightforce/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 10,
@@ -2944,13 +3109,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1449,
-     "url": "https://agagaming.ma/products/logitech-wireless-g502-lightspeed-gaming-mouse-prix-maroc"
+     "url": "https://agagaming.ma/products/logitech-wireless-g502-lightspeed-gaming-mouse-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Petitsprix",
      "domain": "petitsprix.ma",
      "price": 1590,
-     "url": "https://www.petitsprix.ma/logitech-g502-lightspeed-wireless-gaming-mouse-black-ewr2/"
+     "url": "https://www.petitsprix.ma/logitech-g502-lightspeed-wireless-gaming-mouse-black-ewr2/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 2,
@@ -3000,67 +3167,78 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 449,
-     "url": "https://setupgame.ma/produit/logitech-g309-lightspeed-noir/"
+     "url": "https://setupgame.ma/produit/logitech-g309-lightspeed-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/logitech-g-g309-lightspeed-noir"
+     "url": "https://techspace.ma/products/logitech-g-g309-lightspeed-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 449,
-     "url": "https://www.asus-store.ma/products/logitech-g-g309-lightspeed-blanc"
+     "url": "https://www.asus-store.ma/products/logitech-g-g309-lightspeed-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 449,
-     "url": "https://www.bestmark.ma/logitech-g309-lightspeed-blanc-910-007208.html"
+     "url": "https://www.bestmark.ma/logitech-g309-lightspeed-blanc-910-007208.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 449,
-     "url": "https://osaka.ma/product/logitech-g309-lightspeed-white-wireless-gaming-mouse/"
+     "url": "https://osaka.ma/product/logitech-g309-lightspeed-white-wireless-gaming-mouse/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 449,
-     "url": "https://pcstore.ma/produit/logitech-g309-lightspeed-noir-maroc-pcstore/"
+     "url": "https://pcstore.ma/produit/logitech-g309-lightspeed-noir-maroc-pcstore/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 449,
-     "url": "https://progear.ma/produit/logitech-g309-lightspeed-black-sans-fil-ultra-rapide/"
+     "url": "https://progear.ma/produit/logitech-g309-lightspeed-black-sans-fil-ultra-rapide/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 599,
-     "url": "https://agagaming.ma/products/logitech-g-g309-lightspeed-noir"
+     "url": "https://agagaming.ma/products/logitech-g-g309-lightspeed-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 599,
-     "url": "https://gaminglab.ma/produit/logitech-g-g309-lightspeed-noir/"
+     "url": "https://gaminglab.ma/produit/logitech-g-g309-lightspeed-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 599,
-     "url": "https://pcportable.ma/product/logitech-g309-lightspeed-blanche-sans-fil-ultra-rapide-precision-hero-25k/"
+     "url": "https://pcportable.ma/product/logitech-g309-lightspeed-blanche-sans-fil-ultra-rapide-precision-hero-25k/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 690,
-     "url": "https://www.maydan.ma/products/souris-logitech-g309-sans-fil-blanc-910-007208"
+     "url": "https://www.maydan.ma/products/souris-logitech-g309-sans-fil-blanc-910-007208",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 11,
@@ -3109,49 +3287,57 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1249,
-     "url": "https://setupgame.ma/produit/souris-wireless-logitech-pro-2-lightspeed-rose/"
+     "url": "https://setupgame.ma/produit/souris-wireless-logitech-pro-2-lightspeed-rose/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1249,
-     "url": "https://techspace.ma/products/logitech-pro-2-lightspeed-wireless-pink"
+     "url": "https://techspace.ma/products/logitech-pro-2-lightspeed-wireless-pink",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1249,
-     "url": "https://agagaming.ma/products/logitech-pro-2-lightspeed-rgb-blanc"
+     "url": "https://agagaming.ma/products/logitech-pro-2-lightspeed-rgb-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1249,
-     "url": "https://www.asus-store.ma/products/logitech-pro-2-lightspeed-wireless-noir"
+     "url": "https://www.asus-store.ma/products/logitech-pro-2-lightspeed-wireless-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1249,
-     "url": "https://www.bestmark.ma/logitech-g-pro-2-lightspeed-souris-gaming-sans-fil-blanc-910-007303.html"
+     "url": "https://www.bestmark.ma/logitech-g-pro-2-lightspeed-souris-gaming-sans-fil-blanc-910-007303.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 1249,
-     "url": "https://osaka.ma/product/logitech-g-pro-2-lightspeed-black-souris-gaming-sans-fil/"
+     "url": "https://osaka.ma/product/logitech-g-pro-2-lightspeed-black-souris-gaming-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1249,
-     "url": "https://pcstore.ma/produit/logitech-pro-2-lightspeed-wireless-noir-pcstorema/"
+     "url": "https://pcstore.ma/produit/logitech-pro-2-lightspeed-wireless-noir-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1249,
-     "url": "https://progear.ma/produit/logitech-pro-2-lightspeed-wireless-noir/"
+     "url": "https://progear.ma/produit/logitech-pro-2-lightspeed-wireless-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 8,
@@ -3200,67 +3386,78 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1499,
-     "url": "https://techspace.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-white"
+     "url": "https://techspace.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1499,
-     "url": "https://www.asus-store.ma/products/logitech-pro-x-superlight-2-dex-blanc"
+     "url": "https://www.asus-store.ma/products/logitech-pro-x-superlight-2-dex-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1499,
-     "url": "https://www.bestmark.ma/souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-dex-910-007358.html"
+     "url": "https://www.bestmark.ma/souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-dex-910-007358.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 1499,
-     "url": "https://lehardware.com/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-white/"
+     "url": "https://lehardware.com/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-white/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 1499,
-     "url": "https://osaka.ma/product/logitech-g-pro-x-superlight-2-dex-black-souris-gaming-sans-fil/"
+     "url": "https://osaka.ma/product/logitech-g-pro-x-superlight-2-dex-black-souris-gaming-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1499,
-     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-dex-blanc-pcstorema-maroc/"
+     "url": "https://pcstore.ma/produit/logitech-pro-x-superlight-2-dex-blanc-pcstorema-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 1599,
-     "url": "https://idergame.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-noir/"
+     "url": "https://idergame.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 1690,
-     "url": "https://www.maydan.ma/products/souris-logitech-pro-x-superlight-2-dex-sans-fil-gaming-blanc-910-007366"
+     "url": "https://www.maydan.ma/products/souris-logitech-pro-x-superlight-2-dex-sans-fil-gaming-blanc-910-007366",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 1699,
-     "url": "https://africagaming.ma/logitech-pro-x-superlight-2-dex/"
+     "url": "https://africagaming.ma/logitech-pro-x-superlight-2-dex/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1699,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-black"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-dex-black",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 1699,
-     "url": "https://gaminglab.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex/"
+     "url": "https://gaminglab.ma/produit/logitech-g-pro-x-superlight-2-lightspeed-dex/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -3272,13 +3469,15 @@
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1699,
-     "url": "https://pcportable.ma/product/logitech-g-pro-x-superlight-2-lightspeed-dex-black/"
+     "url": "https://pcportable.ma/product/logitech-g-pro-x-superlight-2-lightspeed-dex-black/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1699,
-     "url": "https://progear.ma/produit/logitech-g-pro-x-superlight-2-dex-blanc/"
+     "url": "https://progear.ma/produit/logitech-g-pro-x-superlight-2-dex-blanc/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 14,
@@ -3327,43 +3526,50 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 499,
-     "url": "https://setupgame.ma/produit/razer-deathadder-v2-x-hyperspeed/"
+     "url": "https://setupgame.ma/produit/razer-deathadder-v2-x-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/razer-deathadder-v2-x-hyperspeed"
+     "url": "https://techspace.ma/products/razer-deathadder-v2-x-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-deathadder-v2-x-hyperspeed"
+     "url": "https://www.asus-store.ma/products/razer-deathadder-v2-x-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 499,
-     "url": "https://pcstore.ma/produit/razer-deathadder-v2-x-hyperspeed-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-deathadder-v2-x-hyperspeed-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 599,
-     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gamer-razer-deathadder-v2-x-hyperspeed-8886419333630rz01-04130100-r3u1.html"
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gamer-razer-deathadder-v2-x-hyperspeed-8886419333630rz01-04130100-r3u1.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 829,
-     "url": "https://agagaming.ma/products/razer-deathadder-v2-x-hyperspeed-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-deathadder-v2-x-hyperspeed-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 829,
-     "url": "https://pcportable.ma/product/razer-deathadder-v2-x-hyperspeed-souris/"
+     "url": "https://pcportable.ma/product/razer-deathadder-v2-x-hyperspeed-souris/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 7,
@@ -3413,43 +3619,50 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 669,
-     "url": "https://techspace.ma/products/razer-basilisk-v3-x-hyperspeed"
+     "url": "https://techspace.ma/products/razer-basilisk-v3-x-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 669,
-     "url": "https://espacegamers.ma/product/razer-basilisk-v3-x-hyperspeed-wireless/"
+     "url": "https://espacegamers.ma/product/razer-basilisk-v3-x-hyperspeed-wireless/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 669,
-     "url": "https://lehardware.com/produit/razer-basilisk-v3-x-hyperspeed/"
+     "url": "https://lehardware.com/produit/razer-basilisk-v3-x-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 669,
-     "url": "https://pcstore.ma/produit/razer-basilisk-v3-x-hyperspeed-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-x-hyperspeed-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 699,
-     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-basilisk-v3-x-hyperspeed-8886419334316rz01-04870100-r3g1.html"
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-basilisk-v3-x-hyperspeed-8886419334316rz01-04870100-r3g1.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 699,
-     "url": "https://pcportable.ma/product/razer-basilisk-v3-x-hyperspeed-souris/"
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-x-hyperspeed-souris/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 790,
-     "url": "https://gaminglab.ma/produit/razer-basilisk-v3-x-hyperspeed/"
+     "url": "https://gaminglab.ma/produit/razer-basilisk-v3-x-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -3461,31 +3674,36 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-x-hyperspeed-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-x-hyperspeed-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 799,
-     "url": "https://inbit.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gamer-sans-fil/"
+     "url": "https://inbit.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gamer-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Myordi",
      "domain": "myordi.ma",
      "price": 799,
-     "url": "https://myordi.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gaming-8886419334316/"
+     "url": "https://myordi.ma/product/razer-basilisk-v3-x-hyperspeed-souris-gaming-8886419334316/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 799,
-     "url": "https://osaka.ma/product/razer-basilisk-v3-x-hyperspeed/"
+     "url": "https://osaka.ma/product/razer-basilisk-v3-x-hyperspeed/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 799,
-     "url": "https://progear.ma/produit/razer-souris-basilisk-v3-x-hyperspeed/"
+     "url": "https://progear.ma/produit/razer-souris-basilisk-v3-x-hyperspeed/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 13,
@@ -3534,91 +3752,106 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/razer-basilisk-v3"
+     "url": "https://techspace.ma/products/razer-basilisk-v3",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 499,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/"
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 499,
-     "url": "https://africagaming.ma/razer-basilisk-v3/"
+     "url": "https://africagaming.ma/razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-prix-maroc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1"
+     "url": "https://www.asus-store.ma/products/razer-souris-basilisk-v3-rz01-04000100-r3m1",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Espace Gamers",
      "domain": "espacegamers.ma",
      "price": 499,
-     "url": "https://espacegamers.ma/product/razer-basilisk-v3/"
+     "url": "https://espacegamers.ma/product/razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 499,
-     "url": "https://gaminglab.ma/produit/razer-basilisk-v3/"
+     "url": "https://gaminglab.ma/produit/razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Lehardware",
      "domain": "lehardware.com",
      "price": 499,
-     "url": "https://lehardware.com/produit/razer-basilisk-v3-2/"
+     "url": "https://lehardware.com/produit/razer-basilisk-v3-2/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 499,
-     "url": "https://pcportable.ma/product/razer-basilisk-v3-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 499,
-     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 599,
-     "url": "https://www.bestmark.ma/souris-avec-fil-razer-basilisk-v3-8886419333487rz01-04000100-r3m1.html"
+     "url": "https://www.bestmark.ma/souris-avec-fil-razer-basilisk-v3-8886419333487rz01-04000100-r3m1.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 599,
-     "url": "https://idergame.ma/produit/razer-basilisk-v3/"
+     "url": "https://idergame.ma/produit/razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 599,
-     "url": "https://inbit.ma/product/razer-basilisk-v3-souris-gamer-26000-dpi-rgb/"
+     "url": "https://inbit.ma/product/razer-basilisk-v3-souris-gamer-26000-dpi-rgb/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 599,
-     "url": "https://progear.ma/produit/razer-basilisk-v3/"
+     "url": "https://progear.ma/produit/razer-basilisk-v3/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SmartMarket",
      "domain": "smartmarket.ma",
      "price": 679,
-     "url": "https://smartmarket.ma/p/razer-basilisk-v3-2/"
+     "url": "https://smartmarket.ma/p/razer-basilisk-v3-2/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 15,
@@ -3667,43 +3900,50 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1299,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3-pro-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3-pro-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/razer-basilisk-v3-pro"
+     "url": "https://techspace.ma/products/razer-basilisk-v3-pro",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1299,
-     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pro-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-pro-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Myordi",
      "domain": "myordi.ma",
      "price": 1699,
-     "url": "https://myordi.ma/product/razer-basilisk-v3-pro-black-souris-gaming-8886419333487/"
+     "url": "https://myordi.ma/product/razer-basilisk-v3-pro-black-souris-gaming-8886419333487/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1699,
-     "url": "https://pcportable.ma/product/razer-basilisk-v3-pro-noir-souris-gamer/"
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-pro-noir-souris-gamer/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1699,
-     "url": "https://progear.ma/produit/razer-souris-sans-fil-basilisk-v3-pro/"
+     "url": "https://progear.ma/produit/razer-souris-sans-fil-basilisk-v3-pro/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1799,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-pro"
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-pro",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 7,
@@ -3752,61 +3992,71 @@
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1390,
-     "url": "https://pcstore.ma/produit/razer-cobra-pro-pcstorema/"
+     "url": "https://pcstore.ma/produit/razer-cobra-pro-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1399,
-     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-pro-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-pro-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1399,
-     "url": "https://techspace.ma/products/razer-cobra-pro-blanc"
+     "url": "https://techspace.ma/products/razer-cobra-pro-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1399,
-     "url": "https://agagaming.ma/products/razer-cobra-pro"
+     "url": "https://agagaming.ma/products/razer-cobra-pro",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1399,
-     "url": "https://www.asus-store.ma/products/razer-cobra-pro-blanc"
+     "url": "https://www.asus-store.ma/products/razer-cobra-pro-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1399,
-     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-cobra-pro-rz01-04660100-r3g18886419334125.html"
+     "url": "https://www.bestmark.ma/souris-sans-fil-bluetooth-gaming-razer-cobra-pro-rz01-04660100-r3g18886419334125.html",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Inbit",
      "domain": "inbit.ma",
      "price": 1399,
-     "url": "https://inbit.ma/product/razer-cobra-pro-souris-sans-fil-gamer-30000-dpi/"
+     "url": "https://inbit.ma/product/razer-cobra-pro-souris-sans-fil-gamer-30000-dpi/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1399,
-     "url": "https://pcportable.ma/product/razer-cobra-pro-blanc-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-cobra-pro-blanc-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SmartMarket",
      "domain": "smartmarket.ma",
      "price": 1699,
-     "url": "https://smartmarket.ma/p/razer-cobra-pro-blanc/"
+     "url": "https://smartmarket.ma/p/razer-cobra-pro-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1749,
-     "url": "https://progear.ma/produit/razer-cobra-pro-souris-gaming-sans-fil-rgb-chroma/"
+     "url": "https://progear.ma/produit/razer-cobra-pro-souris-gaming-sans-fil-rgb-chroma/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 10,
@@ -3855,31 +4105,36 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/razer-orochi-v2-wireless-noir"
+     "url": "https://techspace.ma/products/razer-orochi-v2-wireless-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-orochi-v2-noir-2026"
+     "url": "https://www.asus-store.ma/products/razer-orochi-v2-noir-2026",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 499,
-     "url": "https://pcstore.ma/produit/razer-orochi-v2-noir/"
+     "url": "https://pcstore.ma/produit/razer-orochi-v2-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 799,
-     "url": "https://setupgame.ma/produit/razer-sans-fil-orochi-v2-blanc/"
+     "url": "https://setupgame.ma/produit/razer-sans-fil-orochi-v2-blanc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 799,
-     "url": "https://progear.ma/produit/razer-souris-sans-fil-orochi-v2-noir/"
+     "url": "https://progear.ma/produit/razer-souris-sans-fil-orochi-v2-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 5,
@@ -3928,37 +4183,45 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1099,
-     "url": "https://setupgame.ma/produit/souris-razer-naga-v2-hyperspeed-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-naga-v2-hyperspeed-maroc/",
+     "oos": true,
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1099,
-     "url": "https://techspace.ma/products/razer-naga-v2-hyperspeed"
+     "url": "https://techspace.ma/products/razer-naga-v2-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Africa Gaming",
      "domain": "africagaming.ma",
      "price": 1099,
-     "url": "https://africagaming.ma/razer-naga-v2-hyperspeed-maroc/"
+     "url": "https://africagaming.ma/razer-naga-v2-hyperspeed-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1099,
-     "url": "https://www.asus-store.ma/products/razer-naga-v2-hyperspeed"
+     "url": "https://www.asus-store.ma/products/razer-naga-v2-hyperspeed",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 1099,
-     "url": "https://pcportable.ma/product/razer-naga-v2-hyperspeed-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-naga-v2-hyperspeed-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1099,
-     "url": "https://pcstore.ma/produit/razer-naga-v2-hyperspeed/"
+     "url": "https://pcstore.ma/produit/razer-naga-v2-hyperspeed/",
+     "oos": true,
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 6,
@@ -4006,19 +4269,22 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 899,
-     "url": "https://techspace.ma/products/msi-clutch-gm51-lightweight"
+     "url": "https://techspace.ma/products/msi-clutch-gm51-lightweight",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 949,
-     "url": "https://www.asus-store.ma/products/msi-clutch-gm51-lightweight"
+     "url": "https://www.asus-store.ma/products/msi-clutch-gm51-lightweight",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SmartMarket",
      "domain": "smartmarket.ma",
      "price": 949,
-     "url": "https://smartmarket.ma/p/msi-clutch-gm51-lightweight/"
+     "url": "https://smartmarket.ma/p/msi-clutch-gm51-lightweight/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 3,
@@ -4068,37 +4334,43 @@
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 319,
-     "url": "https://idergame.ma/produit/attack-shark-x11-avec-station-de-charge-souris-de-jeu-sans-fil/"
+     "url": "https://idergame.ma/produit/attack-shark-x11-avec-station-de-charge-souris-de-jeu-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 319,
-     "url": "https://pcstore.ma/produit/attack-shark-x11-noir/"
+     "url": "https://pcstore.ma/produit/attack-shark-x11-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 329,
-     "url": "https://gaminglab.ma/produit/attack-shark-x11-wired-2-4g-bt-connections-white/"
+     "url": "https://gaminglab.ma/produit/attack-shark-x11-wired-2-4g-bt-connections-white/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 349,
-     "url": "https://techspace.ma/products/attack-shark-x11-rouge"
+     "url": "https://techspace.ma/products/attack-shark-x11-rouge",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 349,
-     "url": "https://agagaming.ma/products/attack-shark-x11-white"
+     "url": "https://agagaming.ma/products/attack-shark-x11-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 349,
-     "url": "https://www.asus-store.ma/products/attack-shark-x11-red"
+     "url": "https://www.asus-store.ma/products/attack-shark-x11-red",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 6,
@@ -4147,31 +4419,36 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 399,
-     "url": "https://techspace.ma/products/attack-shark-x3-rouge"
+     "url": "https://techspace.ma/products/attack-shark-x3-rouge",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 399,
-     "url": "https://www.asus-store.ma/products/attack-shark-x3-red"
+     "url": "https://www.asus-store.ma/products/attack-shark-x3-red",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 449,
-     "url": "https://agagaming.ma/products/attack-shark-x3-lavender"
+     "url": "https://agagaming.ma/products/attack-shark-x3-lavender",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 449,
-     "url": "https://idergame.ma/produit/attack-shark-x3-paw3395-ultra-legere-souris-gaming-sans-fil/"
+     "url": "https://idergame.ma/produit/attack-shark-x3-paw3395-ultra-legere-souris-gaming-sans-fil/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 449,
-     "url": "https://pcstore.ma/produit/attack-shark-x3-violet/"
+     "url": "https://pcstore.ma/produit/attack-shark-x3-violet/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 5,
@@ -4220,19 +4497,22 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/attack-shark-x6-blanc"
+     "url": "https://techspace.ma/products/attack-shark-x6-blanc",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/attack-shark-x6-red"
+     "url": "https://agagaming.ma/products/attack-shark-x6-red",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/attack-shark-x6-white"
+     "url": "https://www.asus-store.ma/products/attack-shark-x6-white",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 3,
@@ -4280,31 +4560,36 @@
      "shop": "GamingLab",
      "domain": "gaminglab.ma",
      "price": 749,
-     "url": "https://gaminglab.ma/produit/attack-shark-r5-ultra-paw3950max-wired-2-4g-bt-tri-mode-connection-black/"
+     "url": "https://gaminglab.ma/produit/attack-shark-r5-ultra-paw3950max-wired-2-4g-bt-tri-mode-connection-black/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 749,
-     "url": "https://pcstore.ma/produit/attack-shark-r5-ultra-noir/"
+     "url": "https://pcstore.ma/produit/attack-shark-r5-ultra-noir/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/attack-shark-r5-ultra-red"
+     "url": "https://agagaming.ma/products/attack-shark-r5-ultra-red",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/attack-shark-r5-ultra-red"
+     "url": "https://www.asus-store.ma/products/attack-shark-r5-ultra-red",
+     "checked": "2026-12-16"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 799,
-     "url": "https://idergame.ma/produit/attack-shark-r5-ultra-en-fibre-de-carbone-8k-paw3950max-souris-de-jeu-sans-fil/"
+     "url": "https://idergame.ma/produit/attack-shark-r5-ultra-en-fibre-de-carbone-8k-paw3950max-souris-de-jeu-sans-fil/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 5,
@@ -4352,13 +4637,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 799,
-     "url": "https://techspace.ma/products/attack-shark-r3-white"
+     "url": "https://techspace.ma/products/attack-shark-r3-white",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/attack-shark-r3-purple-blue"
+     "url": "https://www.asus-store.ma/products/attack-shark-r3-purple-blue",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 2,
@@ -4406,37 +4693,43 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 649,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-noir"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 649,
-     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-noir"
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 819,
-     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-haste-2-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-haste-2-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 819,
-     "url": "https://agagaming.ma/products/hyperx-pulsefire-haste-2-noir"
+     "url": "https://agagaming.ma/products/hyperx-pulsefire-haste-2-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 819,
-     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-pcstorema/"
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Bestmark",
      "domain": "bestmark.ma",
      "price": 1199,
-     "url": "https://www.bestmark.ma/hyperx-pulsefire-haste-2-6n0b0aa.html"
+     "url": "https://www.bestmark.ma/hyperx-pulsefire-haste-2-6n0b0aa.html",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 6,
@@ -4485,25 +4778,29 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1099,
-     "url": "https://setupgame.ma/produit/hyperx-pulsefire-haste-2-wireless-maroc/"
+     "url": "https://setupgame.ma/produit/hyperx-pulsefire-haste-2-wireless-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1099,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-wireless-black"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-haste-2-wireless-black",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1099,
-     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-wireless-noir"
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-haste-2-wireless-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 1099,
-     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-wireless-pcstorema/"
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-haste-2-wireless-pcstorema/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 4,
@@ -4551,7 +4848,8 @@
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 490,
-     "url": "https://progear.ma/produit/hyperx-pulsefire-surge-rgb/"
+     "url": "https://progear.ma/produit/hyperx-pulsefire-surge-rgb/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -4605,37 +4903,43 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 259,
-     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-core-maroc/"
+     "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-core-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 259,
-     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-core-noir"
+     "url": "https://www.asus-store.ma/products/hyperx-pulsefire-core-noir",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 259,
-     "url": "https://pcstore.ma/produit/hyperx-pulsefire-core-noir-pcstorema/"
+     "url": "https://pcstore.ma/produit/hyperx-pulsefire-core-noir-pcstorema/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 349,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-core-rgb"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-core-rgb",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 349,
-     "url": "https://agagaming.ma/products/hyperx-pulsefire-core-rgb"
+     "url": "https://agagaming.ma/products/hyperx-pulsefire-core-rgb",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 350,
-     "url": "https://progear.ma/produit/hyperx-pulsefire-core/"
+     "url": "https://progear.ma/produit/hyperx-pulsefire-core/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "MaxPC",
@@ -4647,7 +4951,8 @@
      "shop": "SmartMarket",
      "domain": "smartmarket.ma",
      "price": 399,
-     "url": "https://smartmarket.ma/p/hyperx-pulsefire-core-noir/"
+     "url": "https://smartmarket.ma/p/hyperx-pulsefire-core-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 8,
@@ -4695,19 +5000,22 @@
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 389,
-     "url": "https://osaka.ma/product/corsair-harpoon-rgb-pro/"
+     "url": "https://osaka.ma/product/corsair-harpoon-rgb-pro/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 389,
-     "url": "https://pcportable.ma/product/corsair-gaming-harpoon-rgb-pro/"
+     "url": "https://pcportable.ma/product/corsair-gaming-harpoon-rgb-pro/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 699,
-     "url": "https://progear.ma/produit/corsair-harpoon-rgb-pro-souris-gaming-12-000-dpi-rgb/"
+     "url": "https://progear.ma/produit/corsair-harpoon-rgb-pro-souris-gaming-12-000-dpi-rgb/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 3,
@@ -4755,13 +5063,15 @@
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 649,
-     "url": "https://pcportable.ma/product/corsair-katar-pro-wireless/"
+     "url": "https://pcportable.ma/product/corsair-katar-pro-wireless/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 849,
-     "url": "https://progear.ma/produit/corsair-katar-pro-wireless-noir/"
+     "url": "https://progear.ma/produit/corsair-katar-pro-wireless-noir/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 2,
@@ -4812,37 +5122,43 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 899,
-     "url": "https://setupgame.ma/produit/souris-razer-basilisk-v3-35k-maroc/"
+     "url": "https://setupgame.ma/produit/souris-razer-basilisk-v3-35k-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 899,
-     "url": "https://techspace.ma/products/razer-basilisk-v3-35k"
+     "url": "https://techspace.ma/products/razer-basilisk-v3-35k",
+     "checked": "2026-12-16"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 899,
-     "url": "https://agagaming.ma/products/razer-basilisk-v3-35k"
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-35k",
+     "checked": "2026-12-16"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 899,
-     "url": "https://www.asus-store.ma/products/razer-basilisk-v3-35k"
+     "url": "https://www.asus-store.ma/products/razer-basilisk-v3-35k",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCPortable",
      "domain": "pcportable.ma",
      "price": 899,
-     "url": "https://pcportable.ma/product/razer-basilisk-v3-35k-souris-gaming/"
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-35k-souris-gaming/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 899,
-     "url": "https://pcstore.ma/produit/razer-basilisk-v3-35k/"
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-35k/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 6
@@ -4891,13 +5207,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1849,
-     "url": "https://setupgame.ma/produit/steelseries-aerox-5-wireless-maroc/"
+     "url": "https://setupgame.ma/produit/steelseries-aerox-5-wireless-maroc/",
+     "checked": "2026-12-16"
     },
     {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 1849,
-     "url": "https://progear.ma/produit/steelseries-aerox-5-wireless-rgb/"
+     "url": "https://progear.ma/produit/steelseries-aerox-5-wireless-rgb/",
+     "checked": "2026-12-16"
     }
    ],
    "stores_in_stock": 2

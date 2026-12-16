@@ -1,348 +1,115 @@
 {
- "date": "2026-12-15",
- "changes": [
+ "date": "2026-12-16",
+ "applied": [],
+ "out_of_stock": [
   {
-   "product": "g413",
-   "name": "Logitech G413 SE",
-   "shop": "SetupGame",
-   "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g413-se-noir-maroc/",
-   "site_price": 449,
-   "what": "out of stock"
+   "product": "dae",
+   "name": "Razer DeathAdder Essential",
+   "shop": "Espace Gamers"
   },
   {
    "product": "nagav2",
    "name": "Razer Naga V2 HyperSpeed",
-   "shop": "SetupGame",
-   "url": "https://setupgame.ma/produit/souris-razer-naga-v2-hyperspeed-maroc/",
-   "site_price": 1099,
-   "what": "out of stock"
+   "shop": "SetupGame"
+  },
+  {
+   "product": "nagav2",
+   "name": "Razer Naga V2 HyperSpeed",
+   "shop": "PCStore"
   }
  ],
+ "back_in_stock": [],
+ "not_applied": [],
  "unreadable": [
   {
-   "product": "gm100",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm100",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm100",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g102",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g102",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dae",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dae",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "viper",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "viper",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "viper",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3",
-   "shop": "PCStore",
-   "why": "TimeoutError"
-  },
-  {
-   "product": "dav3",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl2",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav4p",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav4p",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav4p",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "hmini",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "hmini",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "kxl",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "kxl",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "studio",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "studio",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "studio",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "studio",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gig",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "mag245",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "mag245",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "mag245",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r1",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r1",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g305",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g305",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g502h",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g502h",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g502h",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl1",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "NextLevel PC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm300",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm300",
+   "product": "basx",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
   {
    "product": "cobra",
-   "shop": "Techspace",
-   "why": "HTTPError"
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
-   "product": "cobra",
-   "shop": "Asus Store",
-   "why": "HTTPError"
+   "product": "dae",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
-   "product": "v3prose",
-   "shop": "Techspace",
-   "why": "HTTPError"
+   "product": "dav3",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
-   "product": "v3prose",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x2ss",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gk110",
+   "product": "dav3hs",
    "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "gk110",
+   "product": "dav3hs",
    "shop": "NextLevel PC",
    "why": "HTTPError"
   },
   {
-   "product": "gk110",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "kv3x",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "kv3x",
+   "product": "dav4p",
    "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "g240",
-   "shop": "UltraPC",
-   "why": "HTTPError"
-  },
-  {
-   "product": "g240",
+   "product": "dav4p",
    "shop": "NextLevel PC",
    "why": "HTTPError"
   },
   {
-   "product": "g240",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "cloud3",
+   "product": "g102",
    "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "cloud3",
+   "product": "g102",
    "shop": "NextLevel PC",
    "why": "HTTPError"
   },
   {
-   "product": "g413",
+   "product": "g305",
    "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "g413",
+   "product": "g305",
    "shop": "NextLevel PC",
    "why": "HTTPError"
   },
   {
-   "product": "g413",
-   "shop": "Techspace",
+   "product": "g305",
+   "shop": "MaxPC",
+   "why": "no product data on page"
+  },
+  {
+   "product": "g502h",
+   "shop": "UltraPC",
    "why": "HTTPError"
+  },
+  {
+   "product": "g502h",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "g502h",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
    "product": "g502x",
-   "shop": "Techspace",
-   "why": "HTTPError"
+   "shop": "MaxPC",
+   "why": "no product data on page"
+  },
+  {
+   "product": "g502x",
+   "shop": "Myordi",
+   "why": "no product data on page"
   },
   {
    "product": "g502xls",
@@ -355,199 +122,24 @@
    "why": "no product data on page"
   },
   {
-   "product": "g502xplus",
-   "shop": "AgaGaming",
+   "product": "gm100",
+   "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "g502ls",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
+   "product": "gm100",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
-   "product": "g309",
-   "shop": "Techspace",
-   "why": "HTTPError"
+   "product": "gm300",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
-   "product": "g309",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gpro2",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gpro2",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gpro2",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav2x",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "dav2x",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "basx",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "basv3",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "basv3",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "basv3pro",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "orochi",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "orochi",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "nagav2",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "nagav2",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm51",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "gm51",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x11",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x3",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x3",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x3",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x6",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x6",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "x6",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r5ultra",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r5ultra",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r3",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "r3",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "pulsefire",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "pulsefire",
-   "shop": "Asus Store",
-   "why": "HTTPError"
-  },
-  {
-   "product": "pulsefire",
-   "shop": "AgaGaming",
-   "why": "HTTPError"
-  },
-  {
-   "product": "haste2wl",
-   "shop": "Techspace",
-   "why": "HTTPError"
-  },
-  {
-   "product": "haste2wl",
-   "shop": "Asus Store",
-   "why": "HTTPError"
+   "product": "hxcore",
+   "shop": "MaxPC",
+   "why": "no product data on page"
   },
   {
    "product": "hxsurge",
@@ -555,15 +147,36 @@
    "why": "no product data on page"
   },
   {
-   "product": "hxcore",
-   "shop": "Asus Store",
+   "product": "r1",
+   "shop": "UltraPC",
    "why": "HTTPError"
   },
   {
-   "product": "hxcore",
-   "shop": "Techspace",
+   "product": "sl2",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "sl2",
+   "shop": "NextLevel PC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "sl2dex",
+   "shop": "MaxPC",
+   "why": "no product data on page"
+  },
+  {
+   "product": "viper",
+   "shop": "UltraPC",
+   "why": "HTTPError"
+  },
+  {
+   "product": "viper",
+   "shop": "NextLevel PC",
    "why": "HTTPError"
   }
  ],
- "checked": 201
+ "checked": 346,
+ "read": 315
 }
