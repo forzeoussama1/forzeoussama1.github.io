@@ -1,8 +1,13 @@
-"""Daily price + stock CHECK for data/site.json (run by GitHub Actions).
+"""Daily price + stock UPDATE for data/site.json (run by GitHub Actions).
 
-It never changes the site by itself. It reads each stored shop link and writes
-data/price_report.json listing what looks different (price moved, out of stock,
-page unreadable). A person confirms those changes before they go live.
+It reads every stored shop link and updates the site data:
+- a price the page confirms is applied, unless it moved more than BIG_MOVE (then it is
+  only listed in the report, because a jump that big is usually a wrong reading);
+- an offer the page says is out of stock is marked "oos" and hidden by build.py,
+  and shown again as soon as a later check finds it back in stock;
+- each offer that was read gets "checked": today's date, shown on the mouse page.
+Pages that cannot be read (many shops block GitHub's servers) keep their last price and date.
+data/price_report.json lists everything that changed or could not be read.
 
 A reading only counts when the page's own product data agrees with itself
 (the main product price from meta/JSON-LD), so numbers from "related products"
@@ -23,7 +28,7 @@ REPORT = ROOT / "data" / "price_report.json"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 SKIP_DOMAINS = {"electrostore.ma"}            # prices in its pages are placeholders
-BIG_MOVE = 0.15                               # flag anything that moved more than 15 %
+BIG_MOVE = 0.40                               # a bigger move is reported, not applied
 
 
 def fetch(url):
@@ -87,11 +92,19 @@ def read_offer(page):
     return price, stock
 
 
+MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+          "septembre", "octobre", "novembre", "décembre"]
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
-    report = {"date": date.today().isoformat(), "changes": [], "unreadable": [], "checked": 0}
-    for key, p in d["products"].items():
-        for o in p.get("offers", [])[:4]:                 # the shops visitors actually see
+    today = date.today()
+    report = {"date": today.isoformat(), "applied": [], "out_of_stock": [], "back_in_stock": [],
+              "not_applied": [], "unreadable": [], "checked": 0, "read": 0}
+    keys = set(d.get("catalog", [])) | {t["product"] for t in d.get("tiers", [])}
+    for key in sorted(keys):
+        p = d["products"][key]
+        for o in p.get("offers", []):
             dom = o.get("domain") or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", o["url"])
             if dom in SKIP_DOMAINS:
                 continue
@@ -101,25 +114,46 @@ def main():
             except Exception as ex:
                 report["unreadable"].append({"product": key, "shop": o["shop"], "why": ex.__class__.__name__})
                 continue
-            item = {"product": key, "name": p["name"], "shop": o["shop"], "url": o["url"], "site_price": o["price"]}
-            if stock is False:
-                report["changes"].append({**item, "what": "out of stock"})
-            elif price and price != o["price"]:
-                move = (price - o["price"]) / o["price"]
-                report["changes"].append({**item, "what": "price", "shop_price": price,
-                                          "move_pct": round(move * 100, 1), "big": abs(move) > BIG_MOVE})
-            elif price is None and stock is None:
+            finally:
+                time.sleep(0.4)
+            if price is None and stock is None:
                 report["unreadable"].append({"product": key, "shop": o["shop"], "why": "no product data on page"})
-            time.sleep(0.4)
+                continue
+            report["read"] += 1
+            item = {"product": key, "name": p["name"], "shop": o["shop"]}
+            if stock is False:
+                if not o.get("oos"):
+                    report["out_of_stock"].append(item)
+                o["oos"] = True
+            else:
+                if o.pop("oos", None):
+                    report["back_in_stock"].append(item)
+                if price and price != o["price"]:
+                    move = (price - o["price"]) / o["price"]
+                    if abs(move) > BIG_MOVE:
+                        report["not_applied"].append({**item, "site_price": o["price"], "shop_price": price})
+                        continue
+                    report["applied"].append({**item, "from": o["price"], "to": price})
+                    o["price"] = price
+            o["checked"] = today.isoformat()
+        p["offers"].sort(key=lambda o: o["price"])
+    d["checked_label"] = f"{today.day} {MONTHS[today.month - 1]} {today.year}"
+    DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"checked {report['checked']} links: {len(report['changes'])} to confirm, {len(report['unreadable'])} unreadable")
-    for c in report["changes"]:
-        print("  CONFIRM:", c["name"], "@", c["shop"], c["what"], c.get("site_price"), "->", c.get("shop_price", ""))
+    print(f"checked {report['checked']} links, read {report['read']}: {len(report['applied'])} prices updated, "
+          f"{len(report['out_of_stock'])} out of stock, {len(report['back_in_stock'])} back, "
+          f"{len(report['not_applied'])} big moves left as they were, {len(report['unreadable'])} unreadable")
     summary = Path(__import__("os").environ.get("GITHUB_STEP_SUMMARY", "/dev/null"))
     with summary.open("a") as f:
-        f.write(f"### Price check {report['date']}\n\n{report['checked']} links checked. Nothing on the site was changed.\n\n")
-        for c in report["changes"]:
-            f.write(f"- **{c['name']}** at {c['shop']}: {c['what']} {c.get('site_price','')} → {c.get('shop_price','')}\n")
+        f.write(f"### Price update {report['date']}\n\n{report['read']} of {report['checked']} shop pages read.\n\n")
+        for c in report["applied"]:
+            f.write(f"- {c['name']} at {c['shop']}: {c['from']} → {c['to']} DH\n")
+        for c in report["out_of_stock"]:
+            f.write(f"- {c['name']} at {c['shop']}: out of stock, hidden\n")
+        for c in report["back_in_stock"]:
+            f.write(f"- {c['name']} at {c['shop']}: back in stock\n")
+        for c in report["not_applied"]:
+            f.write(f"- NOT applied, check by hand: {c['name']} at {c['shop']} {c['site_price']} → {c['shop_price']} DH\n")
 
 
 if __name__ == "__main__":
