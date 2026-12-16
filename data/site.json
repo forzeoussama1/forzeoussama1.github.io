@@ -4766,6 +4766,141 @@
    ],
    "stores_in_stock": 2,
    "img": "https://pcportable.ma/wp-content/uploads/2026/04/maxgaming-maroc-rabat-sale-Corsair-Katar-Pro-Wireless-1.webp"
+  },
+  "basv335k": {
+   "cat": "souris",
+   "extra": "",
+   "bat_h": 0,
+   "name": "Razer Basilisk V3 35K",
+   "brand": "Razer",
+   "brand_key": "Razer",
+   "wireless": false,
+   "dpi": "35000",
+   "weight": "101 g",
+   "sensor": "Razer Focus Pro 35K Gen-2",
+   "hz": "1000 Hz",
+   "ips": "750 IPS",
+   "buttons": "11",
+   "switches": "Optiques Razer",
+   "shape": "Ergonomique (droitier)",
+   "dims": "130 × 60 × 42,5 mm",
+   "conn": "USB (Speedflex)",
+   "rgb": "Ah (Chroma)",
+   "battery": "",
+   "level": 4,
+   "uses": [
+    "MMO",
+    "FPS"
+   ],
+   "for_": "MMO w FPS b lkhit",
+   "why": "Basilisk V3 b capteur jdid 35K: 11 bouton, molette smart w RGB.",
+   "pros": [
+    "Capteur 35K, a9wa mn Basilisk V3 l9dima",
+    "11 bouton + molette katdor b rasha"
+   ],
+   "cons": [
+    "B lkhit",
+    "T9ila chwiya: 101 g"
+   ],
+   "pick_if": [
+    "Bghiti bzaf dyal les boutons w capteur jdid",
+    "Kat7ebb RGB"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0823/4840/9153/files/razer-basilisk-v3-35k.jpg?width=600",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 899,
+     "url": "https://setupgame.ma/produit/souris-razer-basilisk-v3-35k-maroc/"
+    },
+    {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 899,
+     "url": "https://techspace.ma/products/razer-basilisk-v3-35k"
+    },
+    {
+     "shop": "AgaGaming",
+     "domain": "agagaming.ma",
+     "price": 899,
+     "url": "https://agagaming.ma/products/razer-basilisk-v3-35k"
+    },
+    {
+     "shop": "Asus Store",
+     "domain": "asus-store.ma",
+     "price": 899,
+     "url": "https://www.asus-store.ma/products/razer-basilisk-v3-35k"
+    },
+    {
+     "shop": "PCPortable",
+     "domain": "pcportable.ma",
+     "price": 899,
+     "url": "https://pcportable.ma/product/razer-basilisk-v3-35k-souris-gaming/"
+    },
+    {
+     "shop": "PCStore",
+     "domain": "pcstore.ma",
+     "price": 899,
+     "url": "https://pcstore.ma/produit/razer-basilisk-v3-35k/"
+    }
+   ],
+   "stores_in_stock": 6
+  },
+  "aerox5": {
+   "cat": "souris",
+   "extra": "",
+   "bat_h": 180,
+   "name": "SteelSeries Aerox 5 Wireless",
+   "brand": "SteelSeries",
+   "brand_key": "SteelSeries",
+   "wireless": true,
+   "dpi": "18000",
+   "weight": "74 g",
+   "sensor": "SteelSeries TrueMove Air",
+   "hz": "1000 Hz",
+   "ips": "400 IPS",
+   "buttons": "9",
+   "switches": "TTC Golden Micro IP54 (80 M clics)",
+   "shape": "Ergonomique (droitier)",
+   "dims": "128,8 × 68,2 × 42,1 mm",
+   "conn": "2.4G, Bluetooth w USB-C",
+   "rgb": "Ah (PrismSync)",
+   "battery": "Katcharji (~180 h)",
+   "level": 3.5,
+   "uses": [
+    "MMO"
+   ],
+   "for_": "Kolchi bla khit, b boutons ktar",
+   "why": "Khfifa l chkel dyalha (74 g) m3a 9 bouton, bla khit w batterie katdom.",
+   "pros": [
+    "74 g m3a 9 bouton",
+    "Batterie ~180 sa3a, Bluetooth"
+   ],
+   "cons": [
+    "Ghalya 3la capteur dyalha",
+    "Capteur 9dim chwiya"
+   ],
+   "pick_if": [
+    "Bghiti souris khfifa b bzaf dyal boutons",
+    "Bghiti SteelSeries bla khit"
+   ],
+   "img": "https://setupgame.ma/wp-content/uploads/2024/06/SteelSeries-Aerox-5-Wireless-RGB-Setup-Game.jpg",
+   "offers": [
+    {
+     "shop": "SetupGame",
+     "domain": "setupgame.ma",
+     "price": 1849,
+     "url": "https://setupgame.ma/produit/steelseries-aerox-5-wireless-maroc/"
+    },
+    {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 1849,
+     "url": "https://progear.ma/produit/steelseries-aerox-5-wireless-rgb/"
+    }
+   ],
+   "stores_in_stock": 2
   }
  },
  "tiers": [
@@ -4957,6 +5092,9 @@
   "hxsurge",
   "hxcore",
   "harpoon",
-  "katar"
- ]
+  "katar",
+  "basv335k",
+  "aerox5"
+ ],
+ "prices_from": "2026-12-06"
 }
