@@ -96,12 +96,22 @@ MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "ao�
           "septembre", "octobre", "novembre", "décembre"]
 
 
+MISS_LIMIT = 3   # a page that loads but shows no product this many days in a row: the shop dropped it
+
+
+def gone(o, key, p, report, why):
+    o["miss"] = o.get("miss", 0) + 1
+    if o["miss"] >= MISS_LIMIT and not o.get("oos"):
+        o["oos"] = True
+        report["out_of_stock"].append({"product": key, "name": p["name"], "shop": o["shop"], "why": why})
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     today = date.today()
     report = {"date": today.isoformat(), "applied": [], "out_of_stock": [], "back_in_stock": [],
               "not_applied": [], "unreadable": [], "checked": 0, "read": 0}
-    keys = set(d.get("catalog", [])) | {t["product"] for t in d.get("tiers", [])}
+    keys = [k for k, p in d["products"].items() if p.get("offers")]
     for key in sorted(keys):
         p = d["products"][key]
         for o in p.get("offers", []):
@@ -112,13 +122,18 @@ def main():
             try:
                 price, stock = read_offer(fetch(o["url"]))
             except Exception as ex:
-                report["unreadable"].append({"product": key, "shop": o["shop"], "why": ex.__class__.__name__})
+                code = getattr(ex, "code", None)
+                if code in (404, 410):
+                    gone(o, key, p, report, f"HTTP {code}")
+                report["unreadable"].append({"product": key, "shop": o["shop"], "why": ex.__class__.__name__ + (f" {code}" if code else "")})
                 continue
             finally:
                 time.sleep(0.4)
             if price is None and stock is None:
+                gone(o, key, p, report, "no product data on page")
                 report["unreadable"].append({"product": key, "shop": o["shop"], "why": "no product data on page"})
                 continue
+            o.pop("miss", None)
             report["read"] += 1
             item = {"product": key, "name": p["name"], "shop": o["shop"]}
             if stock is False:
@@ -137,6 +152,7 @@ def main():
                     o["price"] = price
             o["checked"] = today.isoformat()
         p["offers"].sort(key=lambda o: o["price"])
+    d["checked"] = today.isoformat()
     d["checked_label"] = f"{today.day} {MONTHS[today.month - 1]} {today.year}"
     DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
