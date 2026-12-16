@@ -10,6 +10,7 @@ Layout: a price-comparison site. Search header, budget tiles, filter sidebar, pr
 import hashlib
 import html
 import json
+import re
 import urllib.parse
 from pathlib import Path
 
@@ -62,7 +63,7 @@ def img_src(k):
     for x in ("webp", "png", "jpg"):
         if (ROOT / "assets" / "img" / f"{k}.{x}").exists():
             return f"assets/img/{k}.{x}"
-    return p["img"]
+    return p.get("img") or "assets/noimg.svg"
 
 
 def img(k, root="", eager=False, size=400):
@@ -131,6 +132,23 @@ I = {
 }
 
 CSS = r"""
+.c-setup .bbud{margin-top:14px}.stog{display:inline-flex;margin:18px auto 0;border:2px solid #151515;border-radius:999px;background:#fff;padding:3px;gap:2px}
+.stog button{border:0;background:none;border-radius:999px;padding:8px 18px;font:600 15px Inter,sans-serif;color:#151515;cursor:pointer}.stog button.on{background:#151515;color:var(--y)}
+.sres{margin-top:14px}.setup{background:#fff;color:#2d2d2d;border:2px solid #151515;border-radius:10px;box-shadow:0 6px 0 #151515;padding:16px;text-align:left}
+.sgrid{display:grid;gap:8px}.sitem{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;text-decoration:none;color:inherit;padding:6px;border-radius:8px}.sitem:hover{background:#f6f6f6}
+.sitem img{width:72px;height:72px;object-fit:contain;mix-blend-mode:multiply}.sitem small{display:block;color:#6b6b6b;font-size:12px}.sitem b{display:block;font-weight:600;font-size:15px;line-height:1.25}
+.sitem .rt{margin:3px 0}.sitem .sp{font-weight:600;color:var(--price,#e8590c);font-size:15px}.sitem .sp em{font-style:normal;color:#6b6b6b;font-weight:400;font-size:13px}
+.stot{margin:12px 6px 0;padding-top:12px;border-top:1px solid #e6e6e6;font-size:15px}.stot b{font:900 22px/1 "Brand",sans-serif;color:#151515}.stot span{display:block;color:#6b6b6b;font-size:12.5px;margin-top:4px}
+.snone{background:#fff;border:2px solid #151515;border-radius:10px;padding:16px;color:#2d2d2d}
+
+.card .cup{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;font-weight:600;background:var(--y);color:#151515;border-radius:3px;padding:2px 8px}
+.card.up{border-style:dashed}
+.cats a.on{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--ink);align-self:stretch}
+.xcats{margin:44px 0 8px}.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.xcat{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:16px 18px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s}
+.xcat:hover{border-color:var(--ink)}.xcat>span{grid-row:span 2;width:46px;height:46px;border-radius:10px;background:var(--y);color:#151515;display:grid;place-items:center}.xcat>span svg{font-size:26px;stroke-width:1.7}
+.xcat b{font-weight:600}.xcat small{color:var(--muted);font-size:13px}
+
 @font-face{font-family:"Inter";src:url(fonts/Inter-Regular.woff) format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/Inter-Medium.woff) format("woff");font-weight:500;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/Inter-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
@@ -225,7 +243,7 @@ button,input,select{font:inherit;color:inherit}
 .pick .pp{margin-top:12px;font-size:14.5px}
 .pick .pp b{font-size:clamp(24px,2vw,30px);color:#f26b00;margin:0 4px}
 .pick .btn{margin-top:14px}
-@media (max-width:1599px){.bstk{display:none}}@media (min-width:1100px) and (max-width:1399px){.banner .lead i{display:none}.banner .lead{gap:6px}}@media (max-width:600px){.banner .lead{gap:6px;font-size:13px}.banner .lead i{display:none}.banner .lead span{padding:5px 11px}.bstats li{font-size:11px;padding:8px 4px}.banner h1{-webkit-text-stroke:5px #151515;text-shadow:0 3px 0 #151515;letter-spacing:.02em!important}.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
+@media (max-width:1599px){.bstk{display:none}}@media (min-width:1100px) and (max-width:1399px){.banner .lead i{display:none}.banner .lead{gap:6px}.banner .lead span{font-size:13px;padding:5px 10px}}@media (max-width:600px){.banner .lead{gap:6px;font-size:13px}.banner .lead i{display:none}.banner .lead span{padding:5px 11px}.bstats li{font-size:11px;padding:8px 4px}.banner h1{-webkit-text-stroke:5px #151515;text-shadow:0 3px 0 #151515;letter-spacing:.02em!important}.pick{grid-template-columns:100px 1fr;gap:14px;padding:14px}.pick .why{display:none}.pick .btn{width:100%;white-space:normal;text-align:center;padding:8px 12px}.hb{padding:0 13px;font-size:14.5px;min-height:40px}}
 
 /* rows of cards */
 .row{margin-top:40px}
@@ -510,16 +528,26 @@ $$('a[data-shop]').forEach(function(a){a.addEventListener('click',function(){bea
 d.addEventListener('visibilitychange',function(){if(d.visibilityState==='visible'&&away&&fbar&&!ls('sm_fbar')){ls('sm_fbar','1');fbar.hidden=false;requestAnimationFrame(function(){fbar.classList.add('on')})}});
 if(fbar){$('.x',fbar).addEventListener('click',function(){fbar.classList.remove('on')})}
 
-// ---- budget list: every mouse within the chosen budget ----
+// ---- budget list: everything within the chosen budget; a short last row is filled with the next ones up ----
 var bl=$('.blist');
-if(bl){var bg=$('.bgrid',bl),bcs=$$('.card',bg),bF={},hbon=$('.hb.on'),bB=hbon?+hbon.dataset.b:1e9,bsel=$('.blsort',bl);
- function blU(){var n=0;bcs.forEach(function(c){var D=c.dataset,ok=+D.price<=bB,f=(!bF.wl||D.wire==='wl')&&(!bF.fps||D.uses.indexOf('fps')>-1)&&(!bF.light||(+D.w>0&&+D.w<70))&&(!bF.mmo||D.uses.indexOf('mmo')>-1);c.classList.toggle('bo',!ok);c.classList.toggle('fo',!f);if(ok&&f)n++});
-  $('.blc',bl).textContent='('+n+' souris)';$('.blnone',bl).hidden=n>0;var s=bsel.value;
-  bcs.slice().sort(function(a,b){var A=a.dataset,B=b.dataset;return s==='pa'?A.price-B.price:s==='pd'?B.price-A.price:(B.lv-A.lv)||(B.price-A.price)}).forEach(function(c){bg.appendChild(c)})}
- window.blSet=function(b){bB=+b;$('.blb',bl).textContent=(+b).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' DH';blU()};
+function cols(g){var t=getComputedStyle(g).gridTemplateColumns;return t&&t!=='none'?t.split(' ').length:1}
+function dhs(n){return (+n).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' DH'}
+if(bl){var bg=$('.bgrid',bl),bcs=$$('.card',bg),bF={},hbon=$('.hb.on'),bB=hbon?+hbon.dataset.b:1e9,bsel=$('.blsort',bl),noun=bl.dataset.noun||'';
+ function fok(D){var tg=' '+D.tags+' ';return Object.keys(bF).every(function(k){return !bF[k]||tg.indexOf(' '+k+' ')>-1})}
+ function blU(){var n=0,s=bsel.value,ok=[],up=[];
+  bcs.forEach(function(c){var D=c.dataset,f=fok(D),inb=+D.price<=bB;c.classList.remove('up');$('.cup',c).hidden=true;if(f&&inb){ok.push(c)}else if(f){up.push(c)}c.classList.add('bo')});
+  ok.sort(function(a,b){var A=a.dataset,B=b.dataset;return s==='pa'?A.price-B.price:s==='pd'?B.price-A.price:(B.lv-A.lv)||(B.price-A.price)});
+  up.sort(function(a,b){return a.dataset.price-b.dataset.price});
+  n=ok.length;var k=cols(bg),fill=n===0?0:(k-n%k)%k;if(n>0&&n<k)fill=k-n;
+  var add=up.slice(0,fill);add.forEach(function(c){c.classList.add('up');var x=$('.cup',c);x.textContent='Zid '+dhs(c.dataset.price-bB);x.hidden=false});
+  ok.concat(add).forEach(function(c){c.classList.remove('bo');bg.appendChild(c)});
+  up.slice(fill).concat(bcs.filter(function(c){return ok.indexOf(c)<0&&up.indexOf(c)<0})).forEach(function(c){bg.appendChild(c)});
+  $('.blc',bl).textContent='('+n+' '+noun+')';$('.blnone',bl).hidden=n>0}
+ window.blSet=function(b){bB=+b;$('.blb',bl).textContent=dhs(b);blU()};
  $$('.chip',bl).forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on?'true':'false');bF[c.dataset.f]=on;blU()})});
  bsel.addEventListener('change',blU);
  $$('.blreset',bl).forEach(function(b){b.addEventListener('click',function(){bF={};$$('.chip',bl).forEach(function(c){c.setAttribute('aria-pressed','false')});blU()})});
+ var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(blU,150)});
  blU()}
 
 // ---- search: filter the rows of cards ----
@@ -527,45 +555,44 @@ var rows=$$('[data-row]'),nores=$('.nores');
 if(rows.length){
  var search=$('.search input');
  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+ var WORDS={wl:'bla khit sans fil wireless',wired:'b lkhit filaire',fps:'fps',mmo:'mmo',light:'khfif leger',meca:'mecanique',compact:'tkl 60% 75% compact sghir',rt:'rapid trigger magnetique',s71:'7.1 surround',console:'ps5 console telephone',xl:'xl xxl kbir',hard:'rigide',cloth:'tissu',rgb:'rgb',hz240:'240hz 240 hz',qhd:'2k 1440p qhd',big:'27',curve:'incurve curved'};
+ function txt(D){return D.name+' '+D.brand+' '+(D.tags||'').split(' ').map(function(t){return WORDS[t]||t}).join(' ')}
  function apply(){var term=norm(search.value.trim()),any=false;document.body.classList.toggle('srch',!!term);
-  rows.forEach(function(r){var n=0;$$('.card',r).forEach(function(c){var D=c.dataset,ok=!term||norm(D.name+' '+D.brand+' '+(D.wire==='wl'?'bla khit sans fil wireless':'b lkhit filaire')+' '+D.uses).indexOf(term)>-1;c.hidden=!ok;if(ok)n++});r.hidden=n===0;if(n)any=true});
+  rows.forEach(function(r){var n=0;$$('.card',r).forEach(function(c){var ok=!term||norm(txt(c.dataset)).indexOf(term)>-1;c.hidden=!ok;if(ok)n++});r.hidden=n===0;if(n)any=true});
   if(nores)nores.hidden=any}
  search.addEventListener('input',apply);
  $('.search').addEventListener('submit',function(ev){ev.preventDefault();apply();var f=rows.filter(function(r){return !r.hidden})[0]||nores;f.scrollIntoView()});
  $$('.freset').forEach(function(b){b.addEventListener('click',function(){search.value='';apply()})});
  if(q.get('q')){search.value=q.get('q');apply();var f0=rows.filter(function(r){return !r.hidden})[0];if(f0)f0.scrollIntoView()}
- var qb=q.get('b'),bt=qb&&$('.bt[data-b="'+qb+'"]');if(bt){bt.classList.add('on')}
 }
 
 // ---- compare ----
-var dataEl=d.getElementById('cmpdata'),data=dataEl?JSON.parse(dataEl.textContent):{},sel=[],bar=$('.cmpbar'),dlg=$('dialog');
+var dataEl=d.getElementById('cmpdata'),data=dataEl?JSON.parse(dataEl.textContent):{},sel=[],bar=$('.cmpbar'),dlg=$('dialog'),N1=bar?bar.dataset.n1:'';
 function stars(v){return '<span class="note">Niveau '+String(v).replace('.',',')+'/5</span>'}
 function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  function cell(win,txt){return '<td class="'+(win?'win':'')+'">'+(win?'<span class="okdot">✓</span>':'')+txt+'</td>'}
  function r(label,hint,fa,fb,wa,wb){return '<tr><th>'+label+(hint?'<small>'+hint+'</small>':'')+'</th>'+cell(wa,fa)+cell(wb,fb)+'</tr>'}
  var cheap=A.pnum<B.pnum?A:(B.pnum<A.pnum?B:null),diff=Math.abs(A.pnum-B.pnum);
- var light=(A.wnum&&B.wnum&&Math.abs(A.wnum-B.wnum)>=10)?(A.wnum<B.wnum?A:B):null;
- var batw=(A.bh&&B.bh&&Math.max(A.bh,B.bh)>=1.3*Math.min(A.bh,B.bh))?(A.bh>B.bh?A:B):null;
- var better=A.lv>B.lv?A:(B.lv>A.lv?B:null),dpiOk=A.dnum>=8000&&B.dnum>=8000,verdict;
- if(better&&cheap&&better!==cheap){verdict='<b>'+better.name+'</b> a7san (niveau '+String(better.lv).replace('.',',')+'/5). <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>.<br>3andek l budget: khoud <b>'+better.name+'</b>. Bghiti tw9er flous: khoud <b>'+cheap.name+'</b>.'}
- else if(better){verdict='<b>'+better.name+'</b> a7san'+(cheap===better?' w ar5es b <b>'+diff+' DH</b>. Khoudha bla tfkir.':', w b nafs taman.')}
- else if(cheap){verdict='Jouj f nafs niveau. <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>, khtar 3la 7sab chno katl3ab.'}
- else{verdict='Jouj f nafs niveau w nafs taman: khtar 3la 7sab chno katl3ab.'}
+ var better=A.lv>B.lv?A:(B.lv>A.lv?B:null),verdict;
+ if(better&&cheap&&better!==cheap){verdict='<b>'+better.name+'</b> a7san (niveau '+String(better.lv).replace('.',',')+'/5). <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>.<br>3andek l budget: khoud <b>'+better.name+'</b>. Bghiti t9tased: khoud <b>'+cheap.name+'</b>.'}
+ else if(better){verdict='<b>'+better.name+'</b> a7san'+(cheap===better?' w ar5es b <b>'+diff+' DH</b>. Khoudo bla tfkir.':', w b nafs taman.')}
+ else if(cheap){verdict='Jouj f nafs niveau. <b>'+cheap.name+'</b> ar5es b <b>'+diff+' DH</b>.'}
+ else{verdict='Jouj f nafs niveau w nafs taman: khtar 3la 7sab chno bghiti.'}
+ var spec='';(A.rows||[]).forEach(function(ra,i){var rb=(B.rows||[])[i]||['','—',0,''],wa=false,wb=false;
+  if(ra[3]&&ra[2]&&rb[2]&&ra[2]!==rb[2]){var hiA=ra[2]>rb[2];wa=ra[3]==='hi'?hiA:!hiA;wb=!wa}
+  spec+=r(ra[0],'',ra[1]||'—',rb[1]||'—',wa,wb)});
  $('.dlg-b',dlg).innerHTML='<div class="cvh">'+L.map(function(p){return '<div><img src="'+p.img+'" alt=""><b>'+p.name+'</b><span class="pr">'+p.price+'</span><small>'+p.shop+', '+p.tier+'</small><a class="btn" href="'+p.url+'">Chouf les prix</a></div>'}).join('')+'</div>'
  +'<p class="cvv">'+verdict+'</p>'
  +'<h4 class="cvt">Chkoun nchri?</h4><div class="cvp">'+L.map(function(p){return '<div><p>Khoud <b>'+p.name+'</b> ila:</p><ul>'+p.pick.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>'
  +'<h4 class="cvt">L far9 b sor3a</h4><table class="tbl"><tbody>'
- +r('Niveau','Ch7al mzyana f kolchi',stars(A.lv),stars(B.lv),better===A,better===B)
+ +r('Niveau','Ch7al mzyan f kolchi',stars(A.lv),stars(B.lv),better===A,better===B)
  +r('Prix','',A.price,B.price,cheap===A,cheap===B)
- +r('Wazn',light?'Khfif = ahsan f FPS':'Far9 sghir, ma kaybanch',A.weight||'—',B.weight||'—',light===A,light===B)
- +r('Khit','',A.wireless?'Bla khit':'B lkhit',B.wireless?'Bla khit':'B lkhit',false,false)
- +r('Batterie','',A.bat||'—',B.bat||'—',batw===A,batw===B)
+ +spec
  +r('Marque','',A.brand||'—',B.brand||'—',false,false)
- +r('Capteur',dpiOk?'Jouj mzyanin, l far9 ma kaybanch f l3ab':'',A.dpi+' DPI',B.dpi+' DPI',!dpiOk&&A.dnum>B.dnum,!dpiOk&&B.dnum>A.dnum)
  +r('Machi mzyan','',A.cons.join('<br>'),B.cons.join('<br>'),false,false)
  +'</tbody></table>';
  dlg.showModal()}
-function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar souris akhra':'2 souris m5tarin';$('.go',bar).disabled=sel.length<2}
+function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar '+N1+' akhor':'2 m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
  function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
  $$('.cmp input').forEach(function(c){c.addEventListener('change',function(){var k=c.value;
@@ -578,19 +605,26 @@ if(bar&&dlg){
  if(m&&data[m[1]]&&data[m[2]]){sel=[m[1],m[2]];sel.forEach(function(k){mark(k,true)});updBar();openCmp()}
 }
 
-// ---- quiz ----
+// ---- quiz: budget, then the category's own questions ----
 var qz=$('.quiz');
 if(qz){var ans={},steps=$$('.qstep',qz),res=$('.qout',qz),again=$('.qagain',qz);qz.hidden=false;
  $$('.qopts button',qz).forEach(function(b){b.addEventListener('click',function(){var st=b.closest('.qstep');ans[st.dataset.q]=b.dataset.v;st.hidden=true;var nx=st.nextElementSibling;
   if(nx&&nx.classList.contains('qstep')){nx.hidden=false}else{show()}})});
  function show(){var L=Object.keys(data).map(function(k){return data[k]}).filter(function(x){return x.pnum<=+ans.b});
-  var w=L.filter(function(x){return ans.w==='any'||(ans.w==='wl'?x.wireless:!x.wireless)});if(!w.length)w=L;
-  var g=w.filter(function(x){return ans.g==='all'||x.uses.indexOf(ans.g)>-1});if(!g.length)g=w;
-  g.sort(function(a,b){return b.pnum-a.pnum});var p=g[0];
-  res.innerHTML=p?'<div class="qres"><img src="'+p.img+'" alt=""><div><small>Hadi li tnasbek</small><b>'+p.name+'</b>men '+p.price+', '+p.tier+'<br><a class="btn sm" href="'+p.url+'">Chouf les prix</a></div></div>':'<p>Ma l9inach souris b had l budget.</p>';
+  steps.slice(1).forEach(function(st){var v=ans[st.dataset.q];if(!v||v==='any')return;var f=L.filter(function(x){return x.tags.indexOf(v)>-1});if(f.length)L=f});
+  L.sort(function(a,b){return (b.lv-a.lv)||(b.pnum-a.pnum)});var p=L[0];
+  res.innerHTML=p?'<div class="qres"><img src="'+p.img+'" alt=""><div><small>Hada li ynasbek</small><b>'+p.name+'</b>men '+p.price+', '+p.tier+'<br><a class="btn sm" href="'+p.url+'">Chouf les prix</a></div></div>':'<p>Ma l9ina walo b had l budget.</p>';
   res.hidden=false;again.hidden=false}
  again.addEventListener('click',function(){ans={};steps.forEach(function(s,i){s.hidden=i>0});res.hidden=true;again.hidden=true})}
 
+
+// ---- setup kamel: budget + with/without screen ----
+var sres=$('.sres');
+if(sres){var sB=2000,sS='0',sbs=$$('.c-setup .hb'),sts=$$('.stog button');
+ function sU(){var any=false;$$('.setup',sres).forEach(function(x){var on=x.dataset.b==String(sB)&&x.dataset.s===sS;x.hidden=!on;if(on)any=true});$('.snone',sres).hidden=any}
+ sbs.forEach(function(b){b.addEventListener('click',function(){sB=+b.dataset.b;sbs.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
+ sts.forEach(function(b){b.addEventListener('click',function(){sS=b.dataset.s;sts.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
+ var qs=q.get('b');if(qs){var hb2=sbs.filter(function(x){return x.dataset.b===qs})[0];if(hb2)hb2.click()}}
 // ---- vote ----
 var vb=$('.vote');
 if(vb&&API){var opts=$('.opts',vb),out=$('.vres',vb);
@@ -605,6 +639,20 @@ if(vb&&API){var opts=$('.opts',vb),out=$('.vres',vb);
   fetch(API+'/vote',{method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify({c:b.dataset.v,d:dev})}).then(function(r){return r.json()}).then(function(r){if(r.error&&!r.counts){err();return}mine=r.mine||b.dataset.v;ls('sm_vote',mine);draw(r)}).catch(err)})})}
 })();
 """
+
+
+# category banners: the faint outlines behind the yellow show that category's object
+def _outline(icon):
+    inner = re.sub(r"^<svg[^>]*>|</svg>$", "", I[icon])
+    svg = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 26 26' fill='none' stroke='%23151515' stroke-width='1.1' "
+           "stroke-opacity='.13' stroke-linecap='round' stroke-linejoin='round'>" + inner.replace('"', "'").replace("#", "%23") + "</svg>")
+    return 'url("data:image/svg+xml,' + svg.replace("<", "%3C").replace(">", "%3E") + '")'
+
+
+for _c, _ic in (("clavier", "clavier"), ("casque", "casque"), ("tapis", "tapis"), ("ecran", "ecran"), ("setup", "setup")):
+    _u = _outline(_ic)
+    CSS += (f".banner.c-{_c}{{background-image:{_u},{_u},{_u},radial-gradient(ellipse at 74% 50%,#fff07a 0,#ffd400 45%,#ffc400 100%);"
+            f"background-size:240px auto,170px auto,220px auto,auto}}\n")
 
 (ROOT / "assets" / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
 (ROOT / "assets" / "site.js").write_text(JS.strip() + "\n", encoding="utf-8")
@@ -649,20 +697,28 @@ def og_tags(title, desc, path=""):
 """
 
 
-def header(root="", active="souris"):
-    cur = ' aria-current="page"' if active == "souris" else ""
-    setup = (f'<a class="ci" href="{root}setup.html"><b>Top {N}</b><span>Setup kamel</span></a>' if SETUP_LIVE
-             else f'<span class="ci soon"><b>Top {N}</b><span>Setup kamel<small>9rib</small></span></span>')
-    soon = "".join(f'<span class="ci soon"><b>Top {N}</b><span>{e(c["name"].replace(" gaming", ""))}<small>9rib</small></span></span>' for c in d["coming"] if c["id"] != "setup")
+def header(root="", active="souris", link_active=False):
+    c0 = next((c for c in CATS if c["id"] == active), CATS[0])
+    tabs = ""
+    for c in CATS:
+        cur = ' aria-current="page"' if c["id"] == active and not link_active else ""
+        on = " on" if c["id"] == active else ""
+        tabs += f'<a class="ci{on}" href="{root}{c["page"] or ("./" if not root else "")}"{cur}><b>Top {len(c["tiers"])}</b><span>{e(c["title"])}</span></a>'
+    if SETUP_LIVE:
+        cur = ' aria-current="page"' if active == "setup" else ""
+        tabs += f'<a class="ci{" on" if active == "setup" else ""}" href="{root}setup.html"{cur}><b>L kol budget</b><span>Setup kamel</span></a>'
+    for x in coming:
+        tabs += f'<span class="ci soon"><b>Top 10</b><span>{e(x["name"].replace(" gaming", ""))}<small>9rib</small></span></span>'
+    home = root or "./"
     return f"""<header class="hdr"><div class="wrap">
-  <a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
-  <form class="search" action="{root or './'}" method="get" role="search">
-    <input type="search" name="q" placeholder="Chno bghiti? G305, Razer, bla khit..." aria-label="9elleb 3la souris" autocomplete="off">
+  <a class="logo" href="{home}">SETUP MOTAFAR</a>
+  <form class="search" action="{root}{c0['page']}" method="get" role="search">
+    <input type="search" name="q" placeholder="{e(c0['ph'])}" aria-label="9elleb" autocomplete="off">
     <button type="submit" aria-label="9elleb">{I['search']}</button>
   </form>
-  <nav class="hnav" aria-label="Raccourcis"><a href="{root}#top">{I['cmp']}Compari</a><a href="{root}#quiz">{I['quiz']}Chno tnasbek?</a><a href="{IG_URL}" {EXT}>{I['ig']}Follow</a><button class="hbt tgl" type="button" aria-label="Mode sombre">{I['moon']}<span class="tgl-t">Sombre</span></button></nav>
+  <nav class="hnav" aria-label="Raccourcis"><a href="{root}{c0['page']}#top">{I['cmp']}Compari</a><a href="{root}{c0['page']}#quiz">{I['quiz']}Chno {'tnasbek' if c0['fem'] else 'ynasbek'}?</a><a href="{IG_URL}" {EXT}>{I['ig']}Follow</a><button class="hbt tgl" type="button" aria-label="Mode sombre">{I['moon']}<span class="tgl-t">Sombre</span></button></nav>
 </div></header>
-<nav class="cats" aria-label="Catégories"><div class="wrap"><a class="ci" href="{root}#top"{cur}><b>Top {N}</b><span>Souris gaming</span></a>{setup}{soon}</div></nav>
+<nav class="cats" aria-label="Catégories"><div class="wrap">{tabs}</div></nav>
 <div class="fbar" role="status" hidden><span>Mzyan? Follow bach tchouf la liste jaya.</span><a class="btn sm" href="{IG_URL}" {EXT}>Follow</a><button class="x" type="button" aria-label="Sedd">✕</button></div>"""
 
 
@@ -674,15 +730,15 @@ def analytics():
 
 
 def footer(root="", scripts=True):
-    soon = "".join(f'<li>{e(c["name"])}</li>' for c in d["coming"])
+    pages = "".join(f'<li><a href="{root}{c["page"] or ("./" if not root else "")}">Top {e(c["short"].lower())}</a></li>' for c in CATS)
     js = f'<script src="{root}assets/site.js?v={VER}" defer></script>\n{analytics()}' if scripts else ""
     return f"""<footer><div class="wrap">
   <div class="fgrid">
     <div><a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
       <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f l’Mghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
       <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
-    <div><h4>Pages</h4><ul><li><a href="{root or './'}">Top souris</a></li><li><a href="{root}#quiz">Chno souris tnasbek?</a></li><li><a href="{root}#vote">Vote</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li></ul></div>
-    <div><h4>9rib</h4><ul>{soon}</ul></div>
+    <div><h4>Les tops</h4><ul>{pages}</ul></div>
+    <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
   </div>
   <p class="fine"><span>Akhir check dyal les prix: {e(d['checked_label'])}. Les prix kaytbedlo dghya: chouf l prix w stock f site dyal l boutique 9bel ma techri. Ma kayn 7ta lien affilié.</span><button class="tgl" type="button">Bdel l lon: clair / sombre</button></p>
 </div></footer>
@@ -692,60 +748,165 @@ def footer(root="", scripts=True):
 """
 
 
-# ---------- catalogue: every mouse, each placed in a budget ----------
-CAT = sorted(d.get("catalog") or [t["product"] for t in tiers], key=lambda k: (best(k), -P[k].get("level", 0)))
-_tids = sorted(int(t["id"]) for t in tiers)
+# ---------- categories ----------
+def _wnum(p):
+    return int("".join(c for c in (p.get("weight") or "0").split("g")[0] if c.isdigit()) or 0)
 
 
-def bucket(price):
-    return str(next((x for x in _tids if x >= price), _tids[-1]))
+def _n(s):
+    m = re.search(r"\d+(?:[.,]\d+)?", s or "")
+    return float(m.group().replace(",", ".")) if m else 0
 
 
-VT = {k: TIER_OF.get(k) or {"id": bucket(best(k)), "product": k, "backup": None} for k in CAT}
-NC = len(CAT)
+def ctags(p):
+    if p.get("cat", "souris") == "souris":
+        t = tags(p)
+        if 0 < _wnum(p) < 70:
+            t.append("light")
+        return t
+    t = list(p.get("tags", []))
+    t.append("wl" if "wl" in t else "wired")
+    if p["cat"] in ("tapis", "ecran") and not ({"xl", "big"} & set(t)):
+        t.append("small")
+    if p["cat"] == "clavier" and "compact" not in t:
+        t.append("full")
+    return sorted(set(t))
 
-# ---------- per-product data ----------
-cmp = {}
-for k in CAT:
-    t = VT[k]
-    p = P[k]
-    o = p["offers"]
-    cmp[k] = {"name": p["name"], "img": img_src(k), "url": f"souris/{k}.html", "price": dh(o[0]["price"]), "shop": o[0]["shop"],
-              "tier": budget_label(t), "uses": p.get("uses", []), "wireless": bool(p.get("wireless")),
-              "dpi": num(p["dpi"]), "weight": p.get("weight"), "cons": p["cons"], "pnum": o[0]["price"],
-              "wnum": int("".join(c for c in (p.get("weight") or "0") if c.isdigit()) or 0), "dnum": int(p["dpi"]),
-              "pick": p.get("pick_if", []), "bat": p.get("battery", ""), "bh": p.get("bat_h", 0), "lv": p.get("level", 0),
-              "why": p["why"], "n": p["stores_in_stock"],
-              "brand": p.get("brand", "")}
+
+def sp_top(p):
+    c = p.get("cat", "souris")
+    s = p.get("spec", {})
+    if c == "souris":
+        return [("Khit", "Bla khit" if p.get("wireless") else "B lkhit"), ("Wazn", p.get("weight") or "—"),
+                ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"),
+                ("Polling rate", p.get("hz") or "—"), ("Boutons", p.get("buttons") or "—"),
+                ("Chkel", p.get("shape") or "—"), ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch")]
+    if c == "clavier":
+        return [("Type", s["type"]), ("Switches", s["switches"]), ("Format", s["format"]), ("Connexion", s["conn"]),
+                ("RGB", s["rgb"]), ("Zyada", s["extra"])]
+    if c == "casque":
+        r = [("Connexion", s["conn"]), ("Son", s["son"]), ("Micro", s["micro"]), ("Drivers", s["driver"]),
+             ("Wazn", s["wazn"]), ("Kaykhdem m3a", s["compat"])]
+        if s.get("bat"):
+            r.insert(5, ("Batterie", s["bat"]))
+        return r
+    if c == "tapis":
+        return [("Surface", s["surface"]), ("Taille", s["dims"]), ("Épaisseur", s["ep"]), ("RGB", s["rgb"]), ("Base", s["base"])]
+    return [("Taille", s["taille"]), ("Dalle", s["dalle"]), ("Résolution", s["res"]), ("Fréquence", s["hz"]),
+            ("Temps de réponse", s["rt"]), ("Incurvé", "Ah" if s.get("curve") else "La")]
+
+
+def sp_full(p):
+    c = p.get("cat", "souris")
+    if c == "souris":
+        return [("Marque", p.get("brand", "")), ("Connexion", p.get("conn") or ("Bla khit" if p.get("wireless") else "B lkhit")),
+                ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"), ("Vitesse max", p.get("ips") or "—"),
+                ("Polling rate", p.get("hz") or "—"), ("Wazn", p.get("weight") or "—"), ("Dimensions", p.get("dims") or "—"),
+                ("Boutons", p.get("buttons") or "—"), ("Switches", p.get("switches") or "—"), ("Chkel", p.get("shape") or "—"),
+                ("RGB", p.get("rgb") or "—"),
+                ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch (b lkhit)"),
+                ("Mzyana l", p["for_"]), ("Niveau", f"{str(p.get('level', 0)).replace('.', ',')}/5")]
+    return [("Marque", p.get("brand", ""))] + sp_top(p) + [("Niveau", f"{str(p.get('level', 0)).replace('.', ',')}/5")]
+
+
+def cmp_rows(p):
+    """[label, text, number, 'lo'|'hi'|''] rows for the compare dialog."""
+    c = p.get("cat", "souris")
+    if c == "souris":
+        return [["Wazn", p.get("weight") or "—", _wnum(p), "lo"], ["Khit", "Bla khit" if p.get("wireless") else "B lkhit", 0, ""],
+                ["Batterie", p.get("battery", "") or "—", p.get("bat_h", 0), "hi"], ["Capteur", f"{num(p['dpi'])} DPI", 0, ""]]
+    hints = {"Wazn": "lo", "Batterie": "hi", "Fréquence": "hi", "Taille": ""}
+    return [[a, b, _n(b) if hints.get(a) else 0, hints.get(a, "")] for a, b in sp_top(p)]
+
+
+CATS = [
+    dict(id="souris", page="", dir="souris", n1="souris", nN="souris", fem=True, title="Souris gaming", short="Souris",
+         chips=[("wl", "Bla khit"), ("fps", "FPS"), ("light", "Khfifa (ta7t 70 g)"), ("mmo", "MMO")],
+         quiz=[("w", "B lkhit wla bla khit?", [("wired", "B lkhit"), ("wl", "Bla khit"), ("any", "Kif kif")]),
+               ("g", "Chno katl3ab ktar?", [("fps", "FPS (Valorant, CS2, CoD)"), ("mmo", "MMO / MOBA"), ("any", "Chwiya mn kolchi")])],
+         rails=[("Ahsan souris bla khit", "wl"), ("Ahsan souris l FPS (CS2, Valorant, CoD)", "fps")], cheap=450,
+         ph="Chno bghiti? G305, Razer, bla khit..."),
+    dict(id="clavier", page="claviers.html", dir="claviers", n1="clavier", nN="claviers", fem=False, title="Claviers gaming", short="Claviers",
+         chips=[("wl", "Bla khit"), ("meca", "Mécanique"), ("compact", "Sghir (TKL, 75%, 60%)"), ("rt", "Rapid trigger")],
+         quiz=[("w", "B lkhit wla bla khit?", [("wired", "B lkhit"), ("wl", "Bla khit"), ("any", "Kif kif")]),
+               ("f", "Chno l format li bghiti?", [("compact", "Sghir (TKL, 75%, 60%)"), ("full", "Kamel b les chiffres"), ("any", "Kif kif")])],
+         rails=[("Ahsan claviers bla khit", "wl"), ("Ahsan claviers sghar: TKL, 75%, 60%", "compact"), ("Rapid trigger: l Valorant w CS2", "rt")], cheap=500,
+         ph="Chno bghiti? K552, Razer, bla khit..."),
+    dict(id="casque", page="casques.html", dir="casques", n1="casque", nN="casques", fem=False, title="Casques gaming", short="Casques",
+         chips=[("wl", "Bla khit"), ("s71", "Son 7.1"), ("console", "PS5 / telephone"), ("light", "Khfif")],
+         quiz=[("w", "B lkhit wla bla khit?", [("wired", "B lkhit"), ("wl", "Bla khit"), ("any", "Kif kif")]),
+               ("p", "Fin ghadi tl3ab bih?", [("s71", "PC (bghit son 7.1)"), ("console", "PS5, Xbox wla telephone"), ("any", "Kolchi")])],
+         rails=[("Ahsan casques bla khit", "wl"), ("Ahsan casques l PS5 w telephone", "console"), ("Son 7.1: tsma3 les pas f FPS", "s71")], cheap=500,
+         ph="Chno bghiti? Kraken, HyperX, bla khit..."),
+    dict(id="tapis", page="tapis.html", dir="tapis", n1="tapis", nN="tapis", fem=False, title="Tapis de souris", short="Tapis",
+         chips=[("xl", "Kbir (XL w kter)"), ("cloth", "Tissu"), ("hard", "Rigide"), ("rgb", "RGB")],
+         quiz=[("s", "Chno l taille?", [("small", "Ghir l souris"), ("xl", "Kbir: clavier + souris"), ("any", "Kif kif")]),
+               ("t", "Chno l surface?", [("cloth", "Tissu (control)"), ("hard", "Rigide (speed)"), ("any", "Kif kif")])],
+         rails=[("Tapis kbar: clavier + souris", "xl"), ("Tapis b RGB", "rgb")], cheap=250,
+         ph="Chno bghiti? Gigantus, XL, rigide..."),
+    dict(id="ecran", page="ecrans.html", dir="ecrans", n1="écran", nN="écrans", fem=False, title="Écrans gaming", short="Écrans",
+         chips=[("hz240", "240 Hz w kter"), ("qhd", "2K"), ("big", "27\" w kter"), ("curve", "Incurvé")],
+         quiz=[("s", "Chno l taille?", [("small", "24\" (l FPS)"), ("big", "27\" w kter"), ("any", "Kif kif")]),
+               ("u", "Chno katdir ktar?", [("hz240", "FPS: bghit speed (240 Hz)"), ("qhd", "Tswira wad7a (2K)"), ("any", "Kolchi")])],
+         rails=[("240 Hz w kter: l FPS", "hz240"), ("2K: tswira wad7a", "qhd"), ("Écrans incurvés", "curve")], cheap=1300,
+         ph="Chno bghiti? 240 Hz, MSI, 2K..."),
+]
+CAT_OF = {c["id"]: c for c in CATS}
+for c in CATS:
+    c["keys"] = sorted([k for k in (d["catalog"] if c["id"] == "souris" else d.get("catalogs", {}).get(c["id"], []))
+                        if P.get(k, {}).get("offers")], key=lambda k: (best(k), -P[k].get("level", 0)))
+    if c["id"] == "souris":
+        c["tiers"] = tiers
+    else:
+        c["tiers"] = d.get("cat_tiers", {}).get(c["id"], [])
+        for _t in c["tiers"]:
+            if not P[_t["product"]].get("offers") and _t.get("backup") and P.get(_t["backup"], {}).get("offers"):
+                _t["product"] = _t["backup"]
+    c["live"] = len(c["tiers"]) >= 3
+    c["url"] = c["page"] or "./"
+CATS = [c for c in CATS if c["live"]]
+DIR_OF = {}
+for c in CATS:
+    for k in c["keys"]:
+        DIR_OF[k] = c["dir"]
+
+
+def purl(k, root=""):
+    return f"{root}{DIR_OF.get(k, 'souris')}/{k}.html"
 
 
 def shops_word(n):
     return f"{n} boutique" + ("s" if n > 1 else "")
 
 
-# ---------- index ----------
-lo, hi = best(CAT[0]), max(best(k) for k in CAT)
-TIER = VT
+def budget_tiers(c):
+    ids = sorted(int(t["id"]) for t in c["tiers"])
+    tof = {t["product"]: t for t in c["tiers"]}
+    vt = {}
+    for k in c["keys"]:
+        b = str(next((x for x in ids if x >= best(k)), ids[-1]))
+        vt[k] = tof.get(k) or {"id": b, "product": k, "backup": None}
+    return vt
 
 
-def disc(k):
-    o = P[k]["offers"]
-    hi_p = max(x["price"] for x in o)
-    sv = hi_p - o[0]["price"]
-    return f'<span class="cdisc" title="Far9 bin ar5es boutique w aghla boutique">Tw9er {dh(sv)}</span>' if sv >= 20 else '<span class="cdisc0"></span>'
+VT = {}
+for c in CATS:
+    c["vt"] = budget_tiers(c)
+    VT.update(c["vt"])
+NC = len(CATS[0]["keys"])
 
 
 def card(k, root=""):
     p = P[k]
-    t = TIER[k]
+    t = VT[k]
     lab = f'<b>{e(p["badge"])}</b>' if p.get("badge") else ""
+    tg = " ".join(ctags(p))
     return (f'<article class="card" data-k="{k}" data-name="{e(p["name"])}" data-brand="{e(p.get("brand_key", ""))}" '
-            f'data-wire="{"wl" if p.get("wireless") else "wired"}" data-uses="{" ".join(tags(p)[1:])}" data-price="{best(k)}" '
-            f'data-lv="{p.get("level", 0)}" data-w="{int("".join(c for c in (p.get("weight") or "0").split("g")[0] if c.isdigit()) or 0)}">'
+            f'data-tags="{tg}" data-price="{best(k)}" data-lv="{p.get("level", 0)}">'
             f'<label class="cmpi cmp" title="Compari"><input type="checkbox" value="{k}" aria-label="Compari {e(p["name"])}">{I["cmp"]}</label>'
-            f'<a class="cimg" href="{root}souris/{k}.html" tabindex="-1" aria-hidden="true">{img(k, root, size=300)}</a>'
-            f'<p class="clab">{lab}{budget_label(t)}</p>'
-            f'<a class="cname" href="{root}souris/{k}.html">{e(p["name"])}</a>'
+            f'<a class="cimg" href="{purl(k, root)}" tabindex="-1" aria-hidden="true">{img(k, root, size=300)}</a>'
+            f'<p class="clab">{lab}{budget_label(t)}</p><small class="cup" hidden></small>'
+            f'<a class="cname" href="{purl(k, root)}">{e(p["name"])}</a>'
             f'<div class="rt">{stars(p.get("level", 0))}</div>'
             f'<p class="cpr">men<b>{dh(best(k))}</b></p></article>')
 
@@ -759,100 +920,118 @@ def rail(title, keys, rid, more=""):
             f'<button class="arr next" type="button" aria-label="Zid">{I["chev"]}</button></div></section>')
 
 
-keys = [t["product"] for t in tiers]
-ld_items = [{"@type": "ListItem", "position": i, "url": f"{SITE_URL}souris/{k}.html", "name": P[k]["name"]} for i, k in enumerate(keys, 1)]
-btiles = "".join(f'<a class="bt" href="souris/{t["product"]}.html" data-b="{t["id"]}"><div><b>{budget_label(t)}</b><span>{e(P[t["product"]]["name"])}, {dh(best(t["product"]))}</span></div>'
-                 f'{img(t["product"], size=168)}</a>' for t in tiers)
+def cmp_data(c):
+    out = {}
+    for k in c["keys"]:
+        p = P[k]
+        o = p["offers"]
+        out[k] = {"name": p["name"], "img": img_src(k) if img_src(k).startswith("http") else img_src(k), "url": purl(k),
+                  "price": dh(o[0]["price"]), "shop": o[0]["shop"], "tier": budget_label(VT[k]), "tags": ctags(p),
+                  "pnum": o[0]["price"], "lv": p.get("level", 0), "cons": p["cons"], "pick": p.get("pick_if", []),
+                  "brand": p.get("brand", ""), "rows": cmp_rows(p)}
+    return out
 
 
-def _pick(badge, fallback):
-    return next((t["product"] for t in tiers if P[t["product"]].get("badge") == badge), tiers[fallback]["product"])
+coming = [x for x in d["coming"] if x["id"] not in {c["id"] for c in CATS} and not (x["id"] == "setup" and SETUP_LIVE)]
 
 
-hk = _pick("Ahsan khtiyar", 1)
-hbud = "".join(f'<a class="hb{" on" if t["product"] == hk else ""}" href="souris/{t["product"]}.html" data-k="{t["product"]}" data-b="{t["id"]}" role="button" '
-               f'aria-pressed="{"true" if t["product"] == hk else "false"}">{num(t["id"])} DH</a>' for t in tiers)
-picks = "".join(f"""<article class="pick" data-k="{t['product']}"{'' if t['product'] == hk else ' hidden'}>{img(t['product'], eager=t['product'] == hk, size=440)}
-  <div><p class="pl">Ahsan souris <b>{budget_label(t)}</b> f l’Mghrib</p><h2>{e(P[t['product']]['name'])}</h2>
+def build_cat(c):
+    keys_all = c["keys"]
+    tiers_c = c["tiers"]
+    n = len(tiers_c)
+    root = ""
+    hi_c = next((t["product"] for t in tiers_c if P[t["product"]].get("badge") == "Ahsan khtiyar"), tiers_c[min(2, n - 1)]["product"])
+    art = "Hadi" if c["fem"] else "Hada"
+    n1, nN = c["n1"], c["nN"]
+    lo_c, hi_p = best(keys_all[0]), max(best(k) for k in keys_all)
+    hbud = "".join(f'<a class="hb{" on" if t["product"] == hi_c else ""}" href="{purl(t["product"])}" data-k="{t["product"]}" data-b="{t["id"]}" role="button" '
+                   f'aria-pressed="{"true" if t["product"] == hi_c else "false"}">{num(t["id"])} DH</a>' for t in tiers_c)
+    picks = "".join(f"""<article class="pick" data-k="{t['product']}"{'' if t['product'] == hi_c else ' hidden'}>{img(t['product'], eager=t['product'] == hi_c, size=440)}
+  <div><p class="pl">Ahsan {n1} <b>{budget_label(t)}</b> f l’Mghrib</p><h2>{e(P[t['product']]['name'])}</h2>
   <div class="rt">{stars(P[t['product']].get('level', 0))}</div><p class="why">{e(P[t['product']]['why'])}</p>
   <p class="pp">men<b>{dh(best(t['product']))}</b>f {e(P[t['product']]['offers'][0]['shop'])}</p>
-  <a class="btn navy" href="souris/{t['product']}.html">Chouf les prix f {shops_word(P[t['product']]['stores_in_stock'])}</a></div></article>""" for t in tiers)
-bp = []
-blcards = "".join(card(k) for k in CAT)
-blist = f"""<section class="blist" id="blist" data-row aria-labelledby="blh">
-  <div class="row-h"><h2 id="blh">Kol souris li t9der tchri b <span class="blb">{num(VT[hk]["id"])} DH</span> <small class="blc"></small></h2>
-  <div class="bltools"><div class="chips" role="group" aria-label="Filtres"><button class="chip" type="button" data-f="wl" aria-pressed="false">Bla khit</button><button class="chip" type="button" data-f="fps" aria-pressed="false">FPS</button><button class="chip" type="button" data-f="light" aria-pressed="false">Khfifa (ta7t 70 g)</button><button class="chip" type="button" data-f="mmo" aria-pressed="false">MMO</button></div>
+  <a class="btn navy" href="{purl(t['product'])}">Chouf les prix f {shops_word(P[t['product']]['stores_in_stock'])}</a></div></article>""" for t in tiers_c)
+    chips = "".join(f'<button class="chip" type="button" data-f="{f}" aria-pressed="false">{e(l)}</button>' for f, l in c["chips"])
+    blist = f"""<section class="blist" id="blist" data-row data-noun="{e(nN)}" aria-labelledby="blh">
+  <div class="row-h"><h2 id="blh">Kol {n1} li t9der tchri b <span class="blb">{num(c['vt'][hi_c]["id"])} DH</span> <small class="blc"></small></h2>
+  <div class="bltools"><div class="chips" role="group" aria-label="Filtres">{chips}</div>
   <label class="blsl">Rttab<select class="blsort"><option value="lv">Ahsan niveau</option><option value="pa">Ar5es l9dam</option><option value="pd">Aghla l9dam</option></select></label></div></div>
-  <div class="bgrid">{blcards}</div>
-  <p class="blnone" hidden>Ma kayna 7ta souris b had l filtres f had l budget. <button class="qagain blreset" type="button">7iyed l filtres</button></p>
+  <div class="bgrid">{"".join(card(k) for k in keys_all)}</div>
+  <p class="blnone" hidden>Ma kayn 7ta {n1} b had l filtres f had l budget. <button class="qagain blreset" type="button">7iyed l filtres</button></p>
 </section>"""
-
-
-budgets_q = "".join(f'<button type="button" data-v="{t["id"]}">{num(t["id"])} DH</button>' for t in tiers)
-quiz = f"""<section class="mid quiz" id="quiz" aria-labelledby="qz" hidden>
-  <h2 id="qz">Ma3reftich chno tkhtar? Jaweb 3la 3 ass2ila</h2>
-  <div class="qstep" data-q="b"><p>Ch7al l budget dyalek?</p><div class="qopts">{budgets_q}</div></div>
-  <div class="qstep" data-q="w" hidden><p>B lkhit wla bla khit?</p><div class="qopts"><button type="button" data-v="wired">B lkhit</button><button type="button" data-v="wl">Bla khit</button><button type="button" data-v="any">Kif kif</button></div></div>
-  <div class="qstep" data-q="g" hidden><p>Chno katl3ab ktar?</p><div class="qopts"><button type="button" data-v="FPS">FPS (Valorant, CS2, CoD)</button><button type="button" data-v="MMO">MMO / MOBA</button><button type="button" data-v="all">Chwiya mn kolchi</button></div></div>
+    budgets_q = "".join(f'<button type="button" data-v="{t["id"]}">{num(t["id"])} DH</button>' for t in tiers_c)
+    steps = "".join(f'<div class="qstep" data-q="{q}" hidden><p>{e(lab)}</p><div class="qopts">'
+                    + "".join(f'<button type="button" data-v="{v}">{e(l)}</button>' for v, l in opts) + '</div></div>'
+                    for q, lab, opts in c["quiz"])
+    quiz = f"""<section class="mid quiz" id="quiz" aria-labelledby="qz" hidden>
+  <h2 id="qz">Ma3reftich chno tkhtar? Jaweb 3la {1 + len(c['quiz'])} ass2ila</h2>
+  <div class="qstep" data-q="b"><p>Ch7al l budget dyalek?</p><div class="qopts">{budgets_q}</div></div>{steps}
   <div class="qout" hidden></div>
   <button class="qagain" type="button" hidden>3awed mn lowel</button>
 </section>"""
-vote_btns = "".join(f'<button type="button" data-v="{e(v["id"])}" data-l="{e(v["label"])}">{e(v["label"])}</button>' for v in d["vote"])
-coming = "".join(f'<li><span>{I.get(c["id"], "")}</span>{e(c["name"])}<em>9rib</em></li>' for c in d["coming"])
-wl = [k for k in CAT if P[k].get("wireless")]
-fps = sorted([k for k in CAT if "fps" in tags(P[k])], key=lambda k: (-P[k].get("level", 0), best(k)))[:16]
-cheap = [k for k in CAT if best(k) <= 450]
-
-title = f"Top {N} souris gaming l kol budget f l’Mghrib (2026) | Setup Motafar"
-desc = f"Top {N} souris gaming men {lo} 7tal {hi} DH. Compari les prix dyal {d['stores_checked']} boutique marocaine w chouf fin kayna f stock."
-ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {N} souris gaming f l’Mghrib", "itemListElement": ld_items}
-index = f"""{head(title, desc, extra=og_tags('Ahsan souris gaming l kol budget f l’Mghrib', desc))}
-{header()}
+    rails = ""
+    for title_r, tg in c["rails"]:
+        ks = sorted([k for k in keys_all if tg in ctags(P[k])], key=lambda k: (-P[k].get("level", 0), best(k)))[:16]
+        if len(ks) >= 3:
+            rails += rail(title_r, ks, "r-" + tg)
+    cheap = [k for k in keys_all if best(k) <= c["cheap"]]
+    rails += rail(f"Budget sghir: ta7t {num(c['cheap'])} DH", cheap, "sghir")
+    top_keys = [t["product"] for t in tiers_c]
+    ld_items = [{"@type": "ListItem", "position": i, "url": f"{SITE_URL}{purl(k)}", "name": P[k]["name"]} for i, k in enumerate(top_keys, 1)]
+    title = f"Top {n} {nN} gaming l kol budget f l’Mghrib (2026) | Setup Motafar" if c["id"] != "tapis" else f"Top {n} tapis de souris l kol budget f l’Mghrib (2026) | Setup Motafar"
+    noun_g = "tapis de souris" if c["id"] == "tapis" else f"{nN} gaming"
+    desc = f"Top {n} {noun_g} men {lo_c} 7tal {num(hi_p)} DH. Compari les prix dyal {d['stores_checked']} boutique marocaine w chouf fin kayn f stock."
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Top {n} {noun_g} f l’Mghrib", "itemListElement": ld_items}
+    h1 = f"Ahsan {noun_g} l kol budget f l’Mghrib"
+    vote = ""
+    if c["id"] == "souris" and d.get("vote"):
+        vote_btns = "".join(f'<button type="button" data-v="{e(v["id"])}" data-l="{e(v["label"])}">{e(v["label"])}</button>' for v in d["vote"])
+        soon = "".join(f'<li><span>{I.get(x["id"], "")}</span>{e(x["name"])}<em>9rib</em></li>' for x in coming)
+        vote = f"""<section class="mid vote" id="vote" aria-labelledby="vt">
+  <h2 id="vt">Chno nzidou mn b3d? Vote 3la li bghiti l2wel</h2>
+  {'<ul class="soon">' + soon + '</ul>' if soon else ''}
+  <div class="opts">{vote_btns}</div>
+  <div class="vres" hidden></div>
+</section>"""
+    others = "".join(f'<a class="xcat" href="{x["url"]}"><span>{I.get(x["id"], I["mouse"] if x["id"] == "souris" else "")}</span><b>{e(x["title"])}</b><small>Top {len(x["tiers"])} l kol budget</small></a>'
+                     for x in CATS if x["id"] != c["id"])
+    page = f"""{head(title, desc, extra=og_tags(h1, desc, c['page']))}
+{header(active=c['id'])}
 <main class="wrap">
-<section class="banner" aria-labelledby="bh">
+<section class="banner c-{c['id']}" aria-labelledby="bh">
   <span class="bstk" aria-hidden="true">Prix<b>2026</b></span>
-  <div class="bl"><h1 id="bh">Ahsan souris gaming l kol budget f l’Mghrib</h1>
-  <p class="lead"><span>Golina ch7al 3andek</span><i aria-hidden="true">→</i><span>Ngolo lik ahsan souris</span><i aria-hidden="true">→</i><span>W fin kayna ar5es</span></p>
+  <div class="bl"><h1 id="bh">{h1}</h1>
+  <p class="lead"><span>Golina ch7al 3andek</span><i aria-hidden="true">→</i><span>Ngolo lik ahsan {n1}</span><i aria-hidden="true">→</i><span>W fin kayn ar5es</span></p>
   <p class="bq" id="bq1"><span>1</span>Khtar budget dyalek</p>
   <div class="bbud" role="group" aria-labelledby="bq1">{hbud}</div>
-  <ul class="bstats"><li><b>{lo}–{hi}</b>DH, men l ar5es l ghla</li></ul></div>
-  <div class="br"><p class="bq"><span>2</span>Hadi ahsan souris li t9der tchri b had l budget</p>
+  <ul class="bstats"><li><b>{lo_c}–{num(hi_p)}</b>DH, men l ar5es l ghla</li></ul></div>
+  <div class="br"><p class="bq"><span>2</span>{art} ahsan {n1} li t9der tchri b had l budget</p>
   <div class="bres" aria-live="polite">{picks}</div></div>
 </section>
 {blist}
-{rail(f"Top {N} Souris", keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
+{rail(f"Top {n} {c['short']}", top_keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
 {quiz}
-{rail("Ahsan souris bla khit", wl, "blakhit")}
-{rail("Ahsan souris l FPS (CS2, Valorant, CoD)", fps, "fps")}
-{rail("Budget sghir: ta7t 450 DH", cheap, "sghir")}
-<section class="news"><h2>Ahsan souris, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
-<p class="nores" hidden>Ma l9ina 7ta souris b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
-<section class="mid vote" id="vote" aria-labelledby="vt">
-  <h2 id="vt">Chno nzidou mn b3d? Vote 3la li bghiti l2wel</h2>
-  <ul class="soon">{coming}</ul>
-  <div class="opts">{vote_btns}</div>
-  <div class="vres" hidden></div>
-</section>
+{rails}
+<section class="xcats" aria-labelledby="xc"><h2 id="xc">Kmmel setup dyalek</h2><div class="xgrid">{others}</div></section>
+<section class="news"><h2>Ahsan gear, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
+<p class="nores" hidden>Ma l9ina walo b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
+{vote}
 <section class="about" aria-labelledby="ab">
-  <h2 id="ab">Setup Motafar: ahsan souris b ar5es prix f l’Mghrib</h2>
+  <h2 id="ab">Setup Motafar: ahsan gear gaming b ar5es prix f l’Mghrib</h2>
   <ul>
     <li><span>{I['shop']}</span><div><b>{d['stores_checked']} boutique marocaine</b><p>Kan9arno les prix dyal {d['stores_checked']} boutique marocaine, w kanwerriwk ghir les offres li f stock. Prix checkina <span class="ago">{e(d['checked_label'])}</span>.</p></div></li>
-    <li><span>{I['ban']}</span><div><b>Bla liens sponsorisés</b><p>7ta boutique ma kat5elless bach tban hna. Kol souris tkhtarat 7it hiya ahsan wa7da f budget dyalha, machi 7it chi wa7ed dfe3.</p></div></li>
+    <li><span>{I['ban']}</span><div><b>Bla liens sponsorisés</b><p>7ta boutique ma kat5elless bach tban hna. Kol {n1} tkhtar 7it {'hiya ahsan wa7da' if c['fem'] else 'howa ahsan wa7ed'} f budget dyalo, machi 7it chi wa7ed dfe3.</p></div></li>
     <li><span><img src="{e(C['avatar'])}" alt="" width="56" height="56" referrerpolicy="no-referrer"></span><div><b>Mol Chi: {e(C['name'])}</b>
       <div class="aa"><a class="btn sm" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a><a class="btn ghost sm" href="{e(C['youtube'])}" {EXT}>YouTube</a><a class="btn ghost sm" href="{WA_URL}" {EXT}>Sift l s7abek</a></div></div></li>
   </ul>
 </section>
 </main>
-<div class="cmpbar" role="region" aria-label="Compari"><span class="cnt">Khtar souris akhra</span><button class="btn sm go" type="button" disabled>Compari</button><button class="x" type="button" aria-label="Annuler">✕</button></div>
+<div class="cmpbar" role="region" aria-label="Compari" data-n1="{e(n1)}"><span class="cnt">Khtar {n1} akhor</span><button class="btn sm go" type="button" disabled>Compari</button><button class="x" type="button" aria-label="Annuler">✕</button></div>
 <dialog aria-label="Comparaison"><div class="dlg-h"><h3>Comparaison</h3><button class="btn ghost sm close" type="button">Sedd</button></div><div class="dlg-b"></div></dialog>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
-<script type="application/json" id="cmpdata">{json.dumps(cmp, ensure_ascii=False).replace('</', '<\\/')}</script>
+<script type="application/json" id="cmpdata">{json.dumps(cmp_data(c), ensure_ascii=False).replace('</', '<\\/')}</script>
 {footer()}"""
-(ROOT / "index.html").write_text(index, encoding="utf-8")
-
-# ---------- one page per mouse ----------
-(ROOT / "souris").mkdir(exist_ok=True)
-R = "../"
+    (ROOT / (c["page"] or "index.html")).write_text(page, encoding="utf-8")
 
 
 def checked_day(o):
@@ -871,72 +1050,50 @@ def offer_row(o, k, first):
 </div>"""
 
 
-def alt_card(x):
-    k = x["product"]
-    return (f'<a class="alt" href="{k}.html">{img(k, R, size=240)}<small>{budget_label(x)}</small><b>{e(P[k]["name"])}</b>'
-            f'<span>{dh(best(k))}</span></a>')
-
-
-for i, k in enumerate(CAT):
-    t = VT[k]
+def build_product(c, i, k):
+    R = "../"
+    keys_all = c["keys"]
+    t = c["vt"][k]
     p = P[k]
     o = p["offers"]
+    n1 = c["n1"]
     bl = budget_label(t)
     rows = [offer_row(x, k, j == 0) for j, x in enumerate(o)]
     table = "".join(rows[:6])
     if len(rows) > 6:
         table += f'<details class="moreoffers"><summary>Chouf {len(rows) - 6} boutiques khrin</summary>{"".join(rows[6:])}</details>'
-    keys = [f'<li>{I["wl"] if p.get("wireless") else I["wire"]}{"Bla khit" if p.get("wireless") else "B lkhit"}</li>']
-    if p.get("weight"):
-        keys.append(f'<li>{I["weight"]}{e(p["weight"])}</li>')
-    keys.append(f'<li>{I["dpi"]}Capteur {num(p["dpi"])} DPI</li>')
-    if p.get("wireless") and p.get("battery"):
-        keys.append(f'<li>{I["bat"]}{e(p["battery"])}</li>')
-    spec_rows = [("Marque", p.get("brand", "")), ("Connexion", p.get("conn") or ("Bla khit" if p.get("wireless") else "B lkhit")),
-                 ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"), ("Vitesse max", p.get("ips") or "—"),
-                 ("Polling rate", p.get("hz") or "—"), ("Wazn", p.get("weight") or "—"), ("Dimensions", p.get("dims") or "—"),
-                 ("Boutons", p.get("buttons") or "—"), ("Switches", p.get("switches") or "—"), ("Chkel", p.get("shape") or "—"),
-                 ("RGB", p.get("rgb") or "—"),
-                 ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch (b lkhit)"),
-                 ("Mzyana l", p["for_"]), ("Niveau", f"{str(p.get('level', 0)).replace('.', ',')}/5")]
     backup = ""
-    if t.get("backup"):
+    if t.get("backup") and P.get(t["backup"], {}).get("offers"):
         b = P[t["backup"]]
         bo = b["offers"][0]
         backup = (f'<p class="backup">Khtiyar akhor {bl}: <a class="lnk" href="{e(out_url(bo))}" target="_blank" '
                   f'rel="nofollow noopener" data-shop="{e(bo["shop"])}" data-p="{t["backup"]}">{e(b["name"])}</a>, {dh(bo["price"])} f {e(bo["shop"])}.</p>')
-    cmplinks = "".join(f'<a class="btn ghost sm" href="{R}#cmp={k},{CAT[j]}">Compari m3a {e(P[CAT[j]]["name"])}</a>'
-                       for j in (i - 1, i + 1) if 0 <= j < NC)
-    more_note = ""
-    if p["stores_in_stock"] > len(o):
-        more_note = f" Kayna f {p['stores_in_stock']} boutiques, hna {len(o)} li ar5es."
+    cpage = R + c["page"]
+    cmplinks = "".join(f'<a class="btn ghost sm" href="{cpage}#cmp={k},{keys_all[j]}">Compari m3a {e(P[keys_all[j]]["name"])}</a>'
+                       for j in (i - 1, i + 1) if 0 <= j < len(keys_all))
+    more_note = f" Kayn f {p['stores_in_stock']} boutiques, hna {len(o)} li ar5es." if p["stores_in_stock"] > len(o) else ""
     hi_p = max(x["price"] for x in o)
-    rng = f" 7tal {dh(hi_p)}" if hi_p > o[0]["price"] else ""
     ptitle = f"{p['name']}: prix f l’Mghrib men {o[0]['price']} DH | Setup Motafar"
     pdesc = f"{p['name']} men {o[0]['price']} DH f {shops_word(p['stores_in_stock'])} marocaines. {p['why']}"
     pld = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "description": p["why"],
            "image": SITE_URL + img_src(k) if img_src(k).startswith("assets/") else img_src(k),
-           "brand": {"@type": "Brand", "name": p.get("brand_key", "")},
+           "brand": {"@type": "Brand", "name": p.get("brand", p.get("brand_key", ""))},
            "offers": {"@type": "AggregateOffer", "priceCurrency": "MAD", "lowPrice": o[0]["price"],
-                      "highPrice": max(x["price"] for x in o), "offerCount": len(o), "availability": "https://schema.org/InStock"}}
-    wa_p = "https://wa.me/?text=" + urllib.parse.quote(f"{p['name']} men {o[0]['price']} DH f l’Mghrib 👇 {SITE_URL}souris/{k}.html?r=whatsapp")
-    sp = [("Khit", "Bla khit" if p.get("wireless") else "B lkhit"), ("Wazn", p.get("weight") or "—"),
-          ("Capteur", p.get("sensor") or "—"), ("DPI max", f"{num(p['dpi'])} DPI"),
-          ("Polling rate", p.get("hz") or "—"), ("Boutons", p.get("buttons") or "—"),
-          ("Chkel", p.get("shape") or "—"), ("Batterie", p.get("battery", "—") if p.get("wireless") else "Ma kat7tajch")]
-    alts = "".join(card(x, R) for x in CAT[max(0, i - 6):i + 7] if x != k)
-    page = f"""{head(ptitle, pdesc, R, og_tags(p['name'] + ' men ' + dh(o[0]['price']), pdesc, f'souris/{k}.html'))}
-{header(R, active='')}
+                      "highPrice": hi_p, "offerCount": len(o), "availability": "https://schema.org/InStock"}}
+    wa_p = "https://wa.me/?text=" + urllib.parse.quote(f"{p['name']} men {o[0]['price']} DH f l’Mghrib 👇 {SITE_URL}{purl(k)}?r=whatsapp")
+    alts = "".join(card(x, R) for x in keys_all[max(0, i - 6):i + 7] if x != k)
+    page = f"""{head(ptitle, pdesc, R, og_tags(p['name'] + ' men ' + dh(o[0]['price']), pdesc, purl(k)))}
+{header(R, active=c['id'], link_active=True)}
 <main class="wrap">
-<p class="crumbs"><a href="{R}">Accueil</a><i>/</i><a href="{R}#top">Souris</a><i>/</i><b>{e(p['name'])}</b></p>
+<p class="crumbs"><a href="{R}">Accueil</a><i>/</i><a href="{cpage}#top">{e(c['short'])}</a><i>/</i><b>{e(p['name'])}</b></p>
 <div class="ptop pgrid">
   <div class="gal">{img(k, R, eager=True, size=640)}</div>
   <div class="pinfo">
-    <span class="tagy">Ahsan souris {bl}</span>
+    <span class="tagy">Ahsan {n1} {bl}</span>
     <h1>{e(p['name'])}</h1>
     <div class="rt">{stars(p.get('level', 0))}</div>
     <p class="why">{e(p['why'])}</p>
-    <dl class="specs">{''.join(f'<div><dt>{a}</dt><dd>{e(str(b))}</dd></div>' for a, b in sp)}</dl>
+    <dl class="specs">{''.join(f'<div><dt>{a}</dt><dd>{e(str(b))}</dd></div>' for a, b in sp_top(p))}</dl>
   </div>
   <aside class="pbox">
     <span class="lbl">Ar5es prix</span>
@@ -957,15 +1114,15 @@ for i, k in enumerate(CAT):
   <p class="note2">Prix dyal {e(d['checked_label'])}.{more_note} Chouf l prix w stock f site dyal l boutique 9bel ma techri.</p>
 </section>
 <section class="cols sec">
-  <div id="avis"><h2>Wach tnasbek?</h2>
-    <div class="pickif"><p>Khoudha ila:</p><ul>{''.join(f'<li>{e(x)}</li>' for x in p.get('pick_if', []))}</ul></div>
+  <div id="avis"><h2>Wach {'tnasbek' if c['fem'] else 'ynasbek'}?</h2>
+    <div class="pickif"><p>{'Khoudha' if c['fem'] else 'Khoudo'} ila:</p><ul>{''.join(f'<li>{e(x)}</li>' for x in p.get('pick_if', []))}</ul></div>
     <ul class="pc">{''.join(f'<li class="pro">{e(x)}</li>' for x in p['pros'])}{''.join(f'<li class="con">{e(x)}</li>' for x in p['cons'])}</ul>
   </div>
   <div id="fiche"><h2>Fiche technique</h2>
-    <table class="tbl"><tbody>{''.join(f'<tr><th>{a}</th><td>{e(str(b))}</td></tr>' for a, b in spec_rows)}</tbody></table></div>
+    <table class="tbl"><tbody>{''.join(f'<tr><th>{a}</th><td>{e(str(b))}</td></tr>' for a, b in sp_full(p))}</tbody></table></div>
 </section>
 <section class="sec" id="autres">
-  <div class="sec-h"><h2>Khtiyarat khrin</h2><p>Ahsan souris f kol budget.</p></div>
+  <div class="sec-h"><h2>Khtiyarat khrin</h2><p>Ahsan {c['nN']} f kol budget.</p></div>
   <div class="rail-w"><button class="arr prev" type="button" aria-label="Lor">{I['chev']}</button><div class="rail">{alts}</div><button class="arr next" type="button" aria-label="Zid">{I['chev']}</button></div>
   <div class="linkrow">{cmplinks}</div>
   {backup}
@@ -973,14 +1130,96 @@ for i, k in enumerate(CAT):
 </main>
 <script type="application/ld+json">{json.dumps(pld, ensure_ascii=False).replace('</', '<\\/')}</script>
 {footer(R)}"""
-    (ROOT / "souris" / f"{k}.html").write_text(page, encoding="utf-8")
+    (ROOT / c["dir"]).mkdir(exist_ok=True)
+    (ROOT / c["dir"] / f"{k}.html").write_text(page, encoding="utf-8")
+
+
+for c in CATS:
+    build_cat(c)
+    for i, k in enumerate(c["keys"]):
+        build_product(c, i, k)
+CAT = CATS[0]["keys"]
+
 
 # ---------- small pages ----------
-setup = f"""<!doctype html><html lang="fr-MA"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=./"><link rel="canonical" href="{SITE_URL}"><title>Setup kamel, 9rib | Setup Motafar</title></head>
-<body><p>Setup kamel 9rib. <a href="./">Chouf ahsan souris l kol budget</a></p></body></html>
-"""
-(ROOT / "setup.html").write_text(setup, encoding="utf-8")
+# ---------- setup kamel: the best full setup for each total budget ----------
+SET_W = {"souris": 1.3, "clavier": 1.0, "casque": 1.0, "tapis": 0.5, "ecran": 1.4}
+SET_B = [1000, 1500, 2000, 2500, 3000, 3500, 4000, 5000, 6000, 8000]
+SET_ORDER = ["ecran", "souris", "clavier", "casque", "tapis"]
+
+
+def best_setup(budget, cats_ids):
+    # knapsack over the categories in 10 DH steps: pick one item per category, most weighted niveau
+    states = {0: (0.0, [])}
+    for cid in cats_ids:
+        items = [k for k in CAT_OF[cid]["keys"]]
+        nxt = {}
+        for cost, (score, chosen) in states.items():
+            for k in items:
+                c2 = cost + -(-best(k) // 10)
+                if c2 * 10 > budget:
+                    continue
+                s2 = score + SET_W[cid] * P[k].get("level", 0)
+                if c2 not in nxt or s2 > nxt[c2][0] + 1e-9:
+                    nxt[c2] = (s2, chosen + [k])
+        # keep, for each cost, only states better than every cheaper one
+        states, top = {}, -1
+        for c2 in sorted(nxt):
+            if nxt[c2][0] > top + 1e-9:
+                states[c2] = nxt[c2]
+                top = nxt[c2][0]
+    if not states:
+        return None
+    return max(states.values(), key=lambda v: v[0])[1]
+
+
+SETUP_CATS = [c for c in SET_ORDER if c in CAT_OF and CAT_OF[c].get("keys")]
+setups = []
+for withscreen in (False, True):
+    ids = [c for c in SETUP_CATS if withscreen or c != "ecran"]
+    for b in SET_B:
+        ks = best_setup(b, ids)
+        if ks:
+            setups.append({"b": b, "s": withscreen, "keys": ks, "total": sum(best(k) for k in ks)})
+
+
+def setup_block(st, on):
+    items = "".join(f"""<a class="sitem" href="{purl(k)}">{img(k, size=200)}<div><small>{e(CAT_OF[P[k]['cat'] if P[k].get('cat') in CAT_OF else 'souris']['title'])}</small><b>{e(P[k]['name'])}</b>
+  <div class="rt">{stars(P[k].get('level', 0))}</div><span class="sp">{dh(best(k))} <em>f {e(P[k]['offers'][0]['shop'])}</em></span></div></a>""" for k in st["keys"])
+    return (f'<article class="setup" data-b="{st["b"]}" data-s="{1 if st["s"] else 0}"{"" if on else " hidden"}>'
+            f'<div class="sgrid">{items}</div><p class="stot">Total: <b>{dh(st["total"])}</b> <span>Men l ar5es boutique l kol 9et3a.'
+            + (f' Kayb9a lik {dh(st["b"] - st["total"])}: ma kayn 7ta setup a7san b had l budget.' if st["b"] - st["total"] > 0.25 * st["b"] else "")
+            + '</span></p></article>')
+
+
+if SETUP_LIVE and setups:
+    b0 = 2000
+    sb = "".join(f'<button type="button" class="hb{" on" if b == b0 else ""}" data-b="{b}" aria-pressed="{"true" if b == b0 else "false"}">{num(b)} DH</button>' for b in SET_B)
+    blocks = "".join(setup_block(st, st["b"] == b0 and not st["s"]) for st in setups)
+    stitle = "Setup gaming kamel l kol budget f l’Mghrib (2026) | Setup Motafar"
+    sdesc = "3tina l budget dyalek: ngolo lik ahsan souris, clavier, casque, tapis (w écran) li yjiw f dak l budget, b ar5es prix f les boutiques marocaines."
+    setup_page = f"""{head(stitle, sdesc, extra=og_tags('Setup gaming kamel l kol budget f l’Mghrib', sdesc, 'setup.html'))}
+{header(active='setup')}
+<main class="wrap">
+<section class="banner c-setup" aria-labelledby="bh">
+  <div class="bl"><h1 id="bh">Setup gaming kamel l kol budget f l’Mghrib</h1>
+  <p class="lead"><span>Golina ch7al 3andek</span><i aria-hidden="true">→</i><span>Nkhtaro lik setup kamel</span><i aria-hidden="true">→</i><span>B ar5es prix</span></p>
+  <p class="bq" id="sq1"><span>1</span>Ch7al 3andek l setup kamel?</p>
+  <div class="bbud" role="group" aria-labelledby="sq1">{sb}</div>
+  <div class="stog" role="group" aria-label="Écran"><button type="button" class="on" data-s="0" aria-pressed="true">Bla écran</button><button type="button" data-s="1" aria-pressed="false">M3a écran</button></div></div>
+  <div class="br"><p class="bq"><span>2</span>Hada ahsan setup b had l budget</p>
+  <div class="sres" aria-live="polite">{blocks}<p class="snone" hidden>Had l budget sghir 3la setup m3a écran. Khtar budget kbar wla "Bla écran".</p></div></div>
+</section>
+<section class="about" aria-labelledby="sh">
+  <h2 id="sh">Kifach kankhtaro setup?</h2>
+  <ul>
+    <li><span>{I['setup']}</span><div><b>Ahsan niveau f l budget kamel</b><p>Kanjarbo kol combinaison dyal souris, clavier, casque w tapis (w écran ila bghiti), w kankhtaro li 3andha ahsan niveau f l majmou3 bla ma tfout l budget. Souris w écran kay7esbo ktar.</p></div></li>
+    <li><span>{I['shop']}</span><div><b>Ar5es prix l kol 9et3a</b><p>L prix dyal kol 9et3a howa l ar5es f {d['stores_checked']} boutique marocaine, ghir li f stock. Prix checkina <span class="ago">{e(d['checked_label'])}</span>.</p></div></li>
+  </ul>
+</section>
+</main>
+{footer()}"""
+    (ROOT / "setup.html").write_text(setup_page, encoding="utf-8")
 
 privacy = f"""{head("Confidentialité | Setup Motafar", noindex=True)}
 {header(active='')}
@@ -1025,7 +1264,7 @@ document.getElementById('f').addEventListener('submit',go);if(k.value)go();
 {footer(scripts=False)}"""
 (ROOT / "stats.html").write_text(stats, encoding="utf-8")
 
-urls = [SITE_URL] + [f"{SITE_URL}souris/{k}.html" for k in CAT]
+urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETUP_LIVE else []) + [f"{SITE_URL}{purl(k)}" for c in CATS for k in c["keys"]]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc><lastmod>{d['checked']}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
-print(f"built index.html, {NC} mouse pages, confidentialite.html, 404.html, stats.html, sitemap.xml, assets/site.css, assets/site.js")
+print(f"built {len(CATS)} category pages (" + ", ".join(f"{c['id']} {len(c['keys'])}" for c in CATS) + "), confidentialite.html, 404.html, stats.html, sitemap.xml, assets/site.css, assets/site.js")
