@@ -59,7 +59,7 @@
      "price": 220,
      "url": "https://maxpc.ma/index.php/product/msi-forge-gm100/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     }
    ],
    "stores_in_stock": 5,
@@ -328,7 +328,7 @@
      "price": 299,
      "url": "https://maxpc.ma/index.php/product/razer-deathadder-essential/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Osaka Gaming",
@@ -531,7 +531,7 @@
      "price": 799,
      "url": "https://maxpc.ma/index.php/product/razer-deathadder-v3/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "PCPortable",
@@ -1123,7 +1123,7 @@
      "price": 190,
      "url": "https://maxpc.ma/index.php/product/logitech-mouse-pad-studio-series-blue/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     }
    ],
    "stores_in_stock": 10,
@@ -1511,7 +1511,7 @@
      "price": 399,
      "url": "https://maxpc.ma/index.php/product/logitech-g305-lightspeed-wireless-gaming-mouse-black/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Osaka Gaming",
@@ -1696,7 +1696,7 @@
      "price": 490,
      "url": "https://maxpc.ma/index.php/product/logitech-g502-hero/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "GamingLab",
@@ -2024,7 +2024,7 @@
      "price": 149,
      "url": "https://maxpc.ma/index.php/product/msi-forge-gm300/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Myordi",
@@ -2103,7 +2103,7 @@
      "domain": "setupgame.ma",
      "price": 439,
      "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -2153,7 +2153,7 @@
      "price": 490,
      "url": "https://maxpc.ma/index.php/product/razer-cobra/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "AgaGaming",
@@ -2309,7 +2309,7 @@
      "domain": "setupgame.ma",
      "price": 1249,
      "url": "https://setupgame.ma/produit/souris-razer-deathadder-v3-pro-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -2422,7 +2422,7 @@
      "domain": "setupgame.ma",
      "price": 1899,
      "url": "https://setupgame.ma/produit/souris-logitech-g-pro-x2-superstrike-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -3190,7 +3190,7 @@
      "price": 690,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "GamingLab",
@@ -3204,7 +3204,7 @@
      "domain": "myordi.ma",
      "price": 799,
      "url": "https://myordi.ma/product/logitech-g502-x-gaming-souris-hero-25k-910-006136/",
-     "miss": 1
+     "miss": 2
     }
    ],
    "stores_in_stock": 15,
@@ -3255,7 +3255,7 @@
      "price": 1190,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-lightspeed-blanc/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Bestmark",
@@ -3334,7 +3334,7 @@
      "price": 1290,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-plus-noir/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Techspace",
@@ -3795,7 +3795,7 @@
      "price": 1699,
      "url": "https://maxpc.ma/index.php/product/logitech-g-pro-x-superlight-2-dex-lightspeed-blanc/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "PCPortable",
@@ -3859,7 +3859,7 @@
      "domain": "setupgame.ma",
      "price": 499,
      "url": "https://setupgame.ma/produit/razer-deathadder-v2-x-hyperspeed/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -4002,7 +4002,7 @@
      "price": 790,
      "url": "https://maxpc.ma/index.php/product/razer-basilisk-v3-x-hyperspeed/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "AgaGaming",
@@ -4094,7 +4094,7 @@
      "domain": "setupgame.ma",
      "price": 499,
      "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Africa Gaming",
@@ -4235,7 +4235,7 @@
      "domain": "setupgame.ma",
      "price": 1299,
      "url": "https://setupgame.ma/produit/souris-gamer-razer-basilisk-v3-pro-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -4334,7 +4334,7 @@
      "domain": "setupgame.ma",
      "price": 1399,
      "url": "https://setupgame.ma/produit/souris-gamer-razer-cobra-pro-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -4461,7 +4461,7 @@
      "domain": "setupgame.ma",
      "price": 799,
      "url": "https://setupgame.ma/produit/razer-sans-fil-orochi-v2-blanc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -4519,7 +4519,7 @@
      "price": 1099,
      "url": "https://setupgame.ma/produit/souris-razer-naga-v2-hyperspeed-maroc/",
      "oos": true,
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -5042,7 +5042,7 @@
      "domain": "setupgame.ma",
      "price": 819,
      "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-haste-2-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
@@ -5113,7 +5113,7 @@
      "domain": "setupgame.ma",
      "price": 1099,
      "url": "https://setupgame.ma/produit/hyperx-pulsefire-haste-2-wireless-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -5191,7 +5191,7 @@
      "price": 649,
      "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-surge-rgb/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     }
    ],
    "stores_in_stock": 2,
@@ -5240,7 +5240,7 @@
      "domain": "setupgame.ma",
      "price": 259,
      "url": "https://setupgame.ma/produit/souris-gamer-hyperx-pulsefire-core-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
@@ -5283,7 +5283,7 @@
      "price": 390,
      "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-core/",
      "oos": true,
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "SmartMarket",
@@ -5461,7 +5461,7 @@
      "domain": "setupgame.ma",
      "price": 899,
      "url": "https://setupgame.ma/produit/souris-razer-basilisk-v3-35k-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -5546,7 +5546,7 @@
      "domain": "setupgame.ma",
      "price": 1849,
      "url": "https://setupgame.ma/produit/steelseries-aerox-5-wireless-maroc/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -5763,7 +5763,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 299,
-     "url": "https://setupgame.ma/produit/clavier-gamer-msi-forge-gk300-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-msi-forge-gk300-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -6128,7 +6129,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 419,
-     "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g213-prodigy/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g213-prodigy/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -6650,7 +6652,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 549,
-     "url": "https://setupgame.ma/produit/clavier-gamer-razer-ornata-v3-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-razer-ornata-v3-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -6749,7 +6752,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 949,
-     "url": "https://techspace.ma/products/hyperx-alloy-origins-60"
+     "url": "https://techspace.ma/products/hyperx-alloy-origins-60",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -6834,13 +6838,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 699,
-     "url": "https://techspace.ma/products/hyperx-alloy-origins"
+     "url": "https://techspace.ma/products/hyperx-alloy-origins",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 749,
-     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-pbt-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-pbt-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -6925,7 +6931,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 699,
-     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-core-pbt/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-hyperx-alloy-origins-core-pbt/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Osaka Gaming",
@@ -6959,7 +6966,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1199,
-     "url": "https://techspace.ma/products/hyperx-alloy-origins-core-pbt"
+     "url": "https://techspace.ma/products/hyperx-alloy-origins-core-pbt",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -7009,7 +7017,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/logitech-g-pro"
+     "url": "https://www.asus-store.ma/products/logitech-g-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -7029,7 +7038,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 999,
-     "url": "https://techspace.ma/products/logitech-g-pro"
+     "url": "https://techspace.ma/products/logitech-g-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -7122,7 +7132,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/logitech-g515-tkl-lightspeed-noir"
+     "url": "https://www.asus-store.ma/products/logitech-g515-tkl-lightspeed-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -7149,13 +7160,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 999,
-     "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g515-tkl-lightspeed/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-logitech-g515-tkl-lightspeed/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 999,
-     "url": "https://techspace.ma/products/logitech-g-g515-tkl-lightspeed-noir-tactile-version-azerty"
+     "url": "https://techspace.ma/products/logitech-g-g515-tkl-lightspeed-noir-tactile-version-azerty",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -7240,7 +7253,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1049,
-     "url": "https://www.asus-store.ma/products/razer-clavier-blackwidow-v3-tenkeyless-green-switch-rz03-03490500-r3f1"
+     "url": "https://www.asus-store.ma/products/razer-clavier-blackwidow-v3-tenkeyless-green-switch-rz03-03490500-r3f1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -7260,13 +7274,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1049,
-     "url": "https://setupgame.ma/produit/clavier-gamer-razer-blackwidow-v3-tkl/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-razer-blackwidow-v3-tkl/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1049,
-     "url": "https://techspace.ma/products/razer-blackwidow-v3-tkl-switches-razer-green"
+     "url": "https://techspace.ma/products/razer-blackwidow-v3-tkl-switches-razer-green",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -7344,7 +7360,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/razer-blackwidow-v4-x-switches-razer-green"
+     "url": "https://www.asus-store.ma/products/razer-blackwidow-v4-x-switches-razer-green",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -7364,13 +7381,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1299,
-     "url": "https://setupgame.ma/produit/clavier-switches-yellow-razer-blackwidow-v4-x/"
+     "url": "https://setupgame.ma/produit/clavier-switches-yellow-razer-blackwidow-v4-x/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/razer-blackwidow-v4-x-green-switch"
+     "url": "https://techspace.ma/products/razer-blackwidow-v4-x-green-switch",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -7469,7 +7488,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1799,
-     "url": "https://techspace.ma/products/logitech-g-g815-carbon-tactile-version"
+     "url": "https://techspace.ma/products/logitech-g-g815-carbon-tactile-version",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 8,
@@ -7513,7 +7533,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1499,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro-mini-noir"
+     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro-mini-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -7526,13 +7547,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1499,
-     "url": "https://setupgame.ma/produit/clavier-razer-huntsman-v3-pro-mini-noir-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-razer-huntsman-v3-pro-mini-noir-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1499,
-     "url": "https://techspace.ma/products/razer-huntsman-v3-pro-mini"
+     "url": "https://techspace.ma/products/razer-huntsman-v3-pro-mini",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
@@ -7624,7 +7647,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1899,
-     "url": "https://www.asus-store.ma/products/razer-blackwidow-v4-switches-razer-green"
+     "url": "https://www.asus-store.ma/products/razer-blackwidow-v4-switches-razer-green",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -7651,7 +7675,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1899,
-     "url": "https://setupgame.ma/produit/clavier-gamer-razer-blackwidow-v4-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-razer-blackwidow-v4-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SmartMarket",
@@ -7664,7 +7689,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1899,
-     "url": "https://techspace.ma/products/razer-blackwidow-v4-green-switch"
+     "url": "https://techspace.ma/products/razer-blackwidow-v4-green-switch",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -7715,7 +7741,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1949,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro"
+     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -7735,13 +7762,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1949,
-     "url": "https://setupgame.ma/produit/clavier-pro-razer-huntsman-v3-pro-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-pro-razer-huntsman-v3-pro-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1949,
-     "url": "https://techspace.ma/products/razer-huntsman-v3-pro"
+     "url": "https://techspace.ma/products/razer-huntsman-v3-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
@@ -7813,7 +7842,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 2499,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro-tkl"
+     "url": "https://www.asus-store.ma/products/razer-huntsman-v3-pro-tkl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -7826,7 +7856,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 2499,
-     "url": "https://setupgame.ma/produit/clavier-gamer-razer-huntsman-v3-pro-tkl-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-gamer-razer-huntsman-v3-pro-tkl-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -7897,7 +7928,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 3099,
-     "url": "https://www.asus-store.ma/products/razer-huntsman-v2-analog"
+     "url": "https://www.asus-store.ma/products/razer-huntsman-v2-analog",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -7910,7 +7942,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 3099,
-     "url": "https://setupgame.ma/produit/clavier-rgb-razer-huntsman-v2-analog-maroc/"
+     "url": "https://setupgame.ma/produit/clavier-rgb-razer-huntsman-v2-analog-maroc/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 4,
@@ -7953,13 +7986,16 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 149,
-     "url": "https://www.asus-store.ma/products/redragon-h231-scream-wired-gaming-headset"
+     "url": "https://www.asus-store.ma/products/redragon-h231-scream-wired-gaming-headset",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 149,
-     "url": "https://techspace.ma/products/redragon-h231-scream-wired-gaming-headset"
+     "url": "https://techspace.ma/products/redragon-h231-scream-wired-gaming-headset",
+     "oos": true,
+     "checked": "2026-12-17"
     },
     {
      "shop": "Redragon",
@@ -8009,13 +8045,16 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 299,
-     "url": "https://www.asus-store.ma/products/redragon-h510-lite-wired-gaming-headset"
+     "url": "https://www.asus-store.ma/products/redragon-h510-lite-wired-gaming-headset",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 299,
-     "url": "https://techspace.ma/products/redragon-h510-lite-wired-gaming-headset"
+     "url": "https://techspace.ma/products/redragon-h510-lite-wired-gaming-headset",
+     "oos": true,
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
@@ -8080,7 +8119,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 449,
-     "url": "https://www.asus-store.ma/products/logitech-g-g335-blanc"
+     "url": "https://www.asus-store.ma/products/logitech-g-g335-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -8142,13 +8182,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 449,
-     "url": "https://setupgame.ma/produit/casque-gaming-logitech-g335-maroc/"
+     "url": "https://setupgame.ma/produit/casque-gaming-logitech-g335-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/logitech-g-g335-blanc"
+     "url": "https://techspace.ma/products/logitech-g-g335-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Maydan",
@@ -8308,7 +8350,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 589,
-     "url": "https://www.asus-store.ma/products/hyperx-cloud-stinger-2-core-pour-playstation"
+     "url": "https://www.asus-store.ma/products/hyperx-cloud-stinger-2-core-pour-playstation",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -8360,7 +8403,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-x-pour-playstation-blanc"
+     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-x-pour-playstation-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -8373,7 +8417,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/razer-blackshark-v2-x-pour-playstation-blanc"
+     "url": "https://techspace.ma/products/razer-blackshark-v2-x-pour-playstation-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Africa Gaming",
@@ -8387,7 +8432,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 549,
-     "url": "https://agagaming.ma/products/razer-blackshark-v2-x-noir-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-blackshark-v2-x-noir-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "CasaConfig",
@@ -8486,19 +8532,22 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/redragon-h510-zeus-x-rgb-wired-gaming-headset"
+     "url": "https://agagaming.ma/products/redragon-h510-zeus-x-rgb-wired-gaming-headset",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/redragon-h510-zeus-x-rgb-wired-gaming-headset"
+     "url": "https://www.asus-store.ma/products/redragon-h510-zeus-x-rgb-wired-gaming-headset",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Redragon",
      "domain": "redragon.ma",
      "price": 549,
-     "url": "https://cmn5ki-8s.myshopify.com/products/redragon-h510-zeus-x-rgb-wired-gaming-headset"
+     "url": "https://cmn5ki-8s.myshopify.com/products/redragon-h510-zeus-x-rgb-wired-gaming-headset",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -8542,7 +8591,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 559,
-     "url": "https://www.asus-store.ma/products/corsair-hs35-v3-noir"
+     "url": "https://www.asus-store.ma/products/corsair-hs35-v3-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -8606,7 +8656,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 690,
-     "url": "https://agagaming.ma/products/hyperx-cloud-alpha-prix-maroc"
+     "url": "https://agagaming.ma/products/hyperx-cloud-alpha-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Electromall",
@@ -8664,13 +8715,15 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/msi-immerse-gh50"
+     "url": "https://www.asus-store.ma/products/msi-immerse-gh50",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 799,
-     "url": "https://techspace.ma/products/msi-immerse-gh50"
+     "url": "https://techspace.ma/products/msi-immerse-gh50",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -8777,16 +8830,25 @@
    ],
    "offers": [
     {
+     "shop": "Techspace",
+     "domain": "techspace.ma",
+     "price": 729,
+     "url": "https://techspace.ma/products/razer-kraken-v4-x",
+     "checked": "2026-12-17"
+    },
+    {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/razer-kraken-v4-x"
+     "url": "https://agagaming.ma/products/razer-kraken-v4-x",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 899,
-     "url": "https://www.asus-store.ma/products/razer-kraken-v4-x"
+     "url": "https://www.asus-store.ma/products/razer-kraken-v4-x",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -8817,12 +8879,6 @@
      "checked": "2026-12-17"
     },
     {
-     "shop": "Techspace",
-     "domain": "techspace.ma",
-     "price": 899,
-     "url": "https://techspace.ma/products/razer-kraken-v4-x"
-    },
-    {
      "shop": "ProGear",
      "domain": "progear.ma",
      "price": 999,
@@ -8840,7 +8896,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1099,
-     "url": "https://setupgame.ma/produit/casque-minecraft-razer-kraken-v4-x-maroc/"
+     "url": "https://setupgame.ma/produit/casque-minecraft-razer-kraken-v4-x-maroc/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 10,
@@ -8884,13 +8941,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 799,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-se-wired-gaming-noir"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-se-wired-gaming-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 799,
-     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-se-noir"
+     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-se-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -8917,7 +8976,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 799,
-     "url": "https://techspace.ma/products/logitech-g-pro-x-se-noir"
+     "url": "https://techspace.ma/products/logitech-g-pro-x-se-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Africa Gaming",
@@ -8983,13 +9043,14 @@
      "domain": "myordi.ma",
      "price": 950,
      "url": "https://myordi.ma/product/corsair-hs65-surround-wired-casque-gaming-ca/?attribute_pa_couleur=blanc",
-     "miss": 1
+     "miss": 2
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/corsair-hs65-surround-noir"
+     "url": "https://www.asus-store.ma/products/corsair-hs65-surround-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -9084,13 +9145,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 999,
-     "url": "https://agagaming.ma/products/razer-barracuda-x-quartz"
+     "url": "https://agagaming.ma/products/razer-barracuda-x-quartz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/razer-casque-sans-fil-barracuda-x-black-rz04-04430100-r3m1"
+     "url": "https://www.asus-store.ma/products/razer-casque-sans-fil-barracuda-x-black-rz04-04430100-r3m1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -9110,7 +9173,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 999,
-     "url": "https://setupgame.ma/produit/razer-barracuda-x-mercury/"
+     "url": "https://setupgame.ma/produit/razer-barracuda-x-mercury/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SmartMarket",
@@ -9123,7 +9187,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 999,
-     "url": "https://techspace.ma/products/razer-barracuda-x-2022-quartz-1"
+     "url": "https://techspace.ma/products/razer-barracuda-x-2022-quartz-1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -9181,13 +9246,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1199,
-     "url": "https://agagaming.ma/products/hyperx-cloud-stinger-2-wireless-prix-maroc"
+     "url": "https://agagaming.ma/products/hyperx-cloud-stinger-2-wireless-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1199,
-     "url": "https://techspace.ma/products/hyperx-cloud-stinger-2-wireless"
+     "url": "https://techspace.ma/products/hyperx-cloud-stinger-2-wireless",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -9232,7 +9299,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1099,
-     "url": "https://www.asus-store.ma/products/razer-casque-blackshark-v2-hyperspeed-rz04-04960100-r3m1"
+     "url": "https://www.asus-store.ma/products/razer-casque-blackshark-v2-hyperspeed-rz04-04960100-r3m1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -9252,19 +9320,22 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1099,
-     "url": "https://setupgame.ma/produit/casque-razer-blackshark-v2-hyperspeed-noir-maroc/"
+     "url": "https://setupgame.ma/produit/casque-razer-blackshark-v2-hyperspeed-noir-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1099,
-     "url": "https://techspace.ma/products/blackshark-v2-hyperspeed"
+     "url": "https://techspace.ma/products/blackshark-v2-hyperspeed",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1549,
-     "url": "https://agagaming.ma/products/blackshark-v2-hyperspeed"
+     "url": "https://agagaming.ma/products/blackshark-v2-hyperspeed",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9330,7 +9401,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1199,
-     "url": "https://www.asus-store.ma/products/hyperx-cloud-flight-2-wireless-blanc"
+     "url": "https://www.asus-store.ma/products/hyperx-cloud-flight-2-wireless-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -9343,13 +9415,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1199,
-     "url": "https://techspace.ma/products/hyperx-cloud-flight-2-wireless-noir"
+     "url": "https://techspace.ma/products/hyperx-cloud-flight-2-wireless-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1299,
-     "url": "https://setupgame.ma/produit/casque-hyperx-cloud-flight-2-wireless-blanc/"
+     "url": "https://setupgame.ma/produit/casque-hyperx-cloud-flight-2-wireless-blanc/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 4,
@@ -9400,13 +9474,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1149,
-     "url": "https://agagaming.ma/products/razer-barracuda-noir"
+     "url": "https://agagaming.ma/products/razer-barracuda-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1149,
-     "url": "https://www.asus-store.ma/products/razer-barracuda"
+     "url": "https://www.asus-store.ma/products/razer-barracuda",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -9419,13 +9495,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1149,
-     "url": "https://setupgame.ma/produit/casque-gamer-razer-barracuda-maroc/"
+     "url": "https://setupgame.ma/produit/casque-gamer-razer-barracuda-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1149,
-     "url": "https://techspace.ma/products/razer-barracuda-noir"
+     "url": "https://techspace.ma/products/razer-barracuda-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9505,13 +9583,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1299,
-     "url": "https://agagaming.ma/products/logitech-g733-lightspeed-rgb-white"
+     "url": "https://agagaming.ma/products/logitech-g733-lightspeed-rgb-white",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/logitech-g733-lightspeed-blanc"
+     "url": "https://www.asus-store.ma/products/logitech-g733-lightspeed-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9559,13 +9639,16 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1299,
-     "url": "https://setupgame.ma/produit/casque-gamer-logitech-g733-maroc/"
+     "url": "https://setupgame.ma/produit/casque-gamer-logitech-g733-maroc/",
+     "oos": true,
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/logitech-g733-lightspeed-bleu"
+     "url": "https://techspace.ma/products/logitech-g733-lightspeed-bleu",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -9616,13 +9699,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1989,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1989,
-     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir"
+     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -9635,7 +9720,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1989,
-     "url": "https://techspace.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir"
+     "url": "https://techspace.ma/products/logitech-g-pro-x-wireless-lightspeed-gaming-headset-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9729,7 +9815,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1999,
-     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-2-lightspeed-black"
+     "url": "https://www.asus-store.ma/products/logitech-g-pro-x-2-lightspeed-black",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9742,7 +9829,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1999,
-     "url": "https://techspace.ma/products/logitech-g-pro-x-2-lightspeed-blanc"
+     "url": "https://techspace.ma/products/logitech-g-pro-x-2-lightspeed-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Qwerty",
@@ -9762,7 +9850,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 2499,
-     "url": "https://agagaming.ma/products/logitech-g-pro-x-2-lightspeed-blanc"
+     "url": "https://agagaming.ma/products/logitech-g-pro-x-2-lightspeed-blanc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Inbit",
@@ -9828,13 +9917,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1999,
-     "url": "https://agagaming.ma/products/razer-kraken-v4"
+     "url": "https://agagaming.ma/products/razer-kraken-v4",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1999,
-     "url": "https://www.asus-store.ma/products/razer-kraken-v4-noir"
+     "url": "https://www.asus-store.ma/products/razer-kraken-v4-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Inbit",
@@ -9854,13 +9945,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1999,
-     "url": "https://setupgame.ma/produit/casque-wireless-razer-kraken-v4-maroc/"
+     "url": "https://setupgame.ma/produit/casque-wireless-razer-kraken-v4-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1999,
-     "url": "https://techspace.ma/products/razer-kraken-v4"
+     "url": "https://techspace.ma/products/razer-kraken-v4",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9933,7 +10026,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 2299,
-     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-pro-2023-noir"
+     "url": "https://www.asus-store.ma/products/razer-blackshark-v2-pro-2023-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -9985,7 +10079,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 2549,
-     "url": "https://www.asus-store.ma/products/razer-barracuda-pro"
+     "url": "https://www.asus-store.ma/products/razer-barracuda-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -9998,7 +10093,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 2549,
-     "url": "https://techspace.ma/products/razer-barracuda-pro"
+     "url": "https://techspace.ma/products/razer-barracuda-pro",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -10044,7 +10140,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 2699,
-     "url": "https://www.asus-store.ma/products/razer-blackshark-v3-pro"
+     "url": "https://www.asus-store.ma/products/razer-blackshark-v3-pro",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Maydan",
@@ -10065,7 +10162,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 2699,
-     "url": "https://techspace.ma/products/razer-blackshark-v3-pro-noir"
+     "url": "https://techspace.ma/products/razer-blackshark-v3-pro-noir",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 4,
@@ -10124,13 +10222,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 4499,
-     "url": "https://agagaming.ma/products/razer-kraken-v4-pro-noir"
+     "url": "https://agagaming.ma/products/razer-kraken-v4-pro-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 4499,
-     "url": "https://www.asus-store.ma/products/razer-kraken-v4-pro-noir"
+     "url": "https://www.asus-store.ma/products/razer-kraken-v4-pro-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -10143,7 +10243,9 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 4499,
-     "url": "https://techspace.ma/products/razer-kraken-v4-pro-noir"
+     "url": "https://techspace.ma/products/razer-kraken-v4-pro-noir",
+     "oos": true,
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -10199,19 +10301,23 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 129,
-     "url": "https://agagaming.ma/products/xtrmlab-x-03-pad-xxl"
+     "url": "https://agagaming.ma/products/xtrmlab-x-03-pad-xxl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 129,
-     "url": "https://www.asus-store.ma/products/xtrmlab-x-03-pad-xxl"
+     "url": "https://www.asus-store.ma/products/xtrmlab-x-03-pad-xxl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 129,
-     "url": "https://techspace.ma/products/xtrmlab-x-03-pad-xxl"
+     "url": "https://techspace.ma/products/xtrmlab-x-03-pad-xxl",
+     "oos": true,
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -10259,7 +10365,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 199,
-     "url": "https://setupgame.ma/produit/tapis-gamer-razer-pro-glide-maroc/"
+     "url": "https://setupgame.ma/produit/tapis-gamer-razer-pro-glide-maroc/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 2,
@@ -10307,7 +10414,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 199,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-l"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-l",
+     "checked": "2026-12-17"
     },
     {
      "shop": "GamingLab",
@@ -10356,19 +10464,22 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 229,
-     "url": "https://agagaming.ma/products/redragon-p032-flick-xl-1"
+     "url": "https://agagaming.ma/products/redragon-p032-flick-xl-1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 229,
-     "url": "https://www.asus-store.ma/products/redragon-p032-flick-xl"
+     "url": "https://www.asus-store.ma/products/redragon-p032-flick-xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 229,
-     "url": "https://techspace.ma/products/redragon-p032-flick-xl"
+     "url": "https://techspace.ma/products/redragon-p032-flick-xl",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -10444,13 +10555,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 249,
-     "url": "https://techspace.ma/products/logitech-g440-hard-gaming-mouse-pad"
+     "url": "https://techspace.ma/products/logitech-g440-hard-gaming-mouse-pad",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 290,
-     "url": "https://www.maydan.ma/products/souris-logitech-g440-gaming-943-000792"
+     "url": "https://www.maydan.ma/products/souris-logitech-g440-gaming-943-000792",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -10506,7 +10619,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 269,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-xl"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
@@ -10526,13 +10640,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 299,
-     "url": "https://setupgame.ma/produit/tapis-gamer-hyperx-pulsefire-mat-xl-maroc/"
+     "url": "https://setupgame.ma/produit/tapis-gamer-hyperx-pulsefire-mat-xl-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 349,
-     "url": "https://agagaming.ma/products/hyperx-pulsefire-mat-xl"
+     "url": "https://agagaming.ma/products/hyperx-pulsefire-mat-xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -10587,13 +10703,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 299,
-     "url": "https://agagaming.ma/products/razer-gigantus-v2-large"
+     "url": "https://agagaming.ma/products/razer-gigantus-v2-large",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 299,
-     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-large"
+     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-large",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -10613,7 +10731,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 299,
-     "url": "https://techspace.ma/products/razer-gigantus-v2-large"
+     "url": "https://techspace.ma/products/razer-gigantus-v2-large",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Myordi",
@@ -10662,7 +10781,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 349,
-     "url": "https://agagaming.ma/products/nzxt-mxl900-grey-prix-maroc"
+     "url": "https://agagaming.ma/products/nzxt-mxl900-grey-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
@@ -10711,19 +10831,22 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 349,
-     "url": "https://agagaming.ma/products/redragon-p040-flick-3xl"
+     "url": "https://agagaming.ma/products/redragon-p040-flick-3xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 349,
-     "url": "https://www.asus-store.ma/products/redragon-p040-flick-3xl"
+     "url": "https://www.asus-store.ma/products/redragon-p040-flick-3xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 349,
-     "url": "https://techspace.ma/products/redragon-p040-flick-3xl"
+     "url": "https://techspace.ma/products/redragon-p040-flick-3xl",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -10813,13 +10936,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 399,
-     "url": "https://techspace.ma/products/logitech-g640-cloth-gaming-mouse-pad"
+     "url": "https://techspace.ma/products/logitech-g640-cloth-gaming-mouse-pad",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 490,
-     "url": "https://www.maydan.ma/products/souris-logitech-g640-gaming-943-000799"
+     "url": "https://www.maydan.ma/products/souris-logitech-g640-gaming-943-000799",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 9,
@@ -10868,7 +10993,8 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 399,
-     "url": "https://setupgame.ma/produit/tapis-gamer-razer-pro-glide-xxl-maroc/"
+     "url": "https://setupgame.ma/produit/tapis-gamer-razer-pro-glide-xxl-maroc/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 2,
@@ -10909,13 +11035,15 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 399,
-     "url": "https://www.asus-store.ma/products/razer-strider-quartz-large"
+     "url": "https://www.asus-store.ma/products/razer-strider-quartz-large",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 399,
-     "url": "https://setupgame.ma/produit/tapis-quartz-razer-strider-large/"
+     "url": "https://setupgame.ma/produit/tapis-quartz-razer-strider-large/",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 2,
@@ -11019,13 +11147,15 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 449,
-     "url": "https://techspace.ma/products/logitech-g-g740"
+     "url": "https://techspace.ma/products/logitech-g-g740",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 490,
-     "url": "https://www.maydan.ma/products/tapis-de-souris-logitech-g740-gaming-943-000806"
+     "url": "https://www.maydan.ma/products/tapis-de-souris-logitech-g740-gaming-943-000806",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 11,
@@ -11074,7 +11204,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 489,
-     "url": "https://agagaming.ma/products/logitech-g840-xl-gaming-mouse-pad-prix-maroc"
+     "url": "https://agagaming.ma/products/logitech-g840-xl-gaming-mouse-pad-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
@@ -11122,7 +11253,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 489,
-     "url": "https://techspace.ma/products/logitech-g840-xl-gaming-mouse-pad"
+     "url": "https://techspace.ma/products/logitech-g840-xl-gaming-mouse-pad",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -11171,13 +11303,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 499,
-     "url": "https://agagaming.ma/products/razer-gigantus-v2-xxl-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-gigantus-v2-xxl-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 499,
-     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-xxl"
+     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-xxl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -11203,7 +11337,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/razer-gigantus-v2-xxl"
+     "url": "https://techspace.ma/products/razer-gigantus-v2-xxl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Inbit",
@@ -11273,7 +11408,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 499,
-     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-xxl"
+     "url": "https://techspace.ma/products/hyperx-pulsefire-mat-xxl",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 2,
@@ -11315,7 +11451,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 599,
-     "url": "https://www.asus-store.ma/products/razer-firefly-v2-chroma"
+     "url": "https://www.asus-store.ma/products/razer-firefly-v2-chroma",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -11334,7 +11471,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 599,
-     "url": "https://techspace.ma/products/razer-firefly-v2-chroma"
+     "url": "https://techspace.ma/products/razer-firefly-v2-chroma",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 4,
@@ -11383,13 +11521,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 699,
-     "url": "https://agagaming.ma/products/razer-gigantus-v2-3xl-prix-maroc"
+     "url": "https://agagaming.ma/products/razer-gigantus-v2-3xl-prix-maroc",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 699,
-     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-3xl"
+     "url": "https://www.asus-store.ma/products/razer-tapis-de-souris-gigantus-v2-3xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SetupGame",
@@ -11452,7 +11592,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 899,
-     "url": "https://www.asus-store.ma/products/razer-goliathus-chroma-extended-xl"
+     "url": "https://www.asus-store.ma/products/razer-goliathus-chroma-extended-xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "SetupGame",
@@ -11508,7 +11649,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1399,
-     "url": "https://www.asus-store.ma/products/razer-goliathus-chroma-3xl"
+     "url": "https://www.asus-store.ma/products/razer-goliathus-chroma-3xl",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -11571,13 +11713,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 899,
-     "url": "https://agagaming.ma/products/aoc-24b30h3-23-8-ips-120hz-1ms-fhd"
+     "url": "https://agagaming.ma/products/aoc-24b30h3-23-8-ips-120hz-1ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 899,
-     "url": "https://www.asus-store.ma/products/aoc-24b30h3-238-ips-120hz-1ms-fhd"
+     "url": "https://www.asus-store.ma/products/aoc-24b30h3-238-ips-120hz-1ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -11597,7 +11741,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 899,
-     "url": "https://techspace.ma/products/aoc-24b30h3-23-8-ips-120hz-1ms-noir"
+     "url": "https://techspace.ma/products/aoc-24b30h3-23-8-ips-120hz-1ms-noir",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Myordi",
@@ -11673,13 +11818,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1099,
-     "url": "https://agagaming.ma/products/msi-pro-mp251-e14l-24-5-ips-1ms-144hz"
+     "url": "https://agagaming.ma/products/msi-pro-mp251-e14l-24-5-ips-1ms-144hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1099,
-     "url": "https://www.asus-store.ma/products/msi-pro-mp251-e14l-24-5-ips-1ms-144hz"
+     "url": "https://www.asus-store.ma/products/msi-pro-mp251-e14l-24-5-ips-1ms-144hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -11754,7 +11901,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1049,
-     "url": "https://agagaming.ma/products/benq-mobiuz-ex240n-23-8-165hz"
+     "url": "https://agagaming.ma/products/benq-mobiuz-ex240n-23-8-165hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -11825,13 +11973,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 999,
-     "url": "https://agagaming.ma/products/aoc-24b36x-23-8-ips-144hz-0-5ms"
+     "url": "https://agagaming.ma/products/aoc-24b36x-23-8-ips-144hz-0-5ms",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 999,
-     "url": "https://www.asus-store.ma/products/aoc-24b36x-238-144hz-ips-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/aoc-24b36x-238-144hz-ips-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -11858,7 +12008,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 999,
-     "url": "https://techspace.ma/products/aoc-24b36x-23-8-ips-144hz-0-5ms"
+     "url": "https://techspace.ma/products/aoc-24b36x-23-8-ips-144hz-0-5ms",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 8,
@@ -11915,7 +12066,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1199,
-     "url": "https://www.asus-store.ma/products/xtrmlab-xk25g24iff-24-5-240hz-fast-ips"
+     "url": "https://www.asus-store.ma/products/xtrmlab-xk25g24iff-24-5-240hz-fast-ips",
+     "checked": "2026-12-17"
     },
     {
      "shop": "CasaConfig",
@@ -11978,7 +12130,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1199,
-     "url": "https://www.asus-store.ma/products/gigabyte-moniteur-gigabyte-gs25f2-25-ss-ips-1ms-200hz"
+     "url": "https://www.asus-store.ma/products/gigabyte-moniteur-gigabyte-gs25f2-25-ss-ips-1ms-200hz",
+     "checked": "2026-12-17"
     }
    ],
    "stores_in_stock": 3,
@@ -12020,13 +12173,15 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1249,
-     "url": "https://www.asus-store.ma/products/msi-mag-255f-e20-245-200hz-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/msi-mag-255f-e20-245-200hz-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1299,
-     "url": "https://agagaming.ma/products/msi-mag-255f-e20-24-5-fast-ips-200hz"
+     "url": "https://agagaming.ma/products/msi-mag-255f-e20-24-5-fast-ips-200hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
@@ -12076,7 +12231,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1249,
-     "url": "https://www.asus-store.ma/products/aoc-27b36x-27-ips-144hz-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/aoc-27b36x-27-ips-144hz-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -12103,7 +12259,9 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1249,
-     "url": "https://techspace.ma/products/aoc-27b36x-27-ips-144hz-0-5ms"
+     "url": "https://techspace.ma/products/aoc-27b36x-27-ips-144hz-0-5ms",
+     "oos": true,
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -12167,13 +12325,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1299,
-     "url": "https://agagaming.ma/products/msi-mag-245f-x24-24-rapid-ips-240hz"
+     "url": "https://agagaming.ma/products/msi-mag-245f-x24-24-rapid-ips-240hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/msi-mag-245f-x24-238-fast-ips-240hz-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/msi-mag-245f-x24-238-fast-ips-240hz-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Lehardware",
@@ -12213,7 +12373,8 @@
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 1390,
-     "url": "https://www.maydan.ma/products/moniteur-msi-mag-245f-x24-9s6-3bc81m-001"
+     "url": "https://www.maydan.ma/products/moniteur-msi-mag-245f-x24-9s6-3bc81m-001",
+     "checked": "2026-12-17"
     },
     {
      "shop": "ProGear",
@@ -12263,7 +12424,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1299,
-     "url": "https://www.asus-store.ma/products/aoc-24g50z-238-260hz-03ms-fast-ips-fhd"
+     "url": "https://www.asus-store.ma/products/aoc-24g50z-238-260hz-03ms-fast-ips-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -12276,7 +12438,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1299,
-     "url": "https://techspace.ma/products/aoc-24g50z-23-8-fast-ips-0-3ms-260hz"
+     "url": "https://techspace.ma/products/aoc-24g50z-23-8-fast-ips-0-3ms-260hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -12340,7 +12503,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1349,
-     "url": "https://www.asus-store.ma/products/msi-pro-mp275-e14l-27-ips-1ms-144hz"
+     "url": "https://www.asus-store.ma/products/msi-pro-mp275-e14l-27-ips-1ms-144hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -12431,7 +12595,8 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1699,
-     "url": "https://agagaming.ma/products/aoc-27g4e-27-fast-ips-180-hz"
+     "url": "https://agagaming.ma/products/aoc-27g4e-27-fast-ips-180-hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Composants",
@@ -12546,13 +12711,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1549,
-     "url": "https://agagaming.ma/products/msi-mag-272f-x24-27-rapid-ips-240hz"
+     "url": "https://agagaming.ma/products/msi-mag-272f-x24-27-rapid-ips-240hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1549,
-     "url": "https://www.asus-store.ma/products/msi-mag-272f-x24-27-240hz-05ms-fast-ips-fhd"
+     "url": "https://www.asus-store.ma/products/msi-mag-272f-x24-27-240hz-05ms-fast-ips-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -12572,7 +12739,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1549,
-     "url": "https://techspace.ma/products/msi-mag-272f-x24-27-rapid-ips-240hz"
+     "url": "https://techspace.ma/products/msi-mag-272f-x24-27-rapid-ips-240hz",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCPortable",
@@ -12622,7 +12790,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1599,
-     "url": "https://www.asus-store.ma/products/aoc-c27g42e-27-fast-va-180hz-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/aoc-c27g42e-27-fast-va-180hz-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "AgaGaming",
@@ -12718,7 +12887,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1699,
-     "url": "https://www.asus-store.ma/products/samsung-ls24dg300euxen-odyssey-g3-g30d-24-va-180hz-1ms-fhd"
+     "url": "https://www.asus-store.ma/products/samsung-ls24dg300euxen-odyssey-g3-g30d-24-va-180hz-1ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCStore",
@@ -12783,7 +12953,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1799,
-     "url": "https://www.asus-store.ma/products/msi-mag-276cxf-27-280hz-05ms-fhd"
+     "url": "https://www.asus-store.ma/products/msi-mag-276cxf-27-280hz-05ms-fhd",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Espace Gamers",
@@ -12810,13 +12981,15 @@
      "shop": "SetupGame",
      "domain": "setupgame.ma",
      "price": 1799,
-     "url": "https://setupgame.ma/produit/moniteur-msi-mag-276cxf-280hz-maroc/"
+     "url": "https://setupgame.ma/produit/moniteur-msi-mag-276cxf-280hz-maroc/",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 1799,
-     "url": "https://techspace.ma/products/msi-mag-276cxf-27-280hz-0-5ms-fhd-curved"
+     "url": "https://techspace.ma/products/msi-mag-276cxf-27-280hz-0-5ms-fhd-curved",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Osaka Gaming",
@@ -12843,7 +13016,8 @@
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 1990,
-     "url": "https://www.maydan.ma/products/moniteur-msi-mag-276cxf-9s6-3ce01m-039"
+     "url": "https://www.maydan.ma/products/moniteur-msi-mag-276cxf-9s6-3ce01m-039",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Composants",
@@ -12923,13 +13097,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1799,
-     "url": "https://agagaming.ma/products/xtrmlab-x27g240iq-27-240hz-fast-ips-2k"
+     "url": "https://agagaming.ma/products/xtrmlab-x27g240iq-27-240hz-fast-ips-2k",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1799,
-     "url": "https://www.asus-store.ma/products/xtrmlab-x27g240iq-27-240hz-fast-ips-2k"
+     "url": "https://www.asus-store.ma/products/xtrmlab-x27g240iq-27-240hz-fast-ips-2k",
+     "checked": "2026-12-17"
     },
     {
      "shop": "CasaConfig",
@@ -12994,14 +13170,15 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1899,
-     "url": "https://www.asus-store.ma/products/aoc-ecran-pc-gaming-27-q27g11e"
+     "url": "https://www.asus-store.ma/products/aoc-ecran-pc-gaming-27-q27g11e",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
      "domain": "idergame.ma",
      "price": 1899,
      "url": "https://idergame.ma/produit/aoc-q27g11e-27%e2%80%b3-180hz-0-5ms-fast-ips-2k/",
-     "miss": 1
+     "miss": 2
     }
    ],
    "stores_in_stock": 3,
@@ -13045,13 +13222,15 @@
      "shop": "AgaGaming",
      "domain": "agagaming.ma",
      "price": 1899,
-     "url": "https://agagaming.ma/products/msi-mag-274qf-e20-27-fast-ips-0-5ms-200hz-2k-1"
+     "url": "https://agagaming.ma/products/msi-mag-274qf-e20-27-fast-ips-0-5ms-200hz-2k-1",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 1899,
-     "url": "https://www.asus-store.ma/products/msi-mag-274qf-e20-27-fast-ips-200hz-05ms-2k"
+     "url": "https://www.asus-store.ma/products/msi-mag-274qf-e20-27-fast-ips-200hz-05ms-2k",
+     "checked": "2026-12-17"
     },
     {
      "shop": "PCPortable",
@@ -13182,7 +13361,8 @@
      "shop": "Asus Store",
      "domain": "asus-store.ma",
      "price": 2699,
-     "url": "https://www.asus-store.ma/products/msi-mag-32c6x-32-250hz-curved"
+     "url": "https://www.asus-store.ma/products/msi-mag-32c6x-32-250hz-curved",
+     "checked": "2026-12-17"
     },
     {
      "shop": "IderGame",
@@ -13195,7 +13375,8 @@
      "shop": "Maydan",
      "domain": "maydan.ma",
      "price": 2699,
-     "url": "https://www.maydan.ma/products/msi-mag-32c6x-32-250hz-curved"
+     "url": "https://www.maydan.ma/products/msi-mag-32c6x-32-250hz-curved",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Osaka Gaming",
@@ -13215,7 +13396,8 @@
      "shop": "Techspace",
      "domain": "techspace.ma",
      "price": 2699,
-     "url": "https://techspace.ma/products/msi-mag-32c6x-32-250hz-curved"
+     "url": "https://techspace.ma/products/msi-mag-32c6x-32-250hz-curved",
+     "checked": "2026-12-17"
     },
     {
      "shop": "Bestmark",
