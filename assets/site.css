@@ -103,8 +103,8 @@ button,input,select{font:inherit;color:inherit}
 .pick .pl b{color:#151515}
 .pick h2{font-size:clamp(20px,1.8vw,26px);font-weight:600;margin-top:4px;color:#151515}
 .pick .rt{margin-top:8px}
-.pick .note{border-color:#c9c9c9;color:#151515}
-.pick .stars{background:linear-gradient(90deg,#2d2d2d calc(var(--v)/5*100%),#c9c9c9 0);-webkit-background-clip:text;background-clip:text}
+.pick .note,.setup .note{border-color:#c9c9c9;color:#151515}
+.pick .stars,.setup .stars{background:linear-gradient(90deg,#2d2d2d calc(var(--v)/5*100%),#c9c9c9 0);-webkit-background-clip:text;background-clip:text}
 .pick .why{margin-top:10px;font-size:15px}
 .pick .pp{margin-top:12px;font-size:14.5px}
 .pick .pp b{font-size:clamp(24px,2vw,30px);color:#f26b00;margin:0 4px}
