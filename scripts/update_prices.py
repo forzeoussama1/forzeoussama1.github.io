@@ -122,17 +122,27 @@ def main():
             dom = o.get("domain") or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", o["url"])
             if dom not in SKIP_DOMAINS:
                 jobs.setdefault(dom, []).append(o["url"])
+    for dom, urls in jobs.items():                 # if time runs out, a different part is missed each day
+        r = today.toordinal() % len(urls)
+        jobs[dom] = urls[r:] + urls[:r]
     results, t0 = {}, time.time()
 
     def run_shop(urls):
+        gap = 1.5                                  # seconds between two pages of the same shop
         for u in urls:
-            if time.time() - t0 > TIME_BUDGET:
-                return
-            try:
-                results[u] = ("ok", read_offer(fetch(u)))
-            except Exception as ex:
-                results[u] = ("err", ex)
-            time.sleep(0.4)
+            for attempt in range(3):
+                if time.time() - t0 > TIME_BUDGET:
+                    return
+                try:
+                    results[u] = ("ok", read_offer(fetch(u)))
+                    break
+                except Exception as ex:
+                    results[u] = ("err", ex)
+                    if getattr(ex, "code", None) != 429:
+                        break
+                    gap = min(gap * 2, 12)         # the shop asks us to slow down: wait, then go slower
+                    time.sleep(20 * (attempt + 1))
+            time.sleep(gap)
 
     with ThreadPoolExecutor(max_workers=12) as pool:
         list(pool.map(run_shop, jobs.values()))
