@@ -1,30 +1,472 @@
 {
- "date": "2026-12-16",
- "applied": [],
+ "date": "2026-12-17",
+ "applied": [
+  {
+   "product": "g30d",
+   "name": "Samsung Odyssey G3 (G30D)",
+   "shop": "Electromall",
+   "from": 1809,
+   "to": 1690
+  },
+  {
+   "product": "g30d",
+   "name": "Samsung Odyssey G3 (G30D)",
+   "shop": "Pcmaster",
+   "from": 2051,
+   "to": 1743
+  },
+  {
+   "product": "gk300",
+   "name": "MSI Forge GK300",
+   "shop": "PCStore",
+   "from": 329,
+   "to": 299
+  }
+ ],
  "out_of_stock": [
   {
-   "product": "dae",
-   "name": "Razer DeathAdder Essential",
-   "shop": "Espace Gamers"
+   "product": "24b30h3",
+   "name": "AOC 24B30H3",
+   "shop": "Africa Gaming"
   },
   {
-   "product": "nagav2",
-   "name": "Razer Naga V2 HyperSpeed",
-   "shop": "SetupGame"
+   "product": "24b36x",
+   "name": "AOC 24B36X",
+   "shop": "Africa Gaming"
   },
   {
-   "product": "nagav2",
-   "name": "Razer Naga V2 HyperSpeed",
-   "shop": "PCStore"
+   "product": "barracudax",
+   "name": "Razer Barracuda X",
+   "shop": "Africa Gaming"
+  },
+  {
+   "product": "bsv2x",
+   "name": "Razer BlackShark V2 X",
+   "shop": "Africa Gaming"
+  },
+  {
+   "product": "bsv3pro",
+   "name": "Razer BlackShark V3 Pro",
+   "shop": "Maydan"
+  },
+  {
+   "product": "cloud2",
+   "name": "HyperX Cloud II",
+   "shop": "Electromall"
+  },
+  {
+   "product": "cloudalpha",
+   "name": "HyperX Cloud Alpha",
+   "shop": "Electromall"
+  },
+  {
+   "product": "k552",
+   "name": "Redragon K552 Kumara",
+   "shop": "Lehardware"
+  },
+  {
+   "product": "k556",
+   "name": "Redragon K556 Devarajas",
+   "shop": "Lehardware"
+  },
+  {
+   "product": "k616",
+   "name": "Redragon K616 Fizz Pro",
+   "shop": "Lehardware"
+  },
+  {
+   "product": "k617",
+   "name": "Redragon K617 Fizz",
+   "shop": "AgaGaming"
+  },
+  {
+   "product": "k673",
+   "name": "Redragon K673 Pro",
+   "shop": "Techspace"
   }
  ],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
   {
+   "product": "245f",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "245f",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "245f",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "245f",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b30h3",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b30h3",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b30h3",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b36x",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b36x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24b36x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24g50z",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "24g50z",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "255f",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "255f",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "272f",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "272f",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "272f",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "274qf",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "274qf",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "276cxf",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "276cxf",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "276cxf",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "276cxf",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "27b36x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "27b36x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "27g4e",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "32c6x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "32c6x",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "32c6x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "aerox5",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "ao60",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "aocore",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "aocore",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "aopbt",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "aopbt",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracuda",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracuda",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracuda",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracuda",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudapro",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudapro",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudax",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudax",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudax",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "barracudax",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv3",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv335k",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv3pro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "basx",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "bsv2hs",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2hs",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2hs",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2hs",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2pro",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv2x",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv3pro",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bsv3pro",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv3tkl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv3tkl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv3tkl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "bwv4x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "c27g42e",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cloud3",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "cloud3",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "cloudalpha",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cloudflight2",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cloudflight2",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cloudflight2",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cobra",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "cobra",
@@ -32,9 +474,19 @@
    "why": "no product data on page"
   },
   {
+   "product": "cobrapro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "dae",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "dav2x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "dav3",
@@ -44,42 +496,82 @@
   {
    "product": "dav3hs",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "dav3hs",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "dav3pro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "dav4p",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "dav4p",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "ex240n",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "firefly",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "firefly",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "firefly",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
   },
   {
    "product": "g102",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "g102",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "g213",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g240",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "g240",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
   },
   {
    "product": "g305",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "g305",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "g305",
@@ -87,19 +579,74 @@
    "why": "no product data on page"
   },
   {
+   "product": "g309",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g30d",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g335",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g335",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g335",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g413",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "g413",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g413",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "g440",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g440",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "g502h",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "g502h",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "g502h",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "g502x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "g502x",
@@ -122,9 +669,164 @@
    "why": "no product data on page"
   },
   {
+   "product": "g515",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g515",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g515",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g640",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g640",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g733",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g733",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g733",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g733",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g740",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g740",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g815",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g840",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g840",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gh50",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gh50",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gig",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "gig",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "gig3xl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gig3xl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gig3xl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigxxl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigxxl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigxxl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gigxxl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gk110",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "gk110",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "gk300",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "gm100",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "gm100",
@@ -137,6 +839,211 @@
    "why": "no product data on page"
   },
   {
+   "product": "goliath3xl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "goliath3xl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "goliathx",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "goliathx",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpro2",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpro_kb",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpro_kb",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx2",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx2",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpx2",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpxwl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpxwl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gpxwl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gs25f2",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h231",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h231",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h510",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h510",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h510",
+   "shop": "Redragon",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h510l",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "h510l",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "haste2wl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hmini",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "hmini",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "hs35",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hs65",
+   "shop": "Myordi",
+   "why": "no product data on page"
+  },
+  {
+   "product": "hs65",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv2a",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv2a",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3p",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3p",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3p",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3pm",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3pm",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3pm",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3ptkl",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hv3ptkl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hxcore",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "hxcore",
    "shop": "MaxPC",
    "why": "no product data on page"
@@ -147,19 +1054,234 @@
    "why": "no product data on page"
   },
   {
+   "product": "krakenv4",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4pro",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4pro",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "krakenv4pro",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kv3x",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "kv3x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kv3x",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "kv4x",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kv4x",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kv4x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kv4x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "kxl",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "kxl",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "mag245",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "mag245",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "mp251",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "mp251",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "mp251",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "mp275",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "mp275",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "mxl900",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "nagav2",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "ornv3",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "orochi",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p032",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p032",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p032",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p040",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p040",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "p040",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pmatl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pmatxl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pmatxl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pmatxl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pmatxxl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "proglide",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "proglidexxl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "pulsefire",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "q27g11e",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "q27g11e",
+   "shop": "IderGame",
+   "why": "no product data on page"
+  },
+  {
    "product": "r1",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "sl2",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "sl2",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "sl2dex",
@@ -167,16 +1289,91 @@
    "why": "no product data on page"
   },
   {
+   "product": "stinger2",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "stinger2wl",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "stinger2wl",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "strider",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "strider",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "studio",
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "studio",
+   "shop": "NextLevel PC",
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "studio",
+   "shop": "MaxPC",
+   "why": "no product data on page"
+  },
+  {
    "product": "viper",
    "shop": "UltraPC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
   },
   {
    "product": "viper",
    "shop": "NextLevel PC",
-   "why": "HTTPError"
+   "why": "HTTPError 403"
+  },
+  {
+   "product": "x27g240iq",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "x27g240iq",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "x2ss",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "xk25g24",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "xtrmx03",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "xtrmx03",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "xtrmx03",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
   }
  ],
- "checked": 346,
- "read": 315
+ "checked": 1079,
+ "read": 822
 }
