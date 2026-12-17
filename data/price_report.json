@@ -1,44 +1,24 @@
 {
  "date": "2026-12-17",
- "applied": [
-  {
-   "product": "kv4x",
-   "name": "Razer Kraken V4 X",
-   "shop": "Techspace",
-   "from": 899,
-   "to": 729
-  }
- ],
+ "applied": [],
  "out_of_stock": [
   {
-   "product": "27b36x",
-   "name": "AOC 27B36X",
-   "shop": "Techspace"
+   "product": "g502x",
+   "name": "Logitech G502 X",
+   "shop": "Myordi",
+   "why": "no product data on page"
   },
   {
-   "product": "g733",
-   "name": "Logitech G733 Lightspeed",
-   "shop": "SetupGame"
+   "product": "hs65",
+   "name": "Corsair HS65 Surround",
+   "shop": "Myordi",
+   "why": "no product data on page"
   },
   {
-   "product": "h231",
-   "name": "Redragon H231 Scream",
-   "shop": "Techspace"
-  },
-  {
-   "product": "h510l",
-   "name": "Redragon H510 Lite",
-   "shop": "Techspace"
-  },
-  {
-   "product": "krakenv4pro",
-   "name": "Razer Kraken V4 Pro",
-   "shop": "Techspace"
-  },
-  {
-   "product": "xtrmx03",
-   "name": "XTRMLAB X-03 Pad XXL",
-   "shop": "Techspace"
+   "product": "q27g11e",
+   "name": "AOC Q27G11E",
+   "shop": "IderGame",
+   "why": "no product data on page"
   }
  ],
  "back_in_stock": [],
@@ -85,6 +65,11 @@
    "why": "HTTPError 403"
   },
   {
+   "product": "dav3pro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "dav4p",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -130,9 +115,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "g309",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
+   "product": "g30d",
+   "shop": "Pcmaster",
+   "why": "TimeoutError"
   },
   {
    "product": "g413",
@@ -221,18 +206,8 @@
   },
   {
    "product": "gm300",
-   "shop": "IderGame",
-   "why": "HTTPError 522"
-  },
-  {
-   "product": "gm300",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "gpro2",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "hmini",
@@ -343,6 +318,11 @@
    "product": "viper",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
+  },
+  {
+   "product": "x2ss",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   }
  ],
  "checked": 1071,

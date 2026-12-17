@@ -59,7 +59,7 @@
      "price": 220,
      "url": "https://maxpc.ma/index.php/product/msi-forge-gm100/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     }
    ],
    "stores_in_stock": 5,
@@ -328,7 +328,7 @@
      "price": 299,
      "url": "https://maxpc.ma/index.php/product/razer-deathadder-essential/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "Osaka Gaming",
@@ -531,7 +531,7 @@
      "price": 799,
      "url": "https://maxpc.ma/index.php/product/razer-deathadder-v3/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "PCPortable",
@@ -1123,7 +1123,7 @@
      "price": 190,
      "url": "https://maxpc.ma/index.php/product/logitech-mouse-pad-studio-series-blue/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     }
    ],
    "stores_in_stock": 10,
@@ -1511,7 +1511,7 @@
      "price": 399,
      "url": "https://maxpc.ma/index.php/product/logitech-g305-lightspeed-wireless-gaming-mouse-black/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "Osaka Gaming",
@@ -1696,7 +1696,7 @@
      "price": 490,
      "url": "https://maxpc.ma/index.php/product/logitech-g502-hero/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "GamingLab",
@@ -2024,7 +2024,7 @@
      "price": 149,
      "url": "https://maxpc.ma/index.php/product/msi-forge-gm300/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "Myordi",
@@ -2153,7 +2153,7 @@
      "price": 490,
      "url": "https://maxpc.ma/index.php/product/razer-cobra/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "AgaGaming",
@@ -3190,7 +3190,7 @@
      "price": 690,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "GamingLab",
@@ -3204,7 +3204,8 @@
      "domain": "myordi.ma",
      "price": 799,
      "url": "https://myordi.ma/product/logitech-g502-x-gaming-souris-hero-25k-910-006136/",
-     "miss": 2
+     "miss": 3,
+     "oos": true
     }
    ],
    "stores_in_stock": 15,
@@ -3255,7 +3256,7 @@
      "price": 1190,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-lightspeed-blanc/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "Bestmark",
@@ -3334,7 +3335,7 @@
      "price": 1290,
      "url": "https://maxpc.ma/index.php/product/logitech-g-g502x-plus-noir/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "Techspace",
@@ -3498,7 +3499,7 @@
      "domain": "setupgame.ma",
      "price": 449,
      "url": "https://setupgame.ma/produit/logitech-g309-lightspeed-noir/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -3618,7 +3619,7 @@
      "domain": "setupgame.ma",
      "price": 1249,
      "url": "https://setupgame.ma/produit/souris-wireless-logitech-pro-2-lightspeed-rose/",
-     "checked": "2026-12-16"
+     "checked": "2026-12-17"
     },
     {
      "shop": "Techspace",
@@ -3795,7 +3796,7 @@
      "price": 1699,
      "url": "https://maxpc.ma/index.php/product/logitech-g-pro-x-superlight-2-dex-lightspeed-blanc/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "PCPortable",
@@ -4002,7 +4003,7 @@
      "price": 790,
      "url": "https://maxpc.ma/index.php/product/razer-basilisk-v3-x-hyperspeed/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "AgaGaming",
@@ -5191,7 +5192,7 @@
      "price": 649,
      "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-surge-rgb/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     }
    ],
    "stores_in_stock": 2,
@@ -5283,7 +5284,7 @@
      "price": 390,
      "url": "https://maxpc.ma/index.php/product/hyperx-pulsefire-core/",
      "oos": true,
-     "miss": 2
+     "miss": 3
     },
     {
      "shop": "SmartMarket",
@@ -9043,7 +9044,8 @@
      "domain": "myordi.ma",
      "price": 950,
      "url": "https://myordi.ma/product/corsair-hs65-surround-wired-casque-gaming-ca/?attribute_pa_couleur=blanc",
-     "miss": 2
+     "miss": 3,
+     "oos": true
     },
     {
      "shop": "Asus Store",
@@ -13178,7 +13180,8 @@
      "domain": "idergame.ma",
      "price": 1899,
      "url": "https://idergame.ma/produit/aoc-q27g11e-27%e2%80%b3-180hz-0-5ms-fast-ips-2k/",
-     "miss": 2
+     "miss": 3,
+     "oos": true
     }
    ],
    "stores_in_stock": 3,
