@@ -13,6 +13,7 @@ A reading only counts when the page's own product data agrees with itself
 (the main product price from meta/JSON-LD), so numbers from "related products"
 or WhatsApp links on the page are ignored. Only the Python standard library is used.
 """
+from concurrent.futures import ThreadPoolExecutor
 import json
 import re
 import ssl
@@ -28,6 +29,7 @@ REPORT = ROOT / "data" / "price_report.json"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 SKIP_DOMAINS = {"electrostore.ma"}            # prices in its pages are placeholders
+TIME_BUDGET = 20 * 60                          # seconds of page reading, then save what was read
 BIG_MOVE = 0.40                               # a bigger move is reported, not applied
 
 
@@ -112,23 +114,45 @@ def main():
     report = {"date": today.isoformat(), "applied": [], "out_of_stock": [], "back_in_stock": [],
               "not_applied": [], "unreadable": [], "checked": 0, "read": 0}
     keys = [k for k, p in d["products"].items() if p.get("offers")]
+    # read every shop page first: one thread per shop (pages of the same shop one after another,
+    # so no shop gets hammered), with a time budget so the job always finishes and saves
+    jobs = {}
+    for key in keys:
+        for o in d["products"][key].get("offers", []):
+            dom = o.get("domain") or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", o["url"])
+            if dom not in SKIP_DOMAINS:
+                jobs.setdefault(dom, []).append(o["url"])
+    results, t0 = {}, time.time()
+
+    def run_shop(urls):
+        for u in urls:
+            if time.time() - t0 > TIME_BUDGET:
+                return
+            try:
+                results[u] = ("ok", read_offer(fetch(u)))
+            except Exception as ex:
+                results[u] = ("err", ex)
+            time.sleep(0.4)
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        list(pool.map(run_shop, jobs.values()))
     for key in sorted(keys):
         p = d["products"][key]
         for o in p.get("offers", []):
-            dom = o.get("domain") or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", o["url"])
-            if dom in SKIP_DOMAINS:
+            if o["url"] not in results:
                 continue
             report["checked"] += 1
+            kind, val = results[o["url"]]
             try:
-                price, stock = read_offer(fetch(o["url"]))
+                if kind == "err":
+                    raise val
+                price, stock = val
             except Exception as ex:
                 code = getattr(ex, "code", None)
                 if code in (404, 410):
                     gone(o, key, p, report, f"HTTP {code}")
                 report["unreadable"].append({"product": key, "shop": o["shop"], "why": ex.__class__.__name__ + (f" {code}" if code else "")})
                 continue
-            finally:
-                time.sleep(0.4)
             if price is None and stock is None:
                 gone(o, key, p, report, "no product data on page")
                 report["unreadable"].append({"product": key, "shop": o["shop"], "why": "no product data on page"})
