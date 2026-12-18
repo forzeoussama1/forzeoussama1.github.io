@@ -1,24 +1,151 @@
 {
- "date": "2026-12-17",
- "applied": [],
+ "date": "2026-12-18",
+ "applied": [
+  {
+   "product": "basv3",
+   "name": "Razer Basilisk V3",
+   "shop": "Techspace",
+   "from": 449,
+   "to": 499
+  },
+  {
+   "product": "g30d",
+   "name": "Samsung Odyssey G3 (G30D)",
+   "shop": "Pcmaster",
+   "from": 1743,
+   "to": 1453
+  }
+ ],
  "out_of_stock": [
+  {
+   "product": "245f",
+   "name": "MSI MAG 245F X24",
+   "shop": "Techspace"
+  },
+  {
+   "product": "274qf",
+   "name": "MSI MAG 274QF E20",
+   "shop": "Techspace"
+  },
+  {
+   "product": "barracudax",
+   "name": "Razer Barracuda X",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "basv3",
+   "name": "Razer Basilisk V3",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "basx",
+   "name": "Razer Basilisk V3 X HyperSpeed",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "bsv2x",
+   "name": "Razer BlackShark V2 X",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "cobra",
+   "name": "Razer Cobra",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "dae",
+   "name": "Razer DeathAdder Essential",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "g240",
+   "name": "Logitech G240",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "g309",
+   "name": "Logitech G309 Lightspeed",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "g335",
+   "name": "Logitech G335",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "g413",
+   "name": "Logitech G413 SE",
+   "shop": "SetupGame"
+  },
+  {
+   "product": "g435",
+   "name": "Logitech G435 Lightspeed",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "g502h",
+   "name": "Logitech G502 Hero",
+   "shop": "GamingLab"
+  },
   {
    "product": "g502x",
    "name": "Logitech G502 X",
-   "shop": "Myordi",
-   "why": "no product data on page"
+   "shop": "GamingLab"
   },
   {
-   "product": "hs65",
-   "name": "Corsair HS65 Surround",
-   "shop": "Myordi",
-   "why": "no product data on page"
+   "product": "gpx",
+   "name": "Logitech G Pro X",
+   "shop": "GamingLab"
   },
   {
-   "product": "q27g11e",
-   "name": "AOC Q27G11E",
-   "shop": "IderGame",
-   "why": "no product data on page"
+   "product": "hmini",
+   "name": "Razer Huntsman Mini",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "kxl",
+   "name": "Razer Kraken X Lite",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "ornv3",
+   "name": "Razer Ornata V3",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "pmatl",
+   "name": "HyperX Pulsefire Mat (L)",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "r1",
+   "name": "Attack Shark R1",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "r5ultra",
+   "name": "Attack Shark R5 Ultra",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "sl1",
+   "name": "Logitech G Pro X Superlight",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "sl2",
+   "name": "Logitech G Pro X Superlight 2",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "sl2dex",
+   "name": "Logitech G Pro X Superlight 2 DEX",
+   "shop": "GamingLab"
+  },
+  {
+   "product": "stinger2",
+   "name": "HyperX Cloud Stinger 2 Core",
+   "shop": "GamingLab"
   }
  ],
  "back_in_stock": [],
@@ -65,11 +192,6 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "dav3pro",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
    "product": "dav4p",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -115,19 +237,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "g30d",
-   "shop": "Pcmaster",
-   "why": "TimeoutError"
-  },
-  {
    "product": "g413",
    "shop": "UltraPC",
    "why": "HTTPError 403"
-  },
-  {
-   "product": "g413",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "g413",
@@ -148,11 +260,6 @@
    "product": "g502h",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g502x",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "g502x",
@@ -241,11 +348,6 @@
   },
   {
    "product": "kv3x",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "kv3x",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
   },
@@ -318,13 +420,8 @@
    "product": "viper",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
-  },
-  {
-   "product": "x2ss",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   }
  ],
- "checked": 1071,
- "read": 1011
+ "checked": 1079,
+ "read": 1025
 }
