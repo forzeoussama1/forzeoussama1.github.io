@@ -403,6 +403,17 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .cvh .btn{margin-top:8px;min-height:36px;font-size:14px}
 .cvv{margin-top:16px;padding:12px 14px;background:#fff8d1;color:#2d2d2d;border-radius:6px;font-size:14.5px}
 .cvt{font-size:15px;margin:20px 0 8px}
+.games{margin-top:56px}.games h2{font-size:clamp(22px,2vw,28px);font-weight:500;text-align:center}
+.gsel{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-items:center;max-width:980px;margin:20px auto 0}.gsel>p{font-size:13.5px;color:var(--muted);font-weight:600}
+.gchips{display:flex;flex-wrap:wrap;gap:8px}.gchips button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.gchips button:hover{border-color:var(--ink)}.gchips button[aria-pressed="true"]{background:#FFD400;border-color:#FFD400;color:#111;font-weight:600}
+.gout{max-width:980px;margin:22px auto 0}.gh{font-size:14.5px;margin-bottom:10px}
+.gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gcard{text-align:left;display:grid;grid-template-columns:auto 72px 1fr;grid-template-rows:auto auto;gap:4px 12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+.gcard:hover{border-color:var(--ink)}.gcard .gn{grid-row:1/3;width:26px;height:26px;border-radius:50%;background:#FFD400;color:#111;display:grid;place-items:center;font-weight:700;font-size:13px}
+.gcard img{grid-row:1/3;width:72px;height:72px;object-fit:contain;background:#fff;border-radius:8px}.gcard .gt b{display:block;font-size:14.5px}.gcard .gt small{font-size:12.5px;color:var(--muted)}
+.gcard .gp{grid-column:3;font-weight:700;color:var(--price);font-variant-numeric:tabular-nums}
+@media (max-width:760px){.gcards{grid-template-columns:1fr}.gsel{grid-template-columns:1fr}.gsel>p{text-align:left}.gg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;max-width:100%}.gg button{flex:none}}
 .szv{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:center;padding:16px;border:1px solid var(--line);border-radius:6px}
 .szv figure{margin:0;display:grid;justify-items:center;gap:6px}.szv svg{max-width:100%;height:auto;overflow:visible}
 .szv figcaption{font-size:12.5px;color:var(--muted)}
@@ -638,6 +649,12 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  +r('Machi mzyan','',A.cons.join('<br>'),B.cons.join('<br>'),false,false)
  +'</tbody></table>';
  dlg.showModal()}
+(function(){var gd=d.getElementById('gamedata');if(!gd)return;var G=JSON.parse(gd.textContent),sec=d.getElementById('games'),out=$('.gout',sec);
+ function cur(sel){var b=$(sel+' [aria-pressed="true"]',sec);return b}
+ function draw(){var g=cur('.gg'),b=cur('.gb');if(!g||!b)return;var bud=+b.dataset.b,A=G.r[g.dataset.g].filter(function(x){return G.i[x[0]].p<=bud}),L=[],bs={};while(L.length<3&&A.length){var x=A[0];if(bs[G.i[x[0]].b]){for(var j=1;j<A.length&&A[j][2]>=x[2]-1;j++){if(!bs[G.i[A[j][0]].b]){x=A[j];break}}}A.splice(A.indexOf(x),1);bs[G.i[x[0]].b]=1;L.push(x)}
+  out.innerHTML=L.length?'<p class="gh">Ahsan '+L.length+' l <b>'+g.textContent+'</b>'+(bud<99999?' b '+b.textContent:'')+':</p><div class="gcards">'+L.map(function(x,i){var it=G.i[x[0]];return '<a class="gcard" href="'+it.u+'"><span class="gn">'+(i+1)+'</span><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+x[1]+'</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')+'</div>':'<p class="gh">Ma kayna 7ta souris b had l budget. Zid chwiya f l budget.</p>'}
+ $$('.gchips',sec).forEach(function(w){w.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('button',w).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});draw()})});
+ draw()})();
 function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar '+N1+' akhor':'2 m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
  function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
@@ -1064,6 +1081,46 @@ def build_cat(c):
   <div class="opts">{vote_btns}</div>
   <div class="vres" hidden></div>
 </section>"""
+    games_html = ""
+    if c["id"] == "souris":
+        def _w(p):
+            m = re.search(r"\d+", p.get("weight") or "")
+            return int(m.group()) if m else 90
+        GP = {"tac": ("Valorant", "CS2"), "br": ("Fortnite", "Warzone", "Apex Legends", "PUBG"),
+              "moba": ("League of Legends", "Dota 2"), "mmo": ("World of Warcraft", "Lost Ark"), "cas": ("Minecraft", "GTA V")}
+        gdata = {}
+        for prof in GP:
+            rows = []
+            for k in c["keys"]:
+                p = P[k]; w = _w(p); u = p.get("uses", []); bt = int(p.get("buttons") or 5); lv = p.get("level", 0)
+                hz8 = "8000" in (p.get("hz") or ""); wl = p.get("wireless"); ergo = "rgonom" in (p.get("shape") or "")
+                if prof == "tac":
+                    sc = 3 * ("FPS" in u) + (2 if w <= 60 else 1 if w <= 75 else -2 if w > 95 else 0) + .5 * hz8 + .5 * lv
+                    why = f"{w} g, khfifa w mzyana l aim" + (", 8000 Hz" if hz8 else "") + ("" if "FPS" in u else ". Machi m5douma l FPS")
+                elif prof == "br":
+                    sc = 3 * ("FPS" in u) + 1 * bool(wl) + (1 if w <= 70 else -1 if w > 100 else 0) + .5 * lv
+                    why = ("Bla khit" if wl else "B lkhit") + f", {w} g: mzyana l les longues parties"
+                elif prof == "moba":
+                    sc = (1 if bt >= 6 else 0) + (1 if 55 <= w <= 95 else 0) + ergo + .4 * lv + .5 * ("Débutant" in u)
+                    why = f"{bt} boutons" + (", chkel ergonomique mri7" if ergo else ", chkel mri7 l sa3at") 
+                elif prof == "mmo":
+                    sc = 4 * ("MMO" in u) + (2 if bt >= 8 else 0) + .4 * lv
+                    why = f"{bt} boutons l les sorts w les macros"
+                else:
+                    sc = 2 * ("Débutant" in u) + .4 * lv + .5 * bool(wl)
+                    why = ("Bla khit" if wl else "B lkhit") + ", s7i7a w bla prise de tête"
+                rows.append((sc, -p["offers"][0]["price"], k, why))
+            rows.sort(reverse=True)
+            gdata[prof] = [[k, why, round(sc, 1)] for sc, _, k, why in rows]
+        gitems = {k: {"n": P[k]["name"], "b": P[k].get("brand", ""), "p": P[k]["offers"][0]["price"], "u": purl(k), "i": img_src(k).replace(f"/{k}.webp", f"/{k}-s.webp") if (ROOT / "assets" / "img" / f"{k}-s.webp").exists() else img_src(k)} for k in c["keys"]}
+        gbtn = "".join(f'<button type="button" data-g="{prof}"{" aria-pressed=\"true\"" if g == "Valorant" else " aria-pressed=\"false\""}>{g}</button>' for prof, gs in GP.items() for g in gs)
+        bbtn = "".join(f'<button type="button" data-b="{b}" aria-pressed="{"true" if b == 500 else "false"}">{lab}</button>' for b, lab in ((300, "ta 300 DH"), (500, "ta 500 DH"), (800, "ta 800 DH"), (1200, "ta 1 200 DH"), (99999, "Kolchi")))
+        games_html = f"""<section class="mid games" id="games" aria-labelledby="gmh">
+  <h2 id="gmh">Chno katl3ab? Ngolo lik ahsan souris l lo3ba dyalek</h2>
+  <div class="gsel"><p>Lo3ba</p><div class="gchips gg">{gbtn}</div><p>Budget</p><div class="gchips gb">{bbtn}</div></div>
+  <div class="gout" aria-live="polite"></div>
+</section>
+<script type="application/json" id="gamedata">{json.dumps({"r": gdata, "i": gitems}, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>"""
     faq_html, faq_ld = "", ""
     if c["id"] == "souris":
         tp = [(t, t["product"]) for t in c["tiers"]]
@@ -1104,6 +1161,7 @@ def build_cat(c):
 </section>
 {blist}
 {rail(f"Top {n} {c['short']}", top_keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
+{games_html}
 {quiz}
 {rails}
 {'<section class="xcats" aria-labelledby="xc"><h2 id="xc">Kmmel setup dyalek</h2><div class="xgrid">' + others + '</div></section>' if others else ''}
