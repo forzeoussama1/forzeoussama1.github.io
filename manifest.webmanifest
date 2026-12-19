@@ -1,0 +1,29 @@
+{
+ "name": "Setup Motafar",
+ "short_name": "Setup Motafar",
+ "lang": "fr-MA",
+ "description": "Ahsan gear gaming l kol budget f l’Mghrib, b ar5es prix.",
+ "start_url": "./?r=app",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFD400",
+ "theme_color": "#151515",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

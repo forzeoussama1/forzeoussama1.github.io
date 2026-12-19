@@ -128,6 +128,18 @@ if(sres){var sB=2000,sS='0',sbs=$$('.c-setup .hb'),sts=$$('.stog button');
  sbs.forEach(function(b){b.addEventListener('click',function(){sB=+b.dataset.b;sbs.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
  sts.forEach(function(b){b.addEventListener('click',function(){sS=b.dataset.s;sts.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
  var qs=q.get('b');if(qs){var hb2=sbs.filter(function(x){return x.dataset.b===qs})[0];if(hb2)hb2.click()}}
+
+// ---- install as an app (add to home screen) ----
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register((d.documentElement.dataset.root||'')+'sw.js').catch(function(){})})}
+(function(){var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(standalone)return;
+ var seen;try{seen=localStorage.getItem('sm_inst')}catch(e){}if(seen)return;
+ var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent),deferred=null;
+ function bar(html,onGo){var b=d.createElement('div');b.className='instbar';b.setAttribute('role','status');b.innerHTML='<img src="'+(d.documentElement.dataset.root||'')+'assets/icon-192.png" alt="" width="40" height="40"><span>'+html+'</span>'+(onGo?'<button class="btn sm go" type="button">Zid l app</button>':'')+'<button class="x" type="button" aria-label="Sedd">✕</button>';
+  d.body.appendChild(b);function bye(){b.remove();try{localStorage.setItem('sm_inst','1')}catch(e){}}
+  $('.x',b).addEventListener('click',bye);if(onGo)$('.go',b).addEventListener('click',function(){onGo();bye()})}
+ addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();deferred=ev;setTimeout(function(){bar('<b>Setup Motafar f telephone dyalek</b>Zidha l écran d’accueil, t7ellha b click wa7d.',function(){deferred.prompt()})},8000)});
+ if(ios&&/safari/i.test(navigator.userAgent)){setTimeout(function(){bar('<b>Zid Setup Motafar l écran d’accueil</b>Wrek 3la <i aria-label="Partager"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></i> lta7t, mn b3d «Sur l’écran d’accueil».',null)},8000)}
+})();
 // ---- vote ----
 var vb=$('.vote');
 if(vb&&API){var opts=$('.opts',vb),out=$('.vres',vb);
