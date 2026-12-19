@@ -223,6 +223,18 @@ button,input,select{font:inherit;color:inherit}
 .soon li em{font-style:normal;font-size:11px;background:var(--y);color:#151515;padding:0 7px;border-radius:2px}
 
 /* about block */
+.faq{margin-top:64px}.faq h2{text-align:center;font-size:clamp(22px,2vw,28px);font-weight:500}
+.fql{max-width:900px;margin:24px auto 0;display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 20px;font-weight:600;font-size:15.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.fqa{padding:0 20px 18px;font-size:14.5px;color:var(--muted)}
+.fqa ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:0 32px}
+.fqa li{display:flex;gap:8px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line)}
+.fqa li a{color:var(--ink);font-weight:500;text-decoration:none;flex:1}.fqa li a:hover{text-decoration:underline}
+.fqa li span{font-size:12.5px}.fqa li b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
 .about{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
 .about h2{text-align:center;font-size:clamp(22px,2vw,28px);font-weight:500}
 .about ul{list-style:none;margin:28px auto 0;padding:0;max-width:900px;display:grid;gap:22px}
