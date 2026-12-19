@@ -1,153 +1,7 @@
 {
- "date": "2026-12-18",
- "applied": [
-  {
-   "product": "basv3",
-   "name": "Razer Basilisk V3",
-   "shop": "Techspace",
-   "from": 449,
-   "to": 499
-  },
-  {
-   "product": "g30d",
-   "name": "Samsung Odyssey G3 (G30D)",
-   "shop": "Pcmaster",
-   "from": 1743,
-   "to": 1453
-  }
- ],
- "out_of_stock": [
-  {
-   "product": "245f",
-   "name": "MSI MAG 245F X24",
-   "shop": "Techspace"
-  },
-  {
-   "product": "274qf",
-   "name": "MSI MAG 274QF E20",
-   "shop": "Techspace"
-  },
-  {
-   "product": "barracudax",
-   "name": "Razer Barracuda X",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "basv3",
-   "name": "Razer Basilisk V3",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "basx",
-   "name": "Razer Basilisk V3 X HyperSpeed",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "bsv2x",
-   "name": "Razer BlackShark V2 X",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "cobra",
-   "name": "Razer Cobra",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "dae",
-   "name": "Razer DeathAdder Essential",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g240",
-   "name": "Logitech G240",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g309",
-   "name": "Logitech G309 Lightspeed",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g335",
-   "name": "Logitech G335",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g413",
-   "name": "Logitech G413 SE",
-   "shop": "SetupGame"
-  },
-  {
-   "product": "g435",
-   "name": "Logitech G435 Lightspeed",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g502h",
-   "name": "Logitech G502 Hero",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "g502x",
-   "name": "Logitech G502 X",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "gpx",
-   "name": "Logitech G Pro X",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "hmini",
-   "name": "Razer Huntsman Mini",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "kxl",
-   "name": "Razer Kraken X Lite",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "ornv3",
-   "name": "Razer Ornata V3",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "pmatl",
-   "name": "HyperX Pulsefire Mat (L)",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "r1",
-   "name": "Attack Shark R1",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "r5ultra",
-   "name": "Attack Shark R5 Ultra",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "sl1",
-   "name": "Logitech G Pro X Superlight",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "sl2",
-   "name": "Logitech G Pro X Superlight 2",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "sl2dex",
-   "name": "Logitech G Pro X Superlight 2 DEX",
-   "shop": "GamingLab"
-  },
-  {
-   "product": "stinger2",
-   "name": "HyperX Cloud Stinger 2 Core",
-   "shop": "GamingLab"
-  }
- ],
+ "date": "2026-12-19",
+ "applied": [],
+ "out_of_stock": [],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
@@ -157,19 +11,14 @@
    "why": "no product data on page"
   },
   {
-   "product": "cloud3",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "cloud3",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "cobra",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "cobrapro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "dae",
@@ -212,16 +61,6 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "g240",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g240",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "g305",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -235,16 +74,6 @@
    "product": "g305",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g413",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g413",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
   },
   {
    "product": "g502h",
@@ -282,26 +111,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "gig",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "gig",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "gk110",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "gk110",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "gm100",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -317,19 +126,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "hmini",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "hmini",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "hs65",
-   "shop": "Myordi",
-   "why": "no product data on page"
+   "product": "haste2wl",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "hxcore",
@@ -342,39 +141,19 @@
    "why": "no product data on page"
   },
   {
-   "product": "kv3x",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
+   "product": "nagav2",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
-   "product": "kv3x",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
+   "product": "orochi",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
-   "product": "kxl",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "kxl",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "mag245",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "mag245",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "q27g11e",
-   "shop": "IderGame",
-   "why": "no product data on page"
+   "product": "pulsefire",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "r1",
@@ -397,21 +176,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "studio",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "studio",
-   "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "studio",
-   "shop": "MaxPC",
-   "why": "no product data on page"
-  },
-  {
    "product": "viper",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -422,6 +186,6 @@
    "why": "HTTPError 403"
   }
  ],
- "checked": 1079,
- "read": 1025
+ "checked": 346,
+ "read": 310
 }
