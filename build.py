@@ -25,6 +25,51 @@ IG_URL = f"https://www.instagram.com/{IG}/"
 DISCORD = d["creator"].get("discord") or "https://discord.gg/a42KZGbjvw"
 API = d.get("api", "").rstrip("/")
 TRUSTED = set(d["trusted_shops"])
+# Shop facts read from each shop's own site on 19 Dec 2026 (None = the site doesn't say)
+SHOP_INFO = {
+    "UltraPC": dict(c=["Casablanca", "Rabat", "Marrakech", "Agadir", "Tanger"], cod=1, card=1, vir=1, dl="24–48 h"),
+    "Techspace": dict(c=["Casablanca", "Marrakech"]),
+    "Asus Store": dict(c=["Casablanca"]),
+    "Bestmark": dict(c=["Casablanca"], cod=1),
+    "CasaConfig": dict(c=["Casablanca"]),
+    "SetupGame": dict(c=["Tanger", "Témara", "Casablanca", "Marrakech"], cod=1, vir=1),
+    "NextLevel PC": dict(c=["Rabat", "Casablanca", "Marrakech"], cod=1, card=1, vir=1),
+    "Africa Gaming": dict(c=["Tanger"], cod=1, vir=1, free=499, fee=40),
+    "AgaGaming": dict(c=["Agadir"]),
+    "Lehardware": dict(c=[], cod=1),
+    "PCPortable": dict(c=["Casablanca"], cod=1, card=1, vir=1, dl="24–48 h f les grandes villes"),
+    "PCStore": dict(c=["Salé"], cod=1, dl="24–72 h"),
+    "IderGame": dict(c=["Casablanca"], free=0),
+    "Inbit": dict(c=["Casablanca"], cod=1, free=1000),
+    "Osaka Gaming": dict(c=["Casablanca", "Rabat", "Oujda"], dl="24–48 h"),
+    "ProGear": dict(c=["Casablanca"], cod=1),
+    "Qwerty": dict(c=["Nador"], cod=1, free=2000, dl="48 h"),
+    "GamingLab": dict(c=["Casablanca"], vir=1, free=2000),
+    "Myordi": dict(c=["Casablanca"], vir=1),
+    "Maydan": dict(c=["Témara"], free=499),
+    "SmartMarket": dict(c=[], cod=1, vir=1, dl="24–72 h"),
+    "Espace Gamers": dict(c=["Agadir"], cod=1, dl="24–48 h"),
+    "Petitsprix": dict(c=["Casablanca"]),
+}
+CITIES = ["Casablanca", "Rabat", "Marrakech", "Tanger", "Agadir", "Oujda", "Nador"]
+CITY_NOTE = {"Rabat": "Rabat, Salé w Témara"}
+REGION = {"Salé": "Rabat", "Témara": "Rabat"}
+
+
+def shop_tags(name):
+    i = SHOP_INFO.get(name)
+    if not i:
+        return ""
+    t = []
+    if i.get("cod"):
+        t.append("Khlles mli tweslek")
+    if i.get("free") == 0:
+        t.append("Livraison batel")
+    elif i.get("free"):
+        t.append(f"Livraison batel men {num(i['free'])} DH")
+    if i.get("c"):
+        t.append("Magasin: " + ", ".join(i["c"]))
+    return '<span class="otags">' + "".join(f"<i>{e(x)}</i>" for x in t) + "</span>" if t else ""
 SETUP_LIVE = bool(d.get("setup_live"))
 EXT = 'target="_blank" rel="noopener"'
 # The daily price check marks offers it finds out of stock ("oos"). They are hidden here,
@@ -403,6 +448,24 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .cvh .btn{margin-top:8px;min-height:36px;font-size:14px}
 .cvv{margin-top:16px;padding:12px 14px;background:#fff8d1;color:#2d2d2d;border-radius:6px;font-size:14.5px}
 .cvt{font-size:15px;margin:20px 0 8px}
+.hand{margin-top:56px}.hand h2{font-size:clamp(22px,2vw,28px);font-weight:500;text-align:center}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;margin:20px auto 0;align-items:start}
+.hin label{display:block;font-weight:600;font-size:14.5px}.hin label small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.hrow{display:flex;align-items:center;gap:12px;margin-top:8px}.hrow input{flex:1;accent-color:#FFD400}.hrow output{font-weight:700;font-variant-numeric:tabular-nums;min-width:64px}
+.hq{font-weight:600;font-size:14.5px;margin:16px 0 8px}.hres{margin-top:14px;font-size:14.5px}
+.gcards1{display:grid;gap:10px}.gcards1 .gcard{grid-template-columns:72px 1fr}.gcards1 .gcard img{grid-row:1/3}.gcards1 .gcard .gp{grid-column:2}
+.hnote{max-width:980px;margin:14px auto 0;font-size:12.5px;color:var(--muted);text-align:center}
+@media (max-width:760px){.hgrid{grid-template-columns:1fr}}
+.tblw{overflow-x:auto}.shops td,.shops th{vertical-align:top;font-size:14px}.shops td a{color:var(--ink);text-decoration:none}.shops .trusted{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--muted);margin-top:2px}.shops .trusted svg{color:var(--ok);width:14px;height:14px;stroke-width:3}
+.shops td:nth-child(4){min-width:200px}.shops td:nth-child(2){min-width:160px}.shops td.num{font-variant-numeric:tabular-nums;white-space:nowrap}.shops td.num small{display:block;color:var(--muted);font-size:12px}
+.fk{display:grid;gap:12px;padding-left:22px}.fk li b{display:block}
+.otags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}.otags i{font-style:normal;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.cityf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px;font-size:14px}.cityf label{font-weight:600}
+.cityf select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}.cityr{color:var(--muted);font-size:13.5px}
+.offer.near{background:rgba(255,212,0,.16);box-shadow:inset 4px 0 0 #FFD400}
+.pchk .pck{display:flex;align-items:center;gap:8px;max-width:320px}.pchk input{font:inherit;font-size:18px;flex:1;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.pchk input:focus{outline:none;border-color:#FFD400}.pcout{margin-top:12px;font-size:15px;padding:0;border-radius:10px}
+.pcout.ok,.pcout.bad,.pcout.hi{padding:12px 14px}.pcout.ok{background:rgba(31,157,85,.12)}.pcout.bad{background:rgba(220,60,40,.12)}.pcout.hi{background:#fff8d1;color:#2d2d2d}.pcout a{color:inherit;font-weight:600}
 .gpro{text-align:center;margin-top:14px;font-size:14.5px}.gpro a{color:var(--ink);font-weight:600}
 .pros-h{min-height:auto}.pro-gs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
 .pro-g{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--card)}.pro-g h3{font-size:22px;font-weight:600}.pr-s{font-size:13px;color:var(--muted);margin:2px 0 12px}
@@ -671,6 +734,23 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
   out.innerHTML=L.length?'<p class="gh">Ahsan '+L.length+' l <b>'+g.textContent+'</b>'+(bud<99999?' b '+b.textContent:'')+':</p><div class="gcards">'+L.map(function(x,i){var it=G.i[x[0]];return '<a class="gcard" href="'+it.u+'"><span class="gn">'+(i+1)+'</span><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+x[1]+'</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')+'</div>':'<p class="gh">Ma kayna 7ta souris b had l budget. Zid chwiya f l budget.</p>'}
  $$('.gchips',sec).forEach(function(w){w.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('button',w).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});draw()})});
  draw()})();
+(function(){var sel=d.getElementById('cty');if(!sel)return;var rows=$$('.offer[data-city]'),out=$('.cityr');
+ function ap(){var c=sel.value,n=0;rows.forEach(function(r){var on=c&&(' '+r.dataset.city+' ').indexOf(' '+c+' ')>=0;r.classList.toggle('near',!!on);if(on){n++;var dt=r.closest('details');if(dt)dt.open=true}});
+  out.textContent=c?(n?n+' boutique 3andha magasin f '+c+': mrkouma b lasfar.':'7ta boutique ma 3andha magasin f '+c+'. Kolhom kaywslo b livraison.'):'';try{localStorage.setItem('sm_city',c)}catch(e){}}
+ try{var v=localStorage.getItem('sm_city');if(v)sel.value=v}catch(e){}sel.addEventListener('change',ap);ap()})();
+(function(){var s=d.getElementById('pchk');if(!s)return;var i=d.getElementById('pcin'),o=$('.pcout',s),mn=+s.dataset.min,R=s.dataset.root||'../';
+ function f(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH'}
+ i.addEventListener('input',function(){var p=+i.value;o.className='pcout';if(!p){o.innerHTML='';return}var df=p-mn,r=p/mn;
+  if(r<0.7){o.classList.add('bad');o.innerHTML='<b>Rkhis bzaf ('+Math.round((1-r)*100)+'% ta7t ar5es boutique).</b> 7di rassek: momkin tkon fake, occasion wla bla garantie. <a href="'+R+'fake.html">Kifach t3ref souris original</a>.'}
+  else if(r<=1.03){o.classList.add('ok');o.innerHTML='<b>Prix mzyan.</b> Ar5es boutique marocaine 3andna: '+f(mn)+' ('+s.dataset.shop+').'+(r<0.95?' Ila kan l bay3 machi boutique, talab facture w garantie.':'')}
+  else{o.classList.add('hi');o.innerHTML='<b>Ghali b '+f(df)+'.</b> Kayna b '+f(mn)+' f '+s.dataset.shop+'. <a href="#offres">Chouf les prix</a>.'}})})();
+(function(){var gd=d.getElementById('gamedata'),sec=d.getElementById('hand');if(!gd||!sec)return;var G=JSON.parse(gd.textContent).i,hl=d.getElementById('hl'),hv=d.getElementById('hlv'),out=$('.hout',sec),res=$('.hres',sec),F={palm:[.60,.67],claw:[.55,.62],tip:[.50,.57]};
+ function go(){var h=+hl.value,g=$('.hg [aria-pressed="true"]',sec).dataset.k,lo=Math.round(h*10*F[g][0]),hi=Math.round(h*10*F[g][1]);hv.textContent=String(h).replace('.',',')+' cm';
+  var L=Object.keys(G).filter(function(k){return G[k].L>=lo&&G[k].L<=hi}).sort(function(a,b){return G[b].lv-G[a].lv||G[a].p-G[b].p});
+  var pick=[],seen={};[[0,350],[350,800],[800,99999]].forEach(function(r){var k=L.filter(function(k){return G[k].p>=r[0]&&G[k].p<r[1]&&!seen[k]})[0];if(k){seen[k]=1;pick.push(k)}});
+  res.innerHTML='Souris li tol dyalha bin <b>'+lo+' w '+hi+' mm</b>. 3andna <b>'+L.length+'</b> souris f had l 7jem.';
+  out.innerHTML=pick.map(function(k){var it=G[k];return '<a class="gcard" href="'+it.u+'"><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+String(it.L).replace('.',',')+' mm</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')||'<p>Ma l9ina 7ta souris f had l 7jem. Jreb grip akhor.</p>'}
+ hl.addEventListener('input',go);$('.hg',sec).addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('.hg button',sec).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});go()});go()})();
 function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar '+N1+' akhor':'2 m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
  function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
@@ -837,7 +917,7 @@ def footer(root="", scripts=True):
       <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f l’Mghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
       <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{DISCORD}" {EXT} aria-label="Discord"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M19.3 5.3A16.7 16.7 0 0 0 15.2 4l-.5 1.1a15.5 15.5 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.8 16.8 0 0 0 5.1 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 10.4 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.3-.7-8.1-2.6-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
     <div><h4>Les tops</h4><ul>{pages}</ul></div>
-    <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}pros.html">Chno kaykhdmo les pros</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
+    <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}pros.html">Chno kaykhdmo les pros</a></li><li><a href="{root}boutiques.html">Les boutiques</a></li><li><a href="{root}fake.html">Original wla fake?</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
   </div>
   <p class="fine"><span>Akhir check dyal les prix: {e(d['checked_label'])}. Les prix kaytbedlo dghya: chouf l prix w stock f site dyal l boutique 9bel ma techri. Ma kayn 7ta lien affilié.</span><button class="tgl" type="button">Bdel l lon: clair / sombre</button></p>
 </div></footer>
@@ -1128,7 +1208,7 @@ def build_cat(c):
                 rows.append((sc, -p["offers"][0]["price"], k, why))
             rows.sort(reverse=True)
             gdata[prof] = [[k, why, round(sc, 1)] for sc, _, k, why in rows]
-        gitems = {k: {"n": P[k]["name"], "b": P[k].get("brand", ""), "p": P[k]["offers"][0]["price"], "u": purl(k), "i": img_src(k).replace(f"/{k}.webp", f"/{k}-s.webp") if (ROOT / "assets" / "img" / f"{k}-s.webp").exists() else img_src(k)} for k in c["keys"]}
+        gitems = {k: {"n": P[k]["name"], "b": P[k].get("brand", ""), "L": (lambda m: float(m.group().replace(",", ".")) if m else 0)(re.search(r"\d+(?:,\d+)?", P[k].get("dims") or "")), "lv": P[k].get("level", 0), "p": P[k]["offers"][0]["price"], "u": purl(k), "i": img_src(k).replace(f"/{k}.webp", f"/{k}-s.webp") if (ROOT / "assets" / "img" / f"{k}-s.webp").exists() else img_src(k)} for k in c["keys"]}
         gbtn = "".join(f'<button type="button" data-g="{prof}"{" aria-pressed=\"true\"" if g == "Valorant" else " aria-pressed=\"false\""}>{g}</button>' for prof, gs in GP.items() for g in gs)
         bbtn = "".join(f'<button type="button" data-b="{b}" aria-pressed="{"true" if b == 500 else "false"}">{lab}</button>' for b, lab in ((300, "ta 300 DH"), (500, "ta 500 DH"), (800, "ta 800 DH"), (1200, "ta 1 200 DH"), (99999, "Kolchi")))
         games_html = f"""<section class="mid games" id="games" aria-labelledby="gmh">
@@ -1136,6 +1216,20 @@ def build_cat(c):
   <div class="gsel"><p>Lo3ba</p><div class="gchips gg">{gbtn}</div><p>Budget</p><div class="gchips gb">{bbtn}</div></div>
   <div class="gout" aria-live="polite"></div>
   <p class="gpro"><a href="pros.html">Chouf chno kaykhdmo les pros f Valorant w CS2 →</a></p>
+</section>
+<section class="mid hand" id="hand" aria-labelledby="hdh">
+  <h2 id="hdh">Ch7al kbira yeddek? Ngolo lik ch7al khass tkon souris</h2>
+  <div class="hgrid">
+    <div class="hin">
+      <label for="hl">Tol l yedd <small>men ras sbe3 lwosti 7ta l m3sem</small></label>
+      <div class="hrow"><input id="hl" type="range" min="14" max="23" step="0.5" value="18.5"><output id="hlv">18,5 cm</output></div>
+      <p class="hq">Kifach kat9bed souris?</p>
+      <div class="gchips hg"><button type="button" data-k="palm" aria-pressed="true">Palm: yeddi kamla 3liha</button><button type="button" data-k="claw" aria-pressed="false">Claw: sbab3i m9wsin</button><button type="button" data-k="tip" aria-pressed="false">Fingertip: ghir b sbab3</button></div>
+      <p class="hres" aria-live="polite"></p>
+    </div>
+    <div class="hout gcards1"></div>
+  </div>
+  <p class="hnote">Règle ta9ribiya: tol souris ~60–67% mn tol l yedd f palm, ~55–62% f claw w ~50–57% f fingertip. Ahsan 7aja: jreb souris f magasin ila 9derti.</p>
 </section>
 <script type="application/json" id="gamedata">{json.dumps({"r": gdata, "i": gitems}, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>"""
     faq_html, faq_ld = "", ""
@@ -1213,8 +1307,9 @@ def checked_day(o):
 def offer_row(o, k, first):
     trusted = f'<span class="trusted">{I["check"]}Boutique kanti9 fiha</span>' if o.get("domain") in TRUSTED else ""
     cheap = '<small>Ar5es prix</small>' if first else ""
-    return f"""<div class="offer">
-  <div><div class="sn">{e(o['shop'])}</div>{trusted}</div>
+    cities = " ".join(sorted({REGION.get(x, x) for x in SHOP_INFO.get(o["shop"], {}).get("c", [])}))
+    return f"""<div class="offer" data-city="{e(cities)}">
+  <div><div class="sn">{e(o['shop'])}</div>{trusted}{shop_tags(o['shop'])}</div>
   <div class="st"><span class="dot"></span>F stock<small class="ck">Prix dyal {checked_day(o)}</small></div>
   <div class="pr">{dh(o['price'])}{cheap}</div>
   <a class="btn{'' if first else ' ghost'}" href="{e(out_url(o))}" target="_blank" rel="nofollow noopener" data-shop="{e(o['shop'])}" data-p="{k}">{e(o['shop'])}</a>
@@ -1278,11 +1373,17 @@ def build_product(c, i, k):
 <div class="pbar"><div class="wrap">{img(k, R, size=76)}<span class="nm">{e(p['name'])}</span><span class="pr">{dh(o[0]['price'])}</span><a class="btn sm" href="#offres">Chouf les prix</a></div></div>
 <section class="sec" id="offres">
   <div class="sec-h"><h2>Les prix f {shops_word(len(o))}</h2><p>Men ar5es l aghla, ghir li f stock.</p></div>
+  <div class="cityf"><label for="cty">Fin sakn?</label><select id="cty"><option value="">Kolchi (livraison l ga3 l’Mghrib)</option>{''.join(f'<option value="{c_}">{CITY_NOTE.get(c_, c_)}</option>' for c_ in CITIES)}</select><span class="cityr" aria-live="polite"></span></div>
   <div class="offers">
     <div class="ohead"><span>Boutique</span><span>Stock</span><span>Prix</span><span></span></div>
     {table}
   </div>
-  <p class="note2">Prix dyal {e(d['checked_label'])}.{more_note} Chouf l prix w stock f site dyal l boutique 9bel ma techri.</p>
+  <p class="note2">Prix dyal {e(d['checked_label'])}.{more_note} Chouf l prix w stock f site dyal l boutique 9bel ma techri. <a href="{R}boutiques.html">Livraison w paiement dyal kol boutique</a>.</p>
+</section>
+<section class="sec pchk" id="pchk" data-min="{o[0]['price']}" data-max="{o[-1]['price']}" data-shop="{e(o[0]['shop'])}" data-name="{e(p['name'])}">
+  <div class="sec-h"><h2>Wach had l prix mzyan?</h2><p>L9iti {e(p['name'])} f Marketplace, Instagram wla 3and chi boutique? Kteb l prix w ngolo lik.</p></div>
+  <div class="pck"><input id="pcin" type="number" inputmode="numeric" min="1" placeholder="Prix b DH"><span>DH</span></div>
+  <p class="pcout" aria-live="polite"></p>
 </section>
 <section class="cols sec">
   <div id="avis"><h2>Wach {'tnasbek' if c['fem'] else 'ynasbek'}?</h2>
@@ -1502,7 +1603,59 @@ g.addEventListener('change',function(){{if(g.value==='c'&&+se.value<0.6)se.value
 {footer()}"""
     (ROOT / "pros.html").write_text(pros_page, encoding="utf-8")
 
-urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETUP_LIVE else []) + ([SITE_URL + "pros.html"] if (ROOT / "pros.html").exists() else []) + [f"{SITE_URL}{purl(k)}" for c in CATS for k in c["keys"]]
+if "souris" in CAT_OF and CAT_OF["souris"].get("live"):
+    _cnt, _dom, _cheap = {}, {}, {}
+    for k in CAT_OF["souris"]["keys"]:
+        for j, x in enumerate(P[k]["offers"]):
+            _cnt[x["shop"]] = _cnt.get(x["shop"], 0) + 1; _dom[x["shop"]] = x["domain"]
+            if j == 0: _cheap[x["shop"]] = _cheap.get(x["shop"], 0) + 1
+    def _pay(i):
+        t = [x for x, f in (("Khlles mli tweslek", "cod"), ("Carte", "card"), ("Virement", "vir")) if i.get(f)]
+        return ", ".join(t) or "Chouf f site"
+    def _dl(i):
+        t = []
+        if i.get("free") == 0: t.append("Batel")
+        elif i.get("free"): t.append(f"Batel men {num(i['free'])} DH" + (f" (ta7tha {i['fee']} DH)" if i.get("fee") else ""))
+        if i.get("dl"): t.append(i["dl"])
+        return ", ".join(t) or "Chouf f site"
+    shop_rows = "".join(
+        f'<tr data-city="{e(" ".join(sorted({REGION.get(x, x) for x in SHOP_INFO.get(nm, {}).get("c", [])})))}"><td><a href="https://{_dom[nm]}" {EXT}><b>{e(nm)}</b></a>'
+        + (f'<span class="trusted">{I["check"]}Kanti9 fiha</span>' if _dom[nm] in TRUSTED else "")
+        + f'</td><td>{e(", ".join(SHOP_INFO.get(nm, {}).get("c", [])) or "Ghir online")}</td><td>{e(_pay(SHOP_INFO.get(nm, {})))}</td><td>{e(_dl(SHOP_INFO.get(nm, {})))}</td><td class="num">{_cnt[nm]}<small>{f" ({_cheap[nm]} l ar5es)" if _cheap.get(nm) else ""}</small></td></tr>'
+        for nm in sorted(_cnt, key=lambda x: (-(_dom[x] in TRUSTED), -_cnt[x])))
+    shops_page = f"""{head("Les boutiques gaming f l’Mghrib: livraison, paiement, magasins | Setup Motafar", "Livraison, paiement à la livraison w les villes dyal les magasins dyal {len(_cnt)} boutique gaming marocaine.")}
+{header(active='')}
+<main class="wrap">
+<section class="banner c-souris pros-h" aria-labelledby="bh2"><div class="bl"><h1 id="bh2">Les boutiques: livraison, paiement w magasins</h1>
+<p class="lead"><span>{len(_cnt)} boutique fihom souris f stock</span><i aria-hidden="true">→</i><span>Chkoun kaykhlles mli tweslek</span><i aria-hidden="true">→</i><span>Fin 3andhom magasin</span></p></div></section>
+<section class="sec"><div class="cityf"><label for="cty2">Fin sakn?</label><select id="cty2"><option value="">Kolchi</option>{''.join(f'<option value="{c_}">{CITY_NOTE.get(c_, c_)}</option>' for c_ in CITIES)}</select></div>
+<div class="tblw"><table class="tbl shops"><thead><tr><th>Boutique</th><th>Magasin</th><th>Paiement</th><th>Livraison</th><th>Souris f stock</th></tr></thead><tbody>{shop_rows}</tbody></table></div>
+<p class="note2">Kolhom kaywslo l ga3 l’Mghrib. Had les infos 9rinahom f site dyal kol boutique ({PRO_DATE}). "Chouf f site" ya3ni l boutique ma ktbatch had l info f site dyalha. L prix dyal livraison w l modalités y9edro ytbdlo: t2kked 9bel ma tcommandi.</p></section>
+</main>
+<script>(function(){{var s=document.getElementById('cty2'),R=[].slice.call(document.querySelectorAll('.shops tbody tr'));s.addEventListener('change',function(){{var c=s.value;R.forEach(function(r){{r.hidden=!!c&&(' '+r.dataset.city+' ').indexOf(' '+c+' ')<0}})}})}})();</script>
+{footer()}"""
+    (ROOT / "boutiques.html").write_text(shops_page, encoding="utf-8")
+
+    tr = sorted(d["trusted_shops"])
+    fake_page = f"""{head("Kifach t3ref souris gaming original wla fake f l’Mghrib | Setup Motafar", "6 7wayej tchoufhom 9bel ma tchri souris gaming f Marketplace wla Instagram bach ma tkhdach fake.")}
+{header(active='')}
+<main class="wrap prose">
+<h1>Kifach t3ref souris original wla fake</h1>
+<p>Souris dyal Logitech, Razer w les marques m3roufin kaytzawro bzaf, khassatan f Marketplace w Instagram. Hadi 6 7wayej tchoufhom 9bel ma tkhlles.</p>
+<ol class="fk">
+<li><b>L prix rkhis bzaf.</b> Ila l prix a9al b ktar mn 30% mn ar5es boutique marocaine, 7di rassek. F kol page dyal souris 3andna kayn <i>Wach had l prix mzyan?</i>: kteb l prix w ngolo lik.</li>
+<li><b>Chkoun li kaybi3.</b> Chri men boutique 3andha site, magasin w facture. Les boutiques li kanti9o fihom: {", ".join(e(x) for x in tr)}. <a href="boutiques.html">Chouf les boutiques kamlin</a>.</li>
+<li><b>Logiciel officiel.</b> Rakkeb souris w 7ell l logiciel dyal l marque (Logitech G HUB, Razer Synapse, SteelSeries GG...). Souris original kayt3erf 3liha. Ila l logiciel ma chafhach, ghaliban machi original.</li>
+<li><b>L wazn.</b> Wazen souris b mizan dyal l kouzina. F page dyal kol souris 3andna l wazn l 7a9i9i: ila kan far9 kbir, kayn mochkil.</li>
+<li><b>L 3elba w l numéro de série.</b> L impression khassha tkon n9iya bla fautes. L numéro de série li ta7t souris khasso ykon nafs li f l 3elba.</li>
+<li><b>Facture w garantie.</b> Talab facture fiha smiyt l boutique w l garantie. Bay3 li ma bghach y3tik facture, ma tchrich mno.</li>
+</ol>
+<p><a class="btn" href="./">Chouf ahsan souris l kol budget</a></p>
+</main>
+{footer()}"""
+    (ROOT / "fake.html").write_text(fake_page, encoding="utf-8")
+
+urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETUP_LIVE else []) + [SITE_URL + x for x in ("pros.html", "boutiques.html", "fake.html") if (ROOT / x).exists()] + [f"{SITE_URL}{purl(k)}" for c in CATS for k in c["keys"]]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc><lastmod>{d['checked']}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 print(f"built {len(CATS)} category pages (" + ", ".join(f"{c['id']} {len(c['keys'])}" for c in CATS) + "), confidentialite.html, 404.html, stats.html, sitemap.xml, assets/site.css, assets/site.js")
