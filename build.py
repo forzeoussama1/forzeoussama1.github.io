@@ -143,6 +143,7 @@ CSS = r"""
 
 .card .cup{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;font-weight:600;background:var(--y);color:#151515;border-radius:3px;padding:2px 8px}
 .card.up{border-style:dashed}
+.cats .ci.soon .lk{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:-1px;margin-right:4px}
 .cats a.on{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--ink);align-self:stretch}
 .xcats{margin:44px 0 8px}.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .xcat{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:16px 18px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s}
@@ -697,6 +698,9 @@ def og_tags(title, desc, path=""):
 """
 
 
+LOCK = '<svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'
+
+
 def header(root="", active="souris", link_active=False):
     c0 = next((c for c in CATS if c["id"] == active), CATS[0])
     tabs = ""
@@ -708,7 +712,7 @@ def header(root="", active="souris", link_active=False):
         cur = ' aria-current="page"' if active == "setup" else ""
         tabs += f'<a class="ci{" on" if active == "setup" else ""}" href="{root}setup.html"{cur}><b>L kol budget</b><span>Setup kamel</span></a>'
     for x in coming:
-        tabs += f'<span class="ci soon"><b>Top 10</b><span>{e(x["name"].replace(" gaming", ""))}<small>9rib</small></span></span>'
+        tabs += f'<span class="ci soon" title="9rib"><b>Top 10</b><span>{LOCK}{e(x["name"].replace(" gaming", ""))}<small>9rib</small></span></span>'
     home = root or "./"
     return f"""<header class="hdr"><div class="wrap">
   <a class="logo" href="{home}">SETUP MOTAFAR</a>
@@ -862,8 +866,9 @@ for c in CATS:
         for _t in c["tiers"]:
             if not P[_t["product"]].get("offers") and _t.get("backup") and P.get(_t["backup"], {}).get("offers"):
                 _t["product"] = _t["backup"]
-    c["live"] = len(c["tiers"]) >= 3
+    c["live"] = len(c["tiers"]) >= 3 and c["id"] in d.get("live_cats", [c["id"]])
     c["url"] = c["page"] or "./"
+LOCKED = [c for c in CATS if not c["live"]]
 CATS = [c for c in CATS if c["live"]]
 DIR_OF = {}
 for c in CATS:
@@ -1012,7 +1017,7 @@ def build_cat(c):
 {rail(f"Top {n} {c['short']}", top_keys, "top", '<a class="lnk" href="#quiz">Ma3reftich chno tkhtar?</a>')}
 {quiz}
 {rails}
-<section class="xcats" aria-labelledby="xc"><h2 id="xc">Kmmel setup dyalek</h2><div class="xgrid">{others}</div></section>
+{'<section class="xcats" aria-labelledby="xc"><h2 id="xc">Kmmel setup dyalek</h2><div class="xgrid">' + others + '</div></section>' if others else ''}
 <section class="news"><h2>Ahsan gear, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
 <p class="nores" hidden>Ma l9ina walo b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
 {vote}
@@ -1134,6 +1139,14 @@ def build_product(c, i, k):
     (ROOT / c["dir"] / f"{k}.html").write_text(page, encoding="utf-8")
 
 
+STUB = """<!doctype html><html lang="fr-MA"><head><meta charset="utf-8"><title>9rib | Setup Motafar</title><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={u}"><link rel="canonical" href="{c}"></head><body><p>9rib. <a href="{u}">Rje3 l Setup Motafar</a></p></body></html>"""
+for c in LOCKED:
+    if c["page"]:
+        (ROOT / c["page"]).write_text(STUB.format(u="./", c=SITE_URL), encoding="utf-8")
+    (ROOT / c["dir"]).mkdir(exist_ok=True)
+    for k in c["keys"]:
+        (ROOT / c["dir"] / f"{k}.html").write_text(STUB.format(u="../", c=SITE_URL), encoding="utf-8")
 for c in CATS:
     build_cat(c)
     for i, k in enumerate(c["keys"]):
@@ -1192,6 +1205,8 @@ def setup_block(st, on):
             + '</span></p></article>')
 
 
+if not SETUP_LIVE:
+    (ROOT / "setup.html").write_text(STUB.format(u="./", c=SITE_URL), encoding="utf-8")
 if SETUP_LIVE and setups:
     b0 = 2000
     sb = "".join(f'<button type="button" class="hb{" on" if b == b0 else ""}" data-b="{b}" aria-pressed="{"true" if b == b0 else "false"}">{num(b)} DH</button>' for b in SET_B)
