@@ -403,6 +403,22 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .cvh .btn{margin-top:8px;min-height:36px;font-size:14px}
 .cvv{margin-top:16px;padding:12px 14px;background:#fff8d1;color:#2d2d2d;border-radius:6px;font-size:14.5px}
 .cvt{font-size:15px;margin:20px 0 8px}
+.gpro{text-align:center;margin-top:14px;font-size:14.5px}.gpro a{color:var(--ink);font-weight:600}
+.pros-h{min-height:auto}.pro-gs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.pro-g{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--card)}.pro-g h3{font-size:22px;font-weight:600}.pr-s{font-size:13px;color:var(--muted);margin:2px 0 12px}
+.pro-l{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.pro-l li{display:grid;grid-template-columns:28px 1fr auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.pr-n{width:26px;height:26px;border-radius:50%;background:#FFD400;color:#111;display:grid;place-items:center;font-weight:700;font-size:13px;grid-row:1/3}
+.pr-m b{display:block;font-size:15px}.pr-m small{font-size:12.5px;color:var(--muted)}
+.pr-bar{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.pr-bar i{display:block;height:100%;background:#FFD400}
+.pr-p{font-weight:700;font-variant-numeric:tabular-nums}.pro-l .btn{grid-column:2/4;justify-self:start;margin-top:4px;max-width:100%;white-space:normal;text-align:left;height:auto}
+.pro-set{margin-top:56px}.pro-set h2{text-align:center;font-size:clamp(22px,2vw,28px);font-weight:500}
+.pro-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.pro-cards .edpi{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;justify-content:center}.pros-x h2{text-align:center;margin-bottom:16px}.pro-cards>div{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--card)}
+.pro-cards h3{font-size:17px;margin-bottom:8px}.pro-cards ul{margin:0;padding-left:18px;font-size:14.5px;display:grid;gap:6px}
+.edpi label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;margin-top:8px}.edpi input,.edpi select{font:inherit;width:120px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.eout{margin-top:12px;font-size:14px;background:#fff8d1;color:#2d2d2d;padding:10px 12px;border-radius:8px}
+.pr-src{margin-top:16px;font-size:12.5px;color:var(--muted);text-align:center}.pr-src a{color:inherit}
+@media (max-width:860px){.pro-gs,.pro-cards{grid-template-columns:1fr}.pro-cards .edpi{grid-column:auto;grid-row:auto}}
 .games{margin-top:56px}.games h2{font-size:clamp(22px,2vw,28px);font-weight:500;text-align:center}
 .gsel{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-items:center;max-width:980px;margin:20px auto 0}.gsel>p{font-size:13.5px;color:var(--muted);font-weight:600}
 .gchips{display:flex;flex-wrap:wrap;gap:8px}.gchips button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
@@ -821,7 +837,7 @@ def footer(root="", scripts=True):
       <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f l’Mghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
       <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{DISCORD}" {EXT} aria-label="Discord"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M19.3 5.3A16.7 16.7 0 0 0 15.2 4l-.5 1.1a15.5 15.5 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.8 16.8 0 0 0 5.1 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 10.4 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.3-.7-8.1-2.6-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
     <div><h4>Les tops</h4><ul>{pages}</ul></div>
-    <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
+    <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}pros.html">Chno kaykhdmo les pros</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
   </div>
   <p class="fine"><span>Akhir check dyal les prix: {e(d['checked_label'])}. Les prix kaytbedlo dghya: chouf l prix w stock f site dyal l boutique 9bel ma techri. Ma kayn 7ta lien affilié.</span><button class="tgl" type="button">Bdel l lon: clair / sombre</button></p>
 </div></footer>
@@ -1119,6 +1135,7 @@ def build_cat(c):
   <h2 id="gmh">Chno katl3ab? Ngolo lik ahsan souris l lo3ba dyalek</h2>
   <div class="gsel"><p>Lo3ba</p><div class="gchips gg">{gbtn}</div><p>Budget</p><div class="gchips gb">{bbtn}</div></div>
   <div class="gout" aria-live="polite"></div>
+  <p class="gpro"><a href="pros.html">Chouf chno kaykhdmo les pros f Valorant w CS2 →</a></p>
 </section>
 <script type="application/json" id="gamedata">{json.dumps({"r": gdata, "i": gitems}, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>"""
     faq_html, faq_ld = "", ""
@@ -1429,7 +1446,63 @@ document.getElementById('f').addEventListener('submit',go);if(k.value)go();
 {footer(scripts=False)}"""
 (ROOT / "stats.html").write_text(stats, encoding="utf-8")
 
-urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETUP_LIVE else []) + [f"{SITE_URL}{purl(k)}" for c in CATS for k in c["keys"]]
+PRO_DATE = "19 décembre 2026"
+PRO = [("Valorant", 709, "https://prosettings.net/guides/valorant-mouse",
+        [("Razer Viper V4 Pro", 18.76, None, "v3prose"), ("Razer Viper V3 Pro", 11.71, "v3prose", None),
+         ("Logitech G Pro X Superlight 2", 8.18, "sl2", None), ("Logitech G Pro X2 Superstrike", 6.77, None, "sl2"),
+         ("Logitech G Pro X Superlight", 6.06, "sl1", None)]),
+       ("CS2", 961, "https://prosettings.net/guides/cs2-mouse/",
+        [("Logitech G Pro X Superlight 2", 17.79, "sl2", None), ("Razer DeathAdder V4 Pro", 10.82, "dav4p", None),
+         ("Logitech G Pro X2 Superstrike", 8.95, None, "sl2"), ("Razer Viper V4 Pro", 8.01, None, "v3prose"),
+         ("Razer Viper V3 Pro", 6.97, "v3prose", None)])]
+if "souris" in CAT_OF and CAT_OF["souris"].get("live"):
+    def _prow(i, nm, pct, k, alt):
+        if k and P.get(k, {}).get("offers"):
+            right = f'<a class="btn sm" href="{purl(k)}">Men {num(best(k))} DH</a>'
+            sub = "Kayna f l’Mghrib" + (f" ({e(P[k]['name'])})" if P[k]["name"] != nm else "")
+        else:
+            right = f'<a class="btn ghost sm" href="{purl(alt)}">{e(P[alt]["name"])}: {num(best(alt))} DH</a>' if alt and P.get(alt, {}).get("offers") else ""
+            sub = "Ma l9inahach f les boutiques marocaines. 9rib liha:"
+        return (f'<li><span class="pr-n">{i}</span><div class="pr-m"><b>{e(nm)}</b><small>{sub}</small>'
+                f'<span class="pr-bar"><i style="width:{pct / 20 * 100:.0f}%"></i></span></div><span class="pr-p">{str(pct).replace(".", ",")}%</span>{right}</li>')
+    pro_lists = "".join(f'<div class="pro-g"><h3>{g}</h3><p class="pr-s">{n} pro analysé (prosettings.net, décembre 2026)</p><ol class="pro-l">'
+                        + "".join(_prow(i + 1, *r) for i, r in enumerate(rows)) + "</ol></div>" for g, n, src, rows in PRO)
+    def _pw(k):
+        m = re.search(r"\d+", P[k].get("weight") or "")
+        return int(m.group()) if m else 999
+    light = sorted([k for k in CAT_OF["souris"]["keys"] if _pw(k) <= 61 and best(k) <= 500], key=best)[:4]
+    light_html = "".join(f'<a class="xcat" href="{purl(k)}"><b>{e(P[k]["name"])}</b><small>{_pw(k)} g, {num(best(k))} DH</small></a>' for k in light)
+    pros_page = f"""{head("Chno kaykhdmo les pros: souris w settings Valorant, CS2 | Setup Motafar", "Les souris li kaykhdmo biha les pros f Valorant w CS2, ch7al kaysswaw f l’Mghrib, w les settings (DPI, sensibilité) dyalhom.", extra=og_tags("Chno kaykhdmo les pros", "Les souris w les settings dyal les pros f Valorant w CS2, b les prix f l’Mghrib.", "pros.html"))}
+{header(active='')}
+<main class="wrap">
+<section class="banner c-souris pros-h" aria-labelledby="ph"><div class="bl"><h1 id="ph">Chno kaykhdmo les pros f Valorant w CS2</h1>
+<p class="lead"><span>Ahsan souris 3and les pros</span><i aria-hidden="true">→</i><span>Ch7al kaysswaw f l’Mghrib</span><i aria-hidden="true">→</i><span>W les settings dyalhom</span></p></div></section>
+<section class="pro-gs">{pro_lists}</section>
+<section class="xcats pros-x" aria-labelledby="lt"><h2 id="lt">Budget sghir? Les pros kaykhdmo b souris khfifa. Hadi ar5es li ta7t 61 g</h2><div class="xgrid">{light_html}</div></section>
+<section class="pro-set" aria-labelledby="st"><h2 id="st">Les settings dyal les pros</h2>
+<div class="pro-cards">
+<div><h3>Valorant</h3><ul><li><b>800 DPI</b> w sensibilité <b>0,30 7tal 0,40</b></li><li>eDPI (DPI × sensibilité) bin <b>240 w 320</b></li><li>1000 Hz kafya</li></ul></div>
+<div><h3>CS2</h3><ul><li>eDPI <b>~800</b>: 400 DPI × 2,0 wla 800 DPI × 1,0</li><li>Ness dyal les pros bin <b>704 w 960</b></li><li><b>1000 Hz</b> 3and 55% dyal les pros</li><li><b>1280×960</b> stretched 3and 57%</li></ul></div>
+<div class="edpi"><h3>7seb l eDPI dyalek</h3>
+<label>Lo3ba <select id="eg"><option value="v">Valorant</option><option value="c">CS2</option></select></label>
+<label>DPI <input id="ed" type="number" inputmode="numeric" value="800" min="100" max="32000"></label>
+<label>Sensibilité <input id="es" type="number" inputmode="decimal" value="0.35" step="0.01" min="0.01"></label>
+<p class="eout" aria-live="polite"></p></div>
+</div>
+<p class="pr-src">Sources ({PRO_DATE}): <a href="https://prosettings.net/guides/valorant-mouse" {EXT}>prosettings.net Valorant</a>, <a href="https://prosettings.net/guides/cs2-mouse/" {EXT}>prosettings.net CS2</a>, <a href="https://turbosmurfs.gg/article/best-cs2-mouse-settings" {EXT}>turbosmurfs.gg</a>, <a href="https://pley.gg/?p=63237" {EXT}>pley.gg</a>, <a href="https://gamerhardware.org/valorant-pro-settings-sensitivity/" {EXT}>gamerhardware.org</a>. Les pros kaybdlo souris dghya: had l arqam kaytbdlo.</p>
+</section>
+</main>
+<script>
+(function(){{var g=document.getElementById('eg'),dp=document.getElementById('ed'),se=document.getElementById('es'),o=document.querySelector('.eout'),R={{v:[240,320],c:[704,960]}};
+function f(){{var e=Math.round((+dp.value||0)*(+String(se.value).replace(',','.')||0)),r=R[g.value],t;
+t=e<r[0]?'A9al mn ktar les pros: t9der tzid chwiya f sensibilité.':e>r[1]?'Ktar mn ktar les pros: jreb tna9es sensibilité bach t aimi mzyan.':'Nta f nafs l range dyal les pros.';
+o.innerHTML='eDPI dyalek: <b>'+e+'</b>. Les pros: '+r[0]+' 7tal '+r[1]+'. '+t}}
+g.addEventListener('change',function(){{if(g.value==='c'&&+se.value<0.6)se.value='1';if(g.value==='v'&&+se.value>0.9)se.value='0.35';f()}});dp.addEventListener('input',f);se.addEventListener('input',f);f()}})();
+</script>
+{footer()}"""
+    (ROOT / "pros.html").write_text(pros_page, encoding="utf-8")
+
+urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETUP_LIVE else []) + ([SITE_URL + "pros.html"] if (ROOT / "pros.html").exists() else []) + [f"{SITE_URL}{purl(k)}" for c in CATS for k in c["keys"]]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc><lastmod>{d['checked']}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 print(f"built {len(CATS)} category pages (" + ", ".join(f"{c['id']} {len(c['keys'])}" for c in CATS) + "), confidentialite.html, 404.html, stats.html, sitemap.xml, assets/site.css, assets/site.js")
