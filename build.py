@@ -22,6 +22,7 @@ e = html.escape
 IG = d["instagram"]
 C = d["creator"]
 IG_URL = f"https://www.instagram.com/{IG}/"
+DISCORD = d["creator"].get("discord") or "https://discord.gg/a42KZGbjvw"
 API = d.get("api", "").rstrip("/")
 TRUSTED = set(d["trusted_shops"])
 SETUP_LIVE = bool(d.get("setup_live"))
@@ -134,6 +135,10 @@ I = {
 }
 
 CSS = r"""
+.dsc{display:flex;align-items:center;gap:14px;margin-top:18px;padding:14px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card)}
+.dsc>svg{width:30px;height:30px;flex:none;color:#5865F2}.dsc p{flex:1;margin:0;font-size:14.5px;color:var(--muted)}.dsc b{display:block;color:var(--ink);font-weight:600}
+.dsc .btn{flex:none}@media (max-width:560px){.dsc{flex-wrap:wrap}.dsc .btn{width:100%;justify-content:center}}
+
 .instbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:12px;background:#151515;color:#fff;border:2px solid var(--y);border-radius:12px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:560px;margin:0 auto;font-size:14px;line-height:1.35}
 .instbar img{border-radius:9px;flex:none}.instbar span{flex:1}.instbar b{display:block;font-weight:600}.instbar i{font-style:normal;color:var(--y);font-weight:600}
 .instbar .go{background:var(--y);color:#151515;border-color:var(--y);flex:none}.instbar .x{background:none;border:0;color:#bbb;font-size:18px;cursor:pointer;padding:4px;flex:none}
@@ -763,7 +768,7 @@ def footer(root="", scripts=True):
   <div class="fgrid">
     <div><a class="logo" href="{root or './'}">SETUP MOTAFAR</a>
       <p style="margin:14px 0 0;max-width:34em">Ahsan gear gaming l kol budget f l’Mghrib, b les prix dyal les boutiques marocaines. Dyal <a href="{IG_URL}" {EXT}>ForZe Oussama</a>.</p>
-      <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
+      <div class="social"><a href="{e(C['youtube'])}" {EXT} aria-label="YouTube">{I['yt']}</a><a href="{IG_URL}" {EXT} aria-label="Instagram">{I['ig']}</a><a href="{DISCORD}" {EXT} aria-label="Discord"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M19.3 5.3A16.7 16.7 0 0 0 15.2 4l-.5 1.1a15.5 15.5 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.8 16.8 0 0 0 5.1 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 10.4 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.3-.7-8.1-2.6-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a><a href="{WA_URL}" {EXT} aria-label="Partager f WhatsApp">{I['wa']}</a></div></div>
     <div><h4>Les tops</h4><ul>{pages}</ul></div>
     <div><h4>Site</h4><ul><li><a href="{root or './'}#vote">Vote</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li>{'<li>9rib: ' + ', '.join(e(c["name"]) for c in coming) + '</li>' if coming else ''}</ul></div>
   </div>
@@ -1050,7 +1055,7 @@ def build_cat(c):
     <li><span>{I['shop']}</span><div><b>{d['stores_checked']} boutique marocaine</b><p>Kan9arno les prix dyal {d['stores_checked']} boutique marocaine, w kanwerriwk ghir les offres li f stock. Prix checkina <span class="ago">{e(d['checked_label'])}</span>.</p></div></li>
     <li><span>{I['ban']}</span><div><b>Bla liens sponsorisés</b><p>7ta boutique ma kat5elless bach tban hna. Kol {n1} tkhtar 7it {'hiya ahsan wa7da' if c['fem'] else 'howa ahsan wa7ed'} f budget dyalo, machi 7it chi wa7ed dfe3.</p></div></li>
     <li><span><img src="{e(C['avatar'])}" alt="" width="56" height="56" referrerpolicy="no-referrer"></span><div><b>Mol Chi: {e(C['name'])}</b>
-      <div class="aa"><a class="btn sm" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a><a class="btn ghost sm" href="{e(C['youtube'])}" {EXT}>YouTube</a><a class="btn ghost sm" href="{WA_URL}" {EXT}>Sift l s7abek</a></div></div></li>
+      <div class="aa"><a class="btn sm" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a><a class="btn ghost sm" href="{e(C['youtube'])}" {EXT}>YouTube</a><a class="btn ghost sm" href="{DISCORD}" {EXT}>Discord</a><a class="btn ghost sm" href="{WA_URL}" {EXT}>Sift l s7abek</a></div></div></li>
   </ul>
 </section>
 </main>
@@ -1145,6 +1150,7 @@ def build_product(c, i, k):
   <div id="avis"><h2>Wach {'tnasbek' if c['fem'] else 'ynasbek'}?</h2>
     <div class="pickif"><p>{'Khoudha' if c['fem'] else 'Khoudo'} ila:</p><ul>{''.join(f'<li>{e(x)}</li>' for x in p.get('pick_if', []))}</ul></div>
     <ul class="pc">{''.join(f'<li class="pro">{e(x)}</li>' for x in p['pros'])}{''.join(f'<li class="con">{e(x)}</li>' for x in p['cons'])}</ul>
+    <div class="dsc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M19.3 5.3A16.7 16.7 0 0 0 15.2 4l-.5 1.1a15.5 15.5 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.8 16.8 0 0 0 5.1 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 10.4 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.3-.7-8.1-2.6-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><p><b>3andek so2al 3la {e(p['name'])}?</b>Sowel l community f Discord, kayn chi wa7ed 3ando nafs souris.</p><a class="btn sm" href="{DISCORD}" {EXT}>Dkhol l Discord</a></div>
   </div>
   <div id="fiche"><h2>Fiche technique</h2>
     <table class="tbl"><tbody>{''.join(f'<tr><th>{a}</th><td>{e(str(b))}</td></tr>' for a, b in sp_full(p))}</tbody></table></div>
