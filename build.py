@@ -403,6 +403,15 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .cvh .btn{margin-top:8px;min-height:36px;font-size:14px}
 .cvv{margin-top:16px;padding:12px 14px;background:#fff8d1;color:#2d2d2d;border-radius:6px;font-size:14.5px}
 .cvt{font-size:15px;margin:20px 0 8px}
+.szv{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:center;padding:16px;border:1px solid var(--line);border-radius:6px}
+.szv figure{margin:0;display:grid;justify-items:center;gap:6px}.szv svg{max-width:100%;height:auto;overflow:visible}
+.szv figcaption{font-size:12.5px;color:var(--muted)}
+.szv .sa path{fill:rgba(21,21,21,.06);stroke:var(--ink);stroke-width:1.6}
+.szv .sb path{fill:rgba(255,212,0,.45);stroke:#b38f00;stroke-width:1.6;stroke-dasharray:5 3}
+.szv .sg{stroke:var(--line);stroke-width:.4}
+.szl{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px;font-size:13.5px}.szl small{color:var(--muted);margin-right:14px}
+.szl span{width:14px;height:14px;border-radius:3px;display:inline-block}.szl .ka{background:rgba(21,21,21,.08);border:1.6px solid var(--ink)}.szl .kb{background:rgba(255,212,0,.45);border:1.6px dashed #b38f00}
+.szd{margin-top:6px;font-size:14px}
 .cvp{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:14px}
 .cvp p{font-weight:600}
 .cvp ul{margin:6px 0 0;padding-left:18px}
@@ -593,6 +602,18 @@ if(rows.length){
 // ---- compare ----
 var dataEl=d.getElementById('cmpdata'),data=dataEl?JSON.parse(dataEl.textContent):{},sel=[],bar=$('.cmpbar'),dlg=$('dialog'),N1=bar?bar.dataset.n1:'';
 function stars(v){return '<span class="note">Niveau '+String(v).replace('.',',')+'/5</span>'}
+var SP={s:'M50,0C78,0 90,14 92,34C95,56 100,74 96,88C92,97 75,100 50,100C25,100 8,97 4,88C0,74 5,56 8,34C10,14 22,0 50,0Z',e:'M46,0C74,0 88,10 92,30C97,52 100,72 96,88C92,98 74,100 52,100C30,100 14,96 10,84C6,72 14,62 10,50C6,40 0,30 6,16C12,4 28,0 46,0Z',d:'M0,100L0,62C10,50 30,30 55,8C68,0 80,0 90,14C97,26 100,50 100,100Z'};
+function mm(n){return String(Math.round(n*10)/10).replace('.',',')}
+function sizeV(A,B){if(!A.dims||!B.dims)return '';var a=A.dims,b=B.dims,P=6;
+ function sh(p,w,h,x,y,cl){return '<g class="'+cl+'" transform="translate('+x+' '+y+') scale('+(w/100)+' '+(h/100)+')"><path d="'+p+'" vector-effect="non-scaling-stroke"/></g>'}
+ var TW=Math.max(a[1],b[1])+P*2,TH=Math.max(a[0],b[0])+P*2,SW=Math.max(a[0],b[0])+P*2,SH=Math.max(a[2],b[2])+P*2;
+ var top='<svg viewBox="0 0 '+TW+' '+TH+'" style="width:'+(TW*2.2)+'px">'+[[B,b,'sb'],[A,a,'sa']].map(function(z){return sh(z[0].ergo?SP.e:SP.s,z[1][1],z[1][0],(TW-z[1][1])/2,TH-P-z[1][0],z[2])}).join('')+'</svg>';
+ var side='<svg viewBox="0 0 '+SW+' '+SH+'" style="width:'+(SW*2.2)+'px">'+[[b,'sb'],[a,'sa']].map(function(z){return sh(SP.d,z[0][0],z[0][2],P,SH-P-z[0][2],z[1])}).join('')+'<line x1="0" x2="'+SW+'" y1="'+(SH-P)+'" y2="'+(SH-P)+'" class="sg"/></svg>';
+ function df(x,y,more,less){var v=x-y;return Math.abs(v)<1?'':(v>0?more:less).replace('#',mm(Math.abs(v))+' mm')}
+ var t=[df(a[0],b[0],'atwal b #','9sar b #'),df(a[1],b[1],'a3rad b #','dye9 b #'),df(a[2],b[2],'a3la b #','a9al f l3olw b #')].filter(Boolean);
+ return '<h4 class="cvt">L 7jem: jouj b nafs l echelle</h4><div class="szv"><figure>'+top+'<figcaption>Mn l foug</figcaption></figure><figure>'+side+'<figcaption>Mn l jnb</figcaption></figure></div>'
+ +'<p class="szl"><span class="ka"></span>'+A.name+' <small>'+mm(a[0])+' × '+mm(a[1])+' × '+mm(a[2])+' mm</small><span class="kb"></span>'+B.name+' <small>'+mm(b[0])+' × '+mm(b[1])+' × '+mm(b[2])+' mm</small></p>'
+ +(t.length?'<p class="szd"><b>'+A.name+'</b> '+t.join(', ')+' men <b>'+B.name+'</b>.</p>':'<p class="szd">Jouj 9rib b nafs l 7jem.</p>')}
 function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  function cell(win,txt){return '<td class="'+(win?'win':'')+'">'+(win?'<span class="okdot">✓</span>':'')+txt+'</td>'}
  function r(label,hint,fa,fb,wa,wb){return '<tr><th>'+label+(hint?'<small>'+hint+'</small>':'')+'</th>'+cell(wa,fa)+cell(wb,fb)+'</tr>'}
@@ -607,6 +628,7 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
   spec+=r(ra[0],'',ra[1]||'—',rb[1]||'—',wa,wb)});
  $('.dlg-b',dlg).innerHTML='<div class="cvh">'+L.map(function(p){return '<div><img src="'+p.img+'" alt=""><b>'+p.name+'</b><span class="pr">'+p.price+'</span><small>'+p.shop+', '+p.tier+'</small><a class="btn" href="'+p.url+'">Chouf les prix</a></div>'}).join('')+'</div>'
  +'<p class="cvv">'+verdict+'</p>'
+ +sizeV(A,B)
  +'<h4 class="cvt">Chkoun nchri?</h4><div class="cvp">'+L.map(function(p){return '<div><p>Khoud <b>'+p.name+'</b> ila:</p><ul>'+p.pick.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>'
  +'<h4 class="cvt">L far9 b sor3a</h4><table class="tbl"><tbody>'
  +r('Niveau','Ch7al mzyan f kolchi',stars(A.lv),stars(B.lv),better===A,better===B)
@@ -974,6 +996,10 @@ def cmp_data(c):
                   "price": dh(o[0]["price"]), "shop": o[0]["shop"], "tier": budget_label(VT[k]), "tags": ctags(p),
                   "pnum": o[0]["price"], "lv": p.get("level", 0), "cons": p["cons"], "pick": p.get("pick_if", []),
                   "brand": p.get("brand", ""), "rows": cmp_rows(p)}
+        dm = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:,\d+)?", p.get("dims") or "")] if c["id"] == "souris" else []
+        if len(dm) >= 3:
+            out[k]["dims"] = dm[:3]
+            out[k]["ergo"] = 1 if "rgonom" in (p.get("shape") or "") else 0
     return out
 
 
