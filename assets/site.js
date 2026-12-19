@@ -108,6 +108,12 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
  +r('Machi mzyan','',A.cons.join('<br>'),B.cons.join('<br>'),false,false)
  +'</tbody></table>';
  dlg.showModal()}
+(function(){var gd=d.getElementById('gamedata');if(!gd)return;var G=JSON.parse(gd.textContent),sec=d.getElementById('games'),out=$('.gout',sec);
+ function cur(sel){var b=$(sel+' [aria-pressed="true"]',sec);return b}
+ function draw(){var g=cur('.gg'),b=cur('.gb');if(!g||!b)return;var bud=+b.dataset.b,A=G.r[g.dataset.g].filter(function(x){return G.i[x[0]].p<=bud}),L=[],bs={};while(L.length<3&&A.length){var x=A[0];if(bs[G.i[x[0]].b]){for(var j=1;j<A.length&&A[j][2]>=x[2]-1;j++){if(!bs[G.i[A[j][0]].b]){x=A[j];break}}}A.splice(A.indexOf(x),1);bs[G.i[x[0]].b]=1;L.push(x)}
+  out.innerHTML=L.length?'<p class="gh">Ahsan '+L.length+' l <b>'+g.textContent+'</b>'+(bud<99999?' b '+b.textContent:'')+':</p><div class="gcards">'+L.map(function(x,i){var it=G.i[x[0]];return '<a class="gcard" href="'+it.u+'"><span class="gn">'+(i+1)+'</span><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+x[1]+'</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')+'</div>':'<p class="gh">Ma kayna 7ta souris b had l budget. Zid chwiya f l budget.</p>'}
+ $$('.gchips',sec).forEach(function(w){w.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('button',w).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});draw()})});
+ draw()})();
 function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar '+N1+' akhor':'2 m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
  function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
