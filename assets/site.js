@@ -114,6 +114,23 @@ function openCmp(){var A=data[sel[0]],B=data[sel[1]],L=[A,B];if(!A||!B)return;
   out.innerHTML=L.length?'<p class="gh">Ahsan '+L.length+' l <b>'+g.textContent+'</b>'+(bud<99999?' b '+b.textContent:'')+':</p><div class="gcards">'+L.map(function(x,i){var it=G.i[x[0]];return '<a class="gcard" href="'+it.u+'"><span class="gn">'+(i+1)+'</span><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+x[1]+'</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')+'</div>':'<p class="gh">Ma kayna 7ta souris b had l budget. Zid chwiya f l budget.</p>'}
  $$('.gchips',sec).forEach(function(w){w.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('button',w).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});draw()})});
  draw()})();
+(function(){var sel=d.getElementById('cty');if(!sel)return;var rows=$$('.offer[data-city]'),out=$('.cityr');
+ function ap(){var c=sel.value,n=0;rows.forEach(function(r){var on=c&&(' '+r.dataset.city+' ').indexOf(' '+c+' ')>=0;r.classList.toggle('near',!!on);if(on){n++;var dt=r.closest('details');if(dt)dt.open=true}});
+  out.textContent=c?(n?n+' boutique 3andha magasin f '+c+': mrkouma b lasfar.':'7ta boutique ma 3andha magasin f '+c+'. Kolhom kaywslo b livraison.'):'';try{localStorage.setItem('sm_city',c)}catch(e){}}
+ try{var v=localStorage.getItem('sm_city');if(v)sel.value=v}catch(e){}sel.addEventListener('change',ap);ap()})();
+(function(){var s=d.getElementById('pchk');if(!s)return;var i=d.getElementById('pcin'),o=$('.pcout',s),mn=+s.dataset.min,R=s.dataset.root||'../';
+ function f(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH'}
+ i.addEventListener('input',function(){var p=+i.value;o.className='pcout';if(!p){o.innerHTML='';return}var df=p-mn,r=p/mn;
+  if(r<0.7){o.classList.add('bad');o.innerHTML='<b>Rkhis bzaf ('+Math.round((1-r)*100)+'% ta7t ar5es boutique).</b> 7di rassek: momkin tkon fake, occasion wla bla garantie. <a href="'+R+'fake.html">Kifach t3ref souris original</a>.'}
+  else if(r<=1.03){o.classList.add('ok');o.innerHTML='<b>Prix mzyan.</b> Ar5es boutique marocaine 3andna: '+f(mn)+' ('+s.dataset.shop+').'+(r<0.95?' Ila kan l bay3 machi boutique, talab facture w garantie.':'')}
+  else{o.classList.add('hi');o.innerHTML='<b>Ghali b '+f(df)+'.</b> Kayna b '+f(mn)+' f '+s.dataset.shop+'. <a href="#offres">Chouf les prix</a>.'}})})();
+(function(){var gd=d.getElementById('gamedata'),sec=d.getElementById('hand');if(!gd||!sec)return;var G=JSON.parse(gd.textContent).i,hl=d.getElementById('hl'),hv=d.getElementById('hlv'),out=$('.hout',sec),res=$('.hres',sec),F={palm:[.60,.67],claw:[.55,.62],tip:[.50,.57]};
+ function go(){var h=+hl.value,g=$('.hg [aria-pressed="true"]',sec).dataset.k,lo=Math.round(h*10*F[g][0]),hi=Math.round(h*10*F[g][1]);hv.textContent=String(h).replace('.',',')+' cm';
+  var L=Object.keys(G).filter(function(k){return G[k].L>=lo&&G[k].L<=hi}).sort(function(a,b){return G[b].lv-G[a].lv||G[a].p-G[b].p});
+  var pick=[],seen={};[[0,350],[350,800],[800,99999]].forEach(function(r){var k=L.filter(function(k){return G[k].p>=r[0]&&G[k].p<r[1]&&!seen[k]})[0];if(k){seen[k]=1;pick.push(k)}});
+  res.innerHTML='Souris li tol dyalha bin <b>'+lo+' w '+hi+' mm</b>. 3andna <b>'+L.length+'</b> souris f had l 7jem.';
+  out.innerHTML=pick.map(function(k){var it=G[k];return '<a class="gcard" href="'+it.u+'"><img src="'+it.i+'" alt="" loading="lazy" width="96" height="96"><span class="gt"><b>'+it.n+'</b><small>'+String(it.L).replace('.',',')+' mm</small></span><span class="gp">'+String(it.p).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH</span></a>'}).join('')||'<p>Ma l9ina 7ta souris f had l 7jem. Jreb grip akhor.</p>'}
+ hl.addEventListener('input',go);$('.hg',sec).addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;$$('.hg button',sec).forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});go()});go()})();
 function updBar(){if(!bar)return;bar.classList.toggle('on',sel.length>0);$('.cnt',bar).textContent=sel.length===1?'Khtar '+N1+' akhor':'2 m5tarin';$('.go',bar).disabled=sel.length<2}
 if(bar&&dlg){
  function mark(k,on){$$('.cmp input[value="'+k+'"]').forEach(function(x){x.checked=on})}
