@@ -360,6 +360,18 @@ button,input,select{font:inherit;color:inherit}
 .soon li em{font-style:normal;font-size:11px;background:var(--y);color:#151515;padding:0 7px;border-radius:2px}
 
 /* about block */
+.faq{margin-top:64px}.faq h2{text-align:center;font-size:clamp(22px,2vw,28px);font-weight:500}
+.fql{max-width:900px;margin:24px auto 0;display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 20px;font-weight:600;font-size:15.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.fqa{padding:0 20px 18px;font-size:14.5px;color:var(--muted)}
+.fqa ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:0 32px}
+.fqa li{display:flex;gap:8px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line)}
+.fqa li a{color:var(--ink);font-weight:500;text-decoration:none;flex:1}.fqa li a:hover{text-decoration:underline}
+.fqa li span{font-size:12.5px}.fqa li b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
 .about{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
 .about h2{text-align:center;font-size:clamp(22px,2vw,28px);font-weight:500}
 .about ul{list-style:none;margin:28px auto 0;padding:0;max-width:900px;display:grid;gap:22px}
@@ -1026,6 +1038,29 @@ def build_cat(c):
   <div class="opts">{vote_btns}</div>
   <div class="vres" hidden></div>
 </section>"""
+    faq_html, faq_ld = "", ""
+    if c["id"] == "souris":
+        tp = [(t, t["product"]) for t in c["tiers"]]
+        wl = [k for k in c["keys"] if P[k].get("wireless")]
+        mid = next((k for t, k in tp if t["id"] == "400"), tp[len(tp) // 2][1])
+        qa = [
+            (f"Chno hiya ahsan souris gaming f l’Mghrib?",
+             "Kat3t9ed 3la budget dyalek. Hadi ahsan wa7da f kol budget: " + "; ".join(f"ta {num(int(t['id']))} DH: {P[k]['name']} ({num(best(k))} DH)" for t, k in tp) + ".",
+             "<ul>" + "".join(f'<li><a href="{c["dir"]}/{k}.html">{e(P[k]["name"])}</a><span>ta {num(int(t["id"]))} DH</span><b>{num(best(k))} DH</b></li>' for t, k in tp) + "</ul>"),
+            ("Ch7al kayswa souris gaming mzyana?",
+             f"F l’Mghrib kayna men {num(best(c['keys'][0]))} DH 7tal {num(best(c['keys'][-1]))} DH. Ila bghiti wa7da mzyana l gaming bla ma tkhser bzaf, {P[mid]['name']} kayna b {num(best(mid))} DH.", None),
+            ("Fin nchri souris gaming b ar5es prix f l’Mghrib?",
+             f"Kan9arno les prix dyal {d['stores_checked']} boutique marocaine w kanwerriwk ghir les offres li f stock. F page dyal kol souris, l boutique l2ewla hiya l ar5es.", None),
+            ("Souris b lkhit wla bla khit?",
+             "B lkhit rkhisa w ma kat7tajch tcharjiha." + (f" Bla khit katbda men {num(best(wl[0]))} DH ({P[wl[0]]['name']}) w kat3tik l7orriya f l bureau bla khit ytchebbek." if wl else ""), None),
+            ("Wach had les prix m7ddthin?",
+             f"Les prix kaytcheckaw kol nhar automatiquement (akher check: {d['checked_label']}). L prix y9der ytbddel f boutique, chouf l prix f site dyal boutique 9bel ma tchri.", None),
+        ]
+        faq_html = '<section class="faq" aria-labelledby="fq"><h2 id="fq">So2alat li katsowlo bzaf</h2><div class="fql">' + "".join(
+            f'<details{" open" if i == 0 else ""}><summary>{e(q)}</summary><div class="fqa">{h or "<p>" + e(a) + "</p>"}</div></details>' for i, (q, a, h) in enumerate(qa)) + "</div></section>"
+        fld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, h in qa]}
+        faq_ld = '<script type="application/ld+json">' + json.dumps(fld, ensure_ascii=False).replace("</", "<\\/") + '</script>'
     others = "".join(f'<a class="xcat" href="{x["url"]}"><span>{I.get(x["id"], I["mouse"] if x["id"] == "souris" else "")}</span><b>{e(x["title"])}</b><small>Top {len(x["tiers"])} l kol budget</small></a>'
                      for x in CATS if x["id"] != c["id"])
     page = f"""{head(title, desc, extra=og_tags(h1, desc, c['page']))}
@@ -1049,6 +1084,7 @@ def build_cat(c):
 <section class="news"><h2>Ahsan gear, les prix w la liste jaya: kolchi f Instagram</h2><a class="btn ghost" href="{IG_URL}" {EXT}>{I['ig']} Follow @{e(IG)}</a></section>
 <p class="nores" hidden>Ma l9ina walo b had l b7at. <button class="qagain freset" type="button">Chouf kolchi</button></p>
 {vote}
+{faq_html}
 <section class="about" aria-labelledby="ab">
   <h2 id="ab">Setup Motafar: ahsan gear gaming b ar5es prix f l’Mghrib</h2>
   <ul>
@@ -1062,6 +1098,7 @@ def build_cat(c):
 <div class="cmpbar" role="region" aria-label="Compari" data-n1="{e(n1)}"><span class="cnt">Khtar {n1} akhor</span><button class="btn sm go" type="button" disabled>Compari</button><button class="x" type="button" aria-label="Annuler">✕</button></div>
 <dialog aria-label="Comparaison"><div class="dlg-h"><h3>Comparaison</h3><button class="btn ghost sm close" type="button">Sedd</button></div><div class="dlg-b"></div></dialog>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
+{faq_ld}
 <script type="application/json" id="cmpdata">{json.dumps(cmp_data(c), ensure_ascii=False).replace('</', '<\\/')}</script>
 {footer()}"""
     (ROOT / (c["page"] or "index.html")).write_text(page, encoding="utf-8")
