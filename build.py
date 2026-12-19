@@ -68,6 +68,8 @@ def img_src(k):
 
 def img(k, root="", eager=False, size=400):
     src = img_src(k)
+    if size <= 320 and src.endswith(f"/{k}.webp") and (ROOT / "assets" / "img" / f"{k}-s.webp").exists():
+        src = f"assets/img/{k}-s.webp"            # card-size copy, half the weight on phones
     local = src.startswith("assets/")
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     rp = "" if local else ' referrerpolicy="no-referrer"'
@@ -132,6 +134,10 @@ I = {
 }
 
 CSS = r"""
+.instbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:12px;background:#151515;color:#fff;border:2px solid var(--y);border-radius:12px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:560px;margin:0 auto;font-size:14px;line-height:1.35}
+.instbar img{border-radius:9px;flex:none}.instbar span{flex:1}.instbar b{display:block;font-weight:600}.instbar i{font-style:normal;color:var(--y);font-weight:600}
+.instbar .go{background:var(--y);color:#151515;border-color:var(--y);flex:none}.instbar .x{background:none;border:0;color:#bbb;font-size:18px;cursor:pointer;padding:4px;flex:none}
+
 .c-setup .bbud{margin-top:14px}.stog{display:inline-flex;margin:18px auto 0;border:2px solid #151515;border-radius:999px;background:#fff;padding:3px;gap:2px}
 .stog button{border:0;background:none;border-radius:999px;padding:8px 18px;font:600 15px Inter,sans-serif;color:#151515;cursor:pointer}.stog button.on{background:#151515;color:var(--y)}
 .sres{margin-top:14px}.setup{background:#fff;color:#2d2d2d;border:2px solid #151515;border-radius:10px;box-shadow:0 6px 0 #151515;padding:16px;text-align:left}
@@ -626,6 +632,18 @@ if(sres){var sB=2000,sS='0',sbs=$$('.c-setup .hb'),sts=$$('.stog button');
  sbs.forEach(function(b){b.addEventListener('click',function(){sB=+b.dataset.b;sbs.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
  sts.forEach(function(b){b.addEventListener('click',function(){sS=b.dataset.s;sts.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o?'true':'false')});sU()})});
  var qs=q.get('b');if(qs){var hb2=sbs.filter(function(x){return x.dataset.b===qs})[0];if(hb2)hb2.click()}}
+
+// ---- install as an app (add to home screen) ----
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register((d.documentElement.dataset.root||'')+'sw.js').catch(function(){})})}
+(function(){var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(standalone)return;
+ var seen;try{seen=localStorage.getItem('sm_inst')}catch(e){}if(seen)return;
+ var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent),deferred=null;
+ function bar(html,onGo){var b=d.createElement('div');b.className='instbar';b.setAttribute('role','status');b.innerHTML='<img src="'+(d.documentElement.dataset.root||'')+'assets/icon-192.png" alt="" width="40" height="40"><span>'+html+'</span>'+(onGo?'<button class="btn sm go" type="button">Zid l app</button>':'')+'<button class="x" type="button" aria-label="Sedd">✕</button>';
+  d.body.appendChild(b);function bye(){b.remove();try{localStorage.setItem('sm_inst','1')}catch(e){}}
+  $('.x',b).addEventListener('click',bye);if(onGo)$('.go',b).addEventListener('click',function(){onGo();bye()})}
+ addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();deferred=ev;setTimeout(function(){bar('<b>Setup Motafar f telephone dyalek</b>Zidha l écran d’accueil, t7ellha b click wa7d.',function(){deferred.prompt()})},8000)});
+ if(ios&&/safari/i.test(navigator.userAgent)){setTimeout(function(){bar('<b>Zid Setup Motafar l écran d’accueil</b>Wrek 3la <i aria-label="Partager"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></i> lta7t, mn b3d «Sur l’écran d’accueil».',null)},8000)}
+})();
 // ---- vote ----
 var vb=$('.vote');
 if(vb&&API){var opts=$('.opts',vb),out=$('.vres',vb);
@@ -676,6 +694,11 @@ def head(title, desc=None, root="", extra="", noindex=False):
 <meta name="darkreader-lock">
 <script>try{{var t=localStorage.getItem('sm_theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Setup Motafar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preload" href="{root}assets/fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="{root}assets/fonts/Inter-SemiBold.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="{root}assets/site.css?v={VER}">
@@ -1283,3 +1306,22 @@ urls = [SITE_URL + c["page"] for c in CATS] + ([SITE_URL + "setup.html"] if SETU
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc><lastmod>{d['checked']}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 print(f"built {len(CATS)} category pages (" + ", ".join(f"{c['id']} {len(c['keys'])}" for c in CATS) + "), confidentialite.html, 404.html, stats.html, sitemap.xml, assets/site.css, assets/site.js")
+
+# ---------- installable app: manifest + service worker ----------
+(ROOT / "manifest.webmanifest").write_text(json.dumps({
+    "name": "Setup Motafar", "short_name": "Setup Motafar", "lang": "fr-MA",
+    "description": "Ahsan gear gaming l kol budget f l’Mghrib, b ar5es prix.",
+    "start_url": "./?r=app", "scope": "./", "display": "standalone",
+    "background_color": "#FFD400", "theme_color": "#151515",
+    "icons": [{"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+              {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+              {"src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
+    ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "sw.js").write_text("""// pages: network first, saved copy when offline. assets: saved copy first, refreshed in the background.
+var C='sm-""" + VER + """';
+self.addEventListener('install',function(e){self.skipWaiting();e.waitUntil(caches.open(C).then(function(c){return c.addAll(['./','assets/site.css?v=""" + VER + """','assets/site.js?v=""" + VER + """','assets/fonts/Inter-Regular.woff','assets/fonts/Inter-SemiBold.woff','assets/icon-192.png'])}))});
+self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==C}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
+self.addEventListener('fetch',function(e){var r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+ if(r.mode==='navigate'){e.respondWith(fetch(r).then(function(res){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)});return res}).catch(function(){return caches.match(r).then(function(m){return m||caches.match('./')})}));return}
+ e.respondWith(caches.match(r).then(function(m){var net=fetch(r).then(function(res){if(res.ok){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)})}return res}).catch(function(){return m});return m||net}))});
+""", encoding="utf-8")
