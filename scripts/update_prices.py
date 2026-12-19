@@ -113,7 +113,8 @@ def main():
     today = date.today()
     report = {"date": today.isoformat(), "applied": [], "out_of_stock": [], "back_in_stock": [],
               "not_applied": [], "unreadable": [], "checked": 0, "read": 0}
-    keys = [k for k, p in d["products"].items() if p.get("offers")]
+    live = set(d.get("live_cats") or [])          # locked categories are not checked: the live ones get the full time
+    keys = [k for k, p in d["products"].items() if p.get("offers") and (not live or p.get("cat", "souris") in live)]
     # read every shop page first: one thread per shop (pages of the same shop one after another,
     # so no shop gets hammered), with a time budget so the job always finishes and saves
     jobs = {}
