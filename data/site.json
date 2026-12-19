@@ -13547,34 +13547,59 @@
  ],
  "coming": [
   {
-   "name": "Chaises gaming",
-   "emoji": "🪑",
-   "id": "chaise"
+   "name": "Setup kamel",
+   "emoji": "🖥️",
+   "id": "setup"
+  },
+  {
+   "name": "Claviers gaming",
+   "emoji": "⌨️",
+   "id": "clavier"
+  },
+  {
+   "name": "Casques gaming",
+   "emoji": "🎧",
+   "id": "casque"
+  },
+  {
+   "name": "Écrans gaming",
+   "emoji": "🖵",
+   "id": "ecran"
+  },
+  {
+   "name": "Tapis de souris",
+   "emoji": "🟫",
+   "id": "tapis"
   }
  ],
  "vote": [
   {
-   "label": "Chaises gaming",
-   "id": "chaise",
-   "emoji": "🪑"
-  },
-  {
-   "label": "Micros w streaming",
-   "id": "stream",
-   "emoji": "🎙️"
-  },
-  {
-   "label": "Manettes",
-   "id": "manette",
-   "emoji": "🎮"
-  },
-  {
-   "label": "PC gaming",
-   "id": "pc",
+   "label": "Setup kamel",
+   "id": "setup",
    "emoji": "🖥️"
+  },
+  {
+   "label": "Claviers gaming",
+   "id": "clavier",
+   "emoji": "⌨️"
+  },
+  {
+   "label": "Casques gaming",
+   "id": "casque",
+   "emoji": "🎧"
+  },
+  {
+   "label": "Écrans gaming",
+   "id": "ecran",
+   "emoji": "🖵"
+  },
+  {
+   "label": "Tapis de souris",
+   "id": "tapis",
+   "emoji": "🟫"
   }
  ],
- "setup_live": true,
+ "setup_live": false,
  "api": "https://setupmotafar-api.forzedude.workers.dev",
  "cf_beacon": "335218ee5b574f17b78972612ecb7b27",
  "catalog": [
@@ -13948,5 +13973,8 @@
     "backup": "276cxf"
    }
   ]
- }
+ },
+ "live_cats": [
+  "souris"
+ ]
 }
