@@ -1,10 +1,20 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "applied": [],
  "out_of_stock": [],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
+  {
+   "product": "aerox5",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv335k",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
   {
    "product": "basx",
    "shop": "MaxPC",
@@ -14,11 +24,6 @@
    "product": "cobra",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "dae",
@@ -132,6 +137,11 @@
   },
   {
    "product": "hxcore",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hxcore",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
@@ -139,16 +149,6 @@
    "product": "hxsurge",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "nagav2",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "orochi",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "pulsefire",
