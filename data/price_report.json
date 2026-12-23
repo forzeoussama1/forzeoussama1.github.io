@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "applied": [
   {
    "product": "x2ss",
    "name": "Logitech G Pro X2 Superstrike",
    "shop": "PCStore",
-   "from": 1849,
-   "to": 2199
+   "from": 2199,
+   "to": 1849
   }
  ],
  "out_of_stock": [],
@@ -14,84 +14,14 @@
  "not_applied": [],
  "unreadable": [
   {
-   "product": "basv3",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "basv3",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "basv3",
-   "shop": "Espace Gamers",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basv3",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "basv3",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "basv3",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basv3",
-   "shop": "SmartMarket",
-   "why": "URLError"
-  },
-  {
-   "product": "basv335k",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basv3pro",
-   "shop": "Myordi",
-   "why": "URLError"
-  },
-  {
-   "product": "basv3pro",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basx",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "basx",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basx",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
    "product": "basx",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
   {
    "product": "basx",
-   "shop": "Myordi",
-   "why": "URLError"
-  },
-  {
-   "product": "basx",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
   },
   {
    "product": "cobra",
@@ -100,33 +30,8 @@
   },
   {
    "product": "cobra",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "cobra",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "cobra",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "cobra",
-   "shop": "AgaGaming",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "cobra",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "cobrapro",
@@ -134,59 +39,14 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "cobrapro",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "SmartMarket",
-   "why": "URLError"
-  },
-  {
-   "product": "dae",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "dae",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "dae",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "dae",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "dae",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
   {
-   "product": "dae",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
    "product": "dav2x",
-   "shop": "Asus Store",
+   "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "dav2x",
-   "shop": "AgaGaming",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "dav2x",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
   },
   {
    "product": "dav3",
@@ -194,11 +54,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "dav3",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "dav3hs",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -209,44 +64,9 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "dav3hs",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "SmartMarket",
-   "why": "URLError"
-  },
-  {
    "product": "dav3pro",
    "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "Qwerty",
-   "why": "URLError"
   },
   {
    "product": "dav3pro",
@@ -264,16 +84,6 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "dav4p",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g102",
-   "shop": "CasaConfig",
-   "why": "URLError"
-  },
-  {
    "product": "g102",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -284,11 +94,6 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "g102",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
    "product": "g305",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -297,21 +102,6 @@
    "product": "g305",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
-  },
-  {
-   "product": "g305",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g305",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "g305",
-   "shop": "Lehardware",
-   "why": "URLError"
   },
   {
    "product": "g305",
@@ -319,54 +109,14 @@
    "why": "no product data on page"
   },
   {
-   "product": "g305",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g305",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g305",
-   "shop": "CasaConfig",
-   "why": "URLError"
-  },
-  {
-   "product": "g305",
-   "shop": "Myordi",
-   "why": "URLError"
-  },
-  {
    "product": "g309",
    "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
    "product": "g309",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "g309",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g309",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "g309",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "g309",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
   },
   {
    "product": "g309",
@@ -385,38 +135,8 @@
   },
   {
    "product": "g502h",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g502h",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "g502h",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g502h",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g502h",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g502h",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "g502h",
-   "shop": "Myordi",
-   "why": "URLError"
   },
   {
    "product": "g502ls",
@@ -430,48 +150,18 @@
   },
   {
    "product": "g502x",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g502x",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g502x",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
    "product": "g502x",
-   "shop": "Espace Gamers",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g502x",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "g502x",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "g502x",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g502x",
-   "shop": "GamingLab",
-   "why": "URLError"
   },
   {
    "product": "g502x",
    "shop": "Myordi",
-   "why": "URLError"
+   "why": "no product data on page"
   },
   {
    "product": "g502xls",
@@ -479,19 +169,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "g502xls",
-   "shop": "Qwerty",
-   "why": "URLError"
-  },
-  {
    "product": "g502xplus",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g502xplus",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
   },
   {
    "product": "g502xplus",
@@ -502,16 +182,6 @@
    "product": "g502xplus",
    "shop": "Asus Store",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "g502xplus",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "g502xplus",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
   },
   {
    "product": "gm100",
@@ -534,21 +204,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "gm300",
-   "shop": "Myordi",
-   "why": "URLError"
-  },
-  {
-   "product": "gm300",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "gm51",
-   "shop": "SmartMarket",
-   "why": "URLError"
-  },
-  {
    "product": "gpro2",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
@@ -559,34 +214,9 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "gpro2",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "harpoon",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "harpoon",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "haste2wl",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
    "product": "hxcore",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "hxcore",
-   "shop": "SmartMarket",
-   "why": "URLError"
   },
   {
    "product": "hxsurge",
@@ -594,49 +224,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "katar",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "nagav2",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "nagav2",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
    "product": "nagav2",
    "shop": "Asus Store",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "nagav2",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "orochi",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "orochi",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "pulsefire",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "r1",
-   "shop": "GamingLab",
-   "why": "URLError"
   },
   {
    "product": "r1",
@@ -644,39 +234,14 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "r5ultra",
-   "shop": "GamingLab",
-   "why": "URLError"
-  },
-  {
-   "product": "sl1",
-   "shop": "Techspace",
+   "product": "r3",
+   "shop": "Asus Store",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "sl1",
-   "shop": "Qwerty",
-   "why": "URLError"
-  },
-  {
-   "product": "sl1",
-   "shop": "GamingLab",
-   "why": "URLError"
   },
   {
    "product": "sl1",
    "shop": "Maydan",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "sl2",
-   "shop": "Qwerty",
-   "why": "URLError"
-  },
-  {
-   "product": "sl2",
-   "shop": "GamingLab",
-   "why": "URLError"
   },
   {
    "product": "sl2",
@@ -689,19 +254,14 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "sl2",
-   "shop": "Africa Gaming",
-   "why": "URLError"
+   "product": "sl2dex",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
   },
   {
    "product": "sl2dex",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "Osaka Gaming",
-   "why": "URLError"
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
   },
   {
    "product": "sl2dex",
@@ -710,18 +270,8 @@
   },
   {
    "product": "sl2dex",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "sl2dex",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "GamingLab",
-   "why": "URLError"
   },
   {
    "product": "sl2dex",
@@ -729,19 +279,9 @@
    "why": "no product data on page"
   },
   {
-   "product": "sl2dex",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "v3prose",
    "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "v3prose",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
   },
   {
    "product": "viper",
@@ -754,19 +294,9 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "viper",
-   "shop": "Africa Gaming",
-   "why": "URLError"
-  },
-  {
-   "product": "viper",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "x11",
-   "shop": "GamingLab",
-   "why": "URLError"
+   "shop": "Asus Store",
+   "why": "HTTPError 502"
   },
   {
    "product": "x2ss",
@@ -779,26 +309,11 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "x2ss",
+   "product": "x6",
    "shop": "Asus Store",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "x2ss",
-   "shop": "Lehardware",
-   "why": "URLError"
-  },
-  {
-   "product": "x2ss",
-   "shop": "PCPortable",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "x2ss",
-   "shop": "Qwerty",
-   "why": "URLError"
   }
  ],
- "checked": 277,
- "read": 120
+ "checked": 284,
+ "read": 224
 }
