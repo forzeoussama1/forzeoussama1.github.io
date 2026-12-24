@@ -1,18 +1,25 @@
 {
- "date": "2026-12-23",
- "applied": [
-  {
-   "product": "x2ss",
-   "name": "Logitech G Pro X2 Superstrike",
-   "shop": "PCStore",
-   "from": 2199,
-   "to": 1849
-  }
- ],
+ "date": "2026-12-24",
+ "applied": [],
  "out_of_stock": [],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
+  {
+   "product": "basv3",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv3",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv3pro",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
   {
    "product": "basx",
    "shop": "MaxPC",
@@ -45,7 +52,12 @@
   },
   {
    "product": "dav2x",
-   "shop": "Techspace",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "dav2x",
+   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -69,14 +81,14 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "dav3pro",
-   "shop": "AgaGaming",
-   "why": "HTTPError 429"
-  },
-  {
    "product": "dav4p",
    "shop": "UltraPC",
    "why": "HTTPError 403"
+  },
+  {
+   "product": "dav4p",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "dav4p",
@@ -97,6 +109,11 @@
    "product": "g305",
    "shop": "UltraPC",
    "why": "HTTPError 403"
+  },
+  {
+   "product": "g305",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "g305",
@@ -115,6 +132,11 @@
   },
   {
    "product": "g309",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g309",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
@@ -127,6 +149,11 @@
    "product": "g502h",
    "shop": "UltraPC",
    "why": "HTTPError 403"
+  },
+  {
+   "product": "g502h",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "g502h",
@@ -175,12 +202,12 @@
   },
   {
    "product": "g502xplus",
-   "shop": "AgaGaming",
+   "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
    "product": "g502xplus",
-   "shop": "Asus Store",
+   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -204,8 +231,13 @@
    "why": "no product data on page"
   },
   {
+   "product": "gm51",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "gpro2",
-   "shop": "AgaGaming",
+   "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
@@ -229,14 +261,14 @@
    "why": "HTTPError 429"
   },
   {
+   "product": "orochi",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "r1",
    "shop": "UltraPC",
    "why": "HTTPError 403"
-  },
-  {
-   "product": "r3",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
   },
   {
    "product": "sl1",
@@ -270,11 +302,6 @@
   },
   {
    "product": "sl2dex",
-   "shop": "AgaGaming",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "sl2dex",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
@@ -296,7 +323,7 @@
   {
    "product": "x11",
    "shop": "Asus Store",
-   "why": "HTTPError 502"
+   "why": "HTTPError 429"
   },
   {
    "product": "x2ss",
@@ -307,13 +334,8 @@
    "product": "x2ss",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "x6",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
   }
  ],
- "checked": 284,
- "read": 224
+ "checked": 278,
+ "read": 212
 }
