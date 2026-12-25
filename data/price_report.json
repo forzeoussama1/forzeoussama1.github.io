@@ -1,23 +1,24 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "applied": [],
- "out_of_stock": [],
+ "out_of_stock": [
+  {
+   "product": "basx",
+   "name": "Razer Basilisk V3 X HyperSpeed",
+   "shop": "Espace Gamers"
+  }
+ ],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
-  {
-   "product": "basv3",
-   "shop": "AgaGaming",
-   "why": "HTTPError 429"
-  },
   {
    "product": "basv3",
    "shop": "Asus Store",
    "why": "HTTPError 429"
   },
   {
-   "product": "basv3pro",
-   "shop": "AgaGaming",
+   "product": "basx",
+   "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
@@ -42,6 +43,11 @@
   },
   {
    "product": "cobrapro",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cobrapro",
    "shop": "Asus Store",
    "why": "HTTPError 429"
   },
@@ -49,6 +55,11 @@
    "product": "dae",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "dav2x",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
   },
   {
    "product": "dav2x",
@@ -72,6 +83,11 @@
   },
   {
    "product": "dav3hs",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "dav3hs",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
   },
@@ -87,11 +103,6 @@
   },
   {
    "product": "dav4p",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "dav4p",
    "shop": "NextLevel PC",
    "why": "HTTPError 403"
   },
@@ -109,11 +120,6 @@
    "product": "g305",
    "shop": "UltraPC",
    "why": "HTTPError 403"
-  },
-  {
-   "product": "g305",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
   },
   {
    "product": "g305",
@@ -124,16 +130,6 @@
    "product": "g305",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g309",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "g309",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
   },
   {
    "product": "g309",
@@ -222,11 +218,6 @@
   },
   {
    "product": "gm300",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "gm300",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
@@ -237,7 +228,7 @@
   },
   {
    "product": "gpro2",
-   "shop": "Techspace",
+   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -292,12 +283,12 @@
   },
   {
    "product": "sl2dex",
-   "shop": "Asus Store",
+   "shop": "Maydan",
    "why": "HTTPError 429"
   },
   {
    "product": "sl2dex",
-   "shop": "Maydan",
+   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -331,11 +322,11 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "x2ss",
-   "shop": "AgaGaming",
+   "product": "x3",
+   "shop": "Asus Store",
    "why": "HTTPError 429"
   }
  ],
- "checked": 278,
- "read": 212
+ "checked": 279,
+ "read": 216
 }
