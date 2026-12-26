@@ -1,8 +1,8 @@
 # Setup Motafar
 
-La meilleure souris gamer pour chaque budget au Maroc. Site : https://forzeoussama1.github.io
+أحسن souris gaming ف المغرب لكل budget: https://forzeoussama1.github.io
 
-- Les produits, prix et boutiques sont dans `data/mice.json`.
-- `python3 build.py` régénère `index.html` et `sitemap.xml` à partir de ce fichier.
-- Le site est publié automatiquement par GitHub Pages à chaque modification de la branche `main`.
-- `python3 scripts/make_og.py` redessine l'image d'aperçu des liens (`assets/og.jpg`).
+- `data/site.json`: les souris, les boutiques et les prix (mis à jour chaque matin par GitHub Actions).
+- `data/text.json`: toutes les phrases du site, et un avis par souris (`verdicts`).
+- `assets/style.css`, `assets/app.js`: le design et le script.
+- `python3 build.py` régénère toutes les pages. `python3 scripts/make_og.py` redessine l'image de partage.
