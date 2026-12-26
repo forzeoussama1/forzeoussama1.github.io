@@ -190,6 +190,8 @@ def page(path, title, desc, body, root="", h=False, noindex=False, ld=None, og="
 <title>{e(title)}</title>
 {meta}
 <meta name="theme-color" content="#ffd90a">
+<meta name="color-scheme" content="light">
+<meta name="darkreader-lock">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
 <link rel="manifest" href="{root}manifest.webmanifest">
