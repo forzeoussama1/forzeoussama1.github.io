@@ -1,13 +1,14 @@
 {
  "name": "Setup Motafar",
  "short_name": "Setup Motafar",
- "lang": "fr-MA",
- "description": "Ahsan gear gaming l kol budget f l’Mghrib, b ar5es prix.",
+ "lang": "ary",
+ "dir": "rtl",
+ "description": "أحسن souris gaming ف المغرب لكل budget",
  "start_url": "./?r=app",
  "scope": "./",
  "display": "standalone",
- "background_color": "#FFD400",
- "theme_color": "#151515",
+ "background_color": "#ffd90a",
+ "theme_color": "#ffd90a",
  "icons": [
   {
    "src": "assets/icon-192.png",
