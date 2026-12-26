@@ -1,6 +1,6 @@
 # Setup Motafar
 
-أحسن souris gaming ف المغرب لكل budget: https://forzeoussama1.github.io
+أرخص أثمنة les souris gaming ف المغرب: https://forzeoussama1.github.io
 
 - `data/site.json`: les souris, les boutiques et les prix (mis à jour chaque matin par GitHub Actions).
 - `data/text.json`: toutes les phrases du site, et un avis par souris (`verdicts`).

@@ -85,7 +85,7 @@ def num(n):
 
 
 def nm(n):
-    for a in ("G502 X", "V2 X", "V3 X", "Naga V2", "Haste 2", "G Pro X2", "G Pro X", "G Pro 2", "Viper V3", "DeathAdder V3", "DeathAdder V2", "Basilisk V3", "V4 Pro", "V3 Pro"):
+    for a in ("G502 X", "V2 X", "V3 X", "Naga V2", "Haste 2", "G Pro X2", "G Pro X", "G Pro 2", "Superlight 2", "Viper V3", "DeathAdder V3", "DeathAdder V2", "Basilisk V3", "V4 Pro", "V3 Pro"):
         n = n.replace(a, a.replace(" ", "\u00a0"))
     return n
 
@@ -168,6 +168,31 @@ def kind(k):
     return ", ".join(filter(None, [f"{grams(k)} غرام" if grams(k) else "", U["f_wl"] if P[k].get("wireless") else U["f_wd"]])).replace(",", "،")
 
 
+def nshops(n):
+    return U["n1"] if n == 1 else U["n2"] if n == 2 else (U["n10"] if n <= 10 else U["n11"]).format(n=n)
+
+
+def brand(k):
+    return re.sub(r" *\(.*", "", P[k].get("brand") or "") or P[k]["name"].split()[0]
+
+
+# hand sizes a mouse suits: from its length and width, corrected where the written opinion says otherwise
+BIG_ONLY = {"dae", "dav3hs", "dav3pro", "sl2dex", "g502x"}
+
+
+def hands(k):
+    m = re.findall(r"\d+(?:,\d+)?", P[k].get("dims") or "")
+    if len(m) < 2:
+        return []
+    L, W = (float(x.replace(",", ".")) for x in m[:2])
+    if k in BIG_ONLY:
+        return ["l"]
+    return [h for h, on in (("s", L <= 120 and W <= 70), ("m", 116 <= L <= 127.5 and W <= 70), ("l", L >= 124 or W > 72)) if on]
+
+
+SOON = "".join(f'<span><bdi>{x}</bdi> <i>{U["soon"]}</i></span>' for x in ("Claviers", "Casques", "Écrans", "Tapis"))
+
+
 # ---------- page shell ----------
 def page(path, title, desc, body, root="", h=False, noindex=False, ld=None, og="assets/og.jpg"):
     url = SITE + ("" if path == "index.html" else path)
@@ -189,7 +214,7 @@ def page(path, title, desc, body, root="", h=False, noindex=False, ld=None, og="
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 {meta}
-<meta name="theme-color" content="#ffd90a">
+<meta name="theme-color" content="#161512">
 <meta name="color-scheme" content="light">
 <meta name="darkreader-lock">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
@@ -199,13 +224,15 @@ def page(path, title, desc, body, root="", h=False, noindex=False, ld=None, og="
 <link rel="stylesheet" href="{root}assets/style.css?v={VER}">
 </head>
 <body>
-<header class="top{' h' if h else ''}"><a class="logo" href="{home}">{LOGO}</a><nav><a href="{home}#list">{bi(U['nav_all'])}</a><a href="{root}boutiques.html">{bi(U['nav_shops'])}</a><a href="{IG}" {EXT}><bdi>Instagram</bdi></a></nav></header>
-<main>
+<header class="top"><div class="w"><a class="logo" href="{home}">{LOGO}</a><form class="se" action="{home}" role="search"><input type="search" name="q" id="q" placeholder="{U['search']}" aria-label="{U['search']}" autocomplete="off"></form>
+<nav><a href="{root}comparer.html">{bi(U['nav_cmp'])}</a><a href="{root}boutiques.html">{bi(U['nav_shops'])}</a><a href="{root}pros.html">{bi(U['nav_pros_s'])}</a><a href="{root}fake.html">{bi(U['nav_fake'])}</a></nav></div></header>
+<div class="tabs"><div class="w"><a href="{home}"{' aria-current="page"' if h else ''}><bdi>Souris</bdi></a>{SOON}</div></div>
+<main class="w">
 {body}
 </main>
-<footer><div class="in"><a class="logo" href="{home}">{LOGO}</a><p>{bi(U['follow'])}</p>
+<footer><div class="w"><div><a class="logo" href="{home}">{LOGO}</a><p>{bi(U['follow'])}</p></div>
 <ul><li><a href="{IG}" {EXT}>Instagram</a></li><li><a href="{e(YT)}" {EXT}>YouTube</a></li><li><a href="{DISCORD}" {EXT}>Discord</a></li></ul>
-<ul><li><a href="{root}pros.html">{bi(U['nav_pros'])}</a></li><li><a href="{root}fake.html">{bi(U['nav_fake'])}</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li></ul></div></footer>
+<ul><li><a href="{root}comparer.html">{bi(U['cmp_h1'])}</a></li><li><a href="{root}boutiques.html">{bi(U['nav_shops'])}</a></li><li><a href="{root}pros.html">{bi(U['nav_pros'])}</a></li><li><a href="{root}fake.html">{bi(U['nav_fake'])}</a></li><li><a href="{root}confidentialite.html">Confidentialité</a></li></ul></div></footer>
 {data}<script src="{root}assets/app.js?v={VER}" defer></script>
 {beacon}
 </body>
@@ -218,44 +245,57 @@ def js(x):
 
 
 # ---------- home ----------
-def row(k, root="", small=None, extra="", href=None):
-    vv = f'<span class="vv">{bi(V[k])}</span>' if small is None and k in V else ""
-    return (f'<li{extra}><a href="{href or f"{root}souris/{k}.html"}">{pic(k, root)}<span><b dir="ltr">{e(nm(P[k]["name"]))}</b>'
-            f'<small>{bi(small or kind(k))}</small></span>{vv}<strong dir="ltr">{num(price(k))} DH</strong></a></li>')
+def card(k, i=9, root="", small=None, tag=True):
+    em = f'<em>{t(U["tier"], b=num(TIER[k]))}</em>' if tag and k in TIER else ""
+    use = " ".join(u for u in ("FPS", "MMO") if u in P[k].get("uses", []))
+    return (f'<li data-k="{k}" data-p="{price(k)}" data-w="{int(bool(P[k].get("wireless")))}" data-b="{e(brand(k))}" data-u="{use}" data-h="{" ".join(hands(k))}" data-n="{e(P[k]["name"].lower())}">'
+            f'<a href="{root}souris/{k}.html">{em}{pic(k, root, eager=i < 4)}<b dir="ltr">{e(nm(P[k]["name"]))}</b><small>{bi(small or kind(k))}</small>'
+            f'<span class="pr"><strong dir="ltr">{num(price(k))} DH</strong><small>{bi(nshops(len(P[k]["on"])))}</small></span></a></li>')
 
 
-def answer(b):
+def feature(b):
+    """The big first card once a budget is chosen."""
     k = PICK[b]
-    o = best(k)
-    up = next((x for x in sorted(PICK) if x > b), None)
-    gap = price(PICK[up]) - b if up else 0
-    more = (f'<button type="button" data-up="{up}">{t(U["more_money"], b=num(gap), n=nm(P[PICK[up]]["name"]))}</button>'
-            if up and 0 < gap <= 130 else "")
-    li = light(b)
+    o, li = best(k), light(b)
     alt = (f'<p class="alt">{bi(li["t"])} <a href="souris/{li["k"]}.html"><bdi>{e(nm(P[li["k"]]["name"]))}</bdi></a> ب <bdi>{num(price(li["k"]))}&nbsp;DH</bdi></p>'
            if li else "")
-    return (f'<figure>{pic(k, small=False, eager=b == 400)}</figure><div><h2>{t(U["ans"], b=num(b))}</h2><h3 dir="ltr">{e(nm(P[k]["name"]))}</h3>'
-            f'<p class="sign" dir="ltr"><b>{num(o["price"])}</b> DH</p><p class="v">{bi(V[k])}</p>'
-            f'<a class="go" {shop_link(o, k)}><span>{t(U["cta"], s=o["shop"])}</span></a><p class="ck">{t(U["day"], d=dm(seen(o)))}</p>{alt}'
-            f'<p class="sub"><a href="souris/{k}.html">{bi(U["all_shops"])}</a>{more}</p></div>')
+    return (f'<a class="fp" href="souris/{k}.html">{pic(k, small=False)}</a><div><em>{t(U["ans"], b=num(b))}</em><h2 dir="ltr"><a href="souris/{k}.html">{e(nm(P[k]["name"]))}</a></h2>'
+            f'<p class="big" dir="ltr">{num(o["price"])} DH</p><p class="v">{bi(V[k])}</p>{alt}'
+            f'<p class="act"><a class="go" {shop_link(o, k)}><span>{t(U["cta"], s=o["shop"])}</span></a><a class="all" href="souris/{k}.html">{bi(U["all_shops"])}</a></p></div>')
 
 
-START = 400 if 400 in PICK else sorted(PICK)[0]
-rows = "".join(row(k, extra=f' data-p="{price(k)}" data-f="{" ".join((["w"] if P[k].get("wireless") else []) + [u for u in ("FPS", "MMO") if u in P[k].get("uses", [])])}"'
-                   + (' data-t' if k in TIER else ' hidden')) for k in KEYS)
-btn = "".join(f'<button type="button" data-b="{b}" aria-pressed="{"true" if b == START else "false"}"><b>{num(b)}</b></button>' for b in sorted(PICK))
-flt = "".join(f'<button type="button" data-f="{a}" aria-pressed="{"false" if a else "true"}">{bi(n)}</button>'
-              for a, n in (("", U["f_all"]), ("w", U["f_wl"]), ("FPS", "FPS"), ("MMO", "MMO")))
-home_data = {"a": {str(b): answer(b) for b in PICK}, "t": {"stop": bi(U["stop"]), "sub": bi(U["list_sub"]),
-             "all": t(U["show_all"], n=len(KEYS)), "less": bi(U["show_less"])}}
-page("index.html", "Setup Motafar: أحسن souris gaming ف المغرب لكل budget",
-     f"ختار le budget ديالك ب الدرهم وشوف أحسن souris gaming ومنين تشريها ف المغرب. {len(KEYS)} souris، من {num(price(KEYS[0]))} DH، والثمن كيتشيكا كل نهار.",
-     f"""<section class="hero"><div class="in"><div class="say"><h1>{bi(U['h1'][0])}<br>{bi(U['h1'][1])}</h1><p>{bi(U['sub'])}</p><div class="bud" role="group" aria-label="le budget">{btn}</div></div><div class="me">{LOGO}</div></div></section>
-<section class="ans" id="ans" aria-live="polite"><div class="in">{answer(START)}</div></section>
-<section class="list" id="list"><div class="in"><div class="lh"><div><h2>{bi(U['list_h'])}</h2><p id="ls">{bi(U['list_sub'])}</p></div><div class="flt" role="group" aria-label="filtre">{flt}</div></div>
-<ol class="rows">{rows}</ol><button type="button" class="more">{t(U['show_all'], n=len(KEYS))}</button></div></section>
-<section class="note"><div class="in"><h2>{bi(U['why_h'])}</h2><p>{t(U['why_p'], n=d['stores_checked'])}</p></div></section>
-<script type="application/json" id="data">{js(home_data)}</script>""", h=True,
+BR = sorted({brand(k) for k in KEYS}, key=lambda b: (-sum(brand(k) == b for k in KEYS), b))
+WL = (("", U["f_all"]), ("1", U["f_wl"]), ("0", U["f_wd"]))
+HS = (("", U["f_all"]), ("s", U["h_s"]), ("m", U["h_m"]), ("l", U["h_l"]))
+US = (("", U["f_all"]), ("FPS", "FPS"), ("MMO", "MMO"))
+
+
+def group(name, attr, items, cls=""):
+    return (f'<div class="g{cls}" role="group" aria-label="{e(name)}"><h2>{bi(name)}</h2>'
+            + "".join(f'<button type="button" data-{attr}="{e(a)}" aria-pressed="{"false" if a else "true"}">{bi(n)}</button>' for a, n in items) + "</div>")
+
+
+def sel(name, attr, items):
+    return f'<select data-s="{attr}" aria-label="{e(name)}">' + "".join(f'<option value="{e(a)}">{e(n if a else name)}</option>' for a, n in items) + "</select>"
+
+
+ALL = U["f_all"]
+side = (group(U["h1"][1], "max", [("", ALL)] + [(str(b), f"{num(b)} DH") for b in sorted(PICK)], " bu") + group(U["g_hand"], "h", HS) + f'<p class="ck">{bi(U["h_how"])}</p>'
+        + group(U["g_wl"], "w", WL)
+        + group(U["g_use"], "u", US) + group(U["g_br"], "b", [("", ALL)] + [(b, b) for b in BR]))
+chips = "".join(f'<button type="button" data-max="{b or ""}" aria-pressed="{"false" if b else "true"}">{f"<bdi>{num(b)}</bdi>" if b else ALL}</button>' for b in [0] + sorted(PICK))
+page("index.html", "Setup Motafar: أرخص أثمنة les souris gaming ف المغرب",
+     f"قارن أثمنة les souris gaming ف المغرب ب الدرهم وشوف أحسن وحدة ف كل budget. {len(KEYS)} souris، من {num(price(KEYS[0]))} DH، والثمن كيتشيكا كل نهار.",
+     f"""<div class="cols"><aside>{side}</aside><div>
+<div class="chips" role="group" aria-label="{e(U['g_bud'])}"><b>{bi(U['h1'][1])}</b>{chips}</div>
+<div class="sels">{sel(U['g_hand_s'], "h", HS)}{sel(U['g_wl'], "w", WL)}{sel(U['g_br'], "b", [("", ALL)] + [(b, b) for b in BR])}</div>
+<div class="hd"><h1>{bi(U['home_h1'])}</h1><p id="n" aria-live="polite">{t(U['count'], n=len(KEYS))}</p><p id="hw" class="ck" hidden>{bi(U['h_how'])}</p></div>
+<ul class="grid" id="list">{"".join(card(k, i) for i, k in enumerate(KEYS))}</ul>
+<div class="none" hidden><p>{bi(U['none'])}</p><button type="button" class="reset">{bi(U['reset'])}</button></div>
+</div></div>
+<section class="trio"><h2>{bi(U['before'])}</h2><ul>{"".join(f'<li><a href="{u}"><b>{bi(a)}</b><small>{bi(b)}</small></a></li>' for u, a, b in (("comparer.html", U['cmp_h1'], U['b_cmp']), ("boutiques.html", G['shops_h1'], U['b_shops']), ("fake.html", G['fake_h1'], U['b_fake']), ("pros.html", G['pros_h1'], U['b_pros'])))}</ul></section>
+<section class="note"><h2>{bi(U['why_h'])}</h2><p>{t(U['why_p'], n=d['stores_checked'])}</p></section>
+<script type="application/json" id="data">{js({"f": {str(b): feature(b) for b in PICK}, "p": {str(b): k for b, k in PICK.items()}, "n": bi(U["count"]), "n1": bi(U["count1"])})}</script>""", h=True,
      ld={"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
          {"@type": "ListItem", "position": i + 1, "url": f"{SITE}souris/{PICK[b]}.html", "name": P[PICK[b]]["name"]} for i, b in enumerate(sorted(PICK))]})
 
@@ -269,7 +309,7 @@ def hours(s):
 NB = re.compile(r"\b(USB-C|Gen-\d)\b")     # never break a line at these hyphens
 
 
-def specs(k):
+def spec_rows(k):
     p = P[k]
     w, bat, hz, rgb, sh = (p.get(x) or "" for x in ("weight", "battery", "hz", "rgb", "shape"))
     r = [("Capteur", p.get("sensor")), ("DPI", num(p["dpi"]) if p.get("dpi") else "")]
@@ -287,15 +327,24 @@ def specs(k):
     else:
         r.append(("Connexion", "بالخيط"))
     r.append(("RGB", "لا" if rgb == "La" else "لون واحد" if rgb.startswith("Vert") else "ف dock" if "dock" in rgb else "كاين" if rgb else ""))
-    return "".join(f'<div><dt>{bi(a)}</dt><dd>{f"<bdi dir=ltr>{e(b)}</bdi>" if "×" in str(b) else NB.sub(r"<span class=nb>\1</span>", bi(b))}</dd></div>' for a, b in r if b and b != "—")
+    r = [(a, b.replace(" mm", " mm").replace("× ", "× ") if a == "القياس" else b) for a, b in r]
+    r.insert(5, ("اليد", "، ".join(U["h1" + h] for h in hands(k))))
+    return [(a, f"<bdi dir=ltr>{e(b)}</bdi>" if "×" in str(b) else NB.sub(r"<span class=nb>\1</span>", bi(b))) for a, b in r if b and b != "—"]
+
+
+def specs(k):
+    return "".join(f"<div><dt>{bi(a)}</dt><dd>{b}</dd></div>" for a, b in spec_rows(k))
 
 
 def shop_row(o, k):
+    i = SHOPS.get(o["shop"], {})
     sub = [] if seen(o) == d["checked"] else [t(U["other"], d=dm(seen(o)))]
-    if SHOPS.get(o["shop"], {}).get("cod"):
+    if i.get("cod"):
         sub.append(bi(U["cod"]))
+    elif i.get("c"):
+        sub.append(bi(G["stores"] + " " + "، ".join(i["c"])))
     return (f'<li><a {shop_link(o, k)}><span><b dir="ltr">{e(o["shop"])}</b>' + (f'<small>{"، ".join(sub)}</small>' if sub else "")
-            + f'</span><strong dir="ltr">{num(o["price"])} DH</strong></a></li>')
+            + f'</span><strong dir="ltr">{num(o["price"])} DH</strong><i>{bi(U["see"])}</i></a></li>')
 
 
 def compare(k, j):
@@ -307,27 +356,30 @@ def compare(k, j):
 def alts(k):
     L = [j for j in T["alts"].get(k, []) if j in KEYS]
     near = sorted((j for j in KEYS if j != k and j not in L), key=lambda j: (not set(P[j].get("uses", [])) & set(P[k].get("uses", [])), abs(price(j) - price(k))))
-    return sorted((L + near)[:2], key=price)
+    return sorted((L + near)[:4], key=price)
 
 
 for k in KEYS:
     p, o, L = P[k], best(k), P[k]["on"]
-    rest = len(L) - 4
+    lo, hi = min(x["price"] for x in L), max(x["price"] for x in L)
+    rest = len(L) - 6
     label = U["one_shop"] if rest == 1 else U["two_shops"] if rest == 2 else (U["more_shops"] if rest <= 10 else U["more_shops_big"]).format(n=rest)
-    more = f'<details><summary><span>{bi(label)}</span></summary><ul class="sh">{"".join(shop_row(x, k) for x in L[4:])}</ul></details>' if rest > 0 else ""
+    more = f'<details><summary><span>{bi(label)}</span></summary><ul class="sh">{"".join(shop_row(x, k) for x in L[6:])}</ul></details>' if rest > 0 else ""
+    span = nshops(len(L)) + ("، " + U["span"].format(a=num(lo), b=num(hi)) if hi > lo else "")
+    em = f'<em>{t(U["tier"], b=num(TIER[k]))}</em>' if k in TIER else ""
     page(f"souris/{k}.html", f"{p['name']}: الثمن ف المغرب، من {num(o['price'])} DH | Setup Motafar",
          f"{p['name']} كاينة ب {num(o['price'])} DH عند {o['shop']}. {V[k]}",
-         f"""<section class="p1"><div class="in"><figure>{pic(k, "../", small=False, eager=True)}</figure>
-<div class="buy"><h1 dir="ltr">{e(nm(p['name']))}</h1><p class="sign" dir="ltr"><b>{num(o['price'])}</b> DH</p><a class="go" {shop_link(o, k)}><span>{t(U['cta'], s=o['shop'])}</span></a><p class="ck">{t(U['day'], d=dm(seen(o)))}</p></div></div></section>
-<section class="say2"><div class="in"><h2>{bi(U['verdict_h'])}</h2><p class="v">{bi(V[k])}</p></div></section>
-<section class="shops"><div class="in"><h2>{bi(U['shops_h'])}</h2><p class="ck">{t(U['days'], d=dm(d['checked']))}</p><ul class="sh">{"".join(shop_row(x, k) for x in L[:4])}</ul>{more}
-<p class="fk"><a href="../fake.html?m={k}">{bi(U['fake'])}</a></p>
-<details class="sp"><summary><span>{bi(U['specs'])}</span></summary><dl>{specs(k)}</dl></details></div></section>
-<section class="cmp"><div class="in"><h2>{bi(U['compare_h'])}</h2><ul class="rows">{"".join(row(j, "../", compare(k, j), href=f"{j}.html") for j in alts(k))}</ul></div></section>""",
+         f"""<p class="back"><a href="../">{bi(U['nav_all'])}</a></p>
+<section class="box prod"><figure>{pic(k, "../", small=False, eager=True)}</figure><div class="pi">{em}<h1 dir="ltr">{e(nm(p['name']))}</h1><p class="k">{bi(kind(k))}</p><p class="big" dir="ltr">{num(o['price'])} DH</p></div>
+<div class="pv"><h2>{bi(U['verdict_h'])}</h2><p class="v">{bi(V[k])}</p><p class="act"><a class="go" {shop_link(o, k)}><span>{t(U['cta'], s=o['shop'])}</span></a></p><p class="ck">{t(U['day'], d=dm(seen(o)))}</p></div></section>
+<div class="two"><section class="box offers"><div class="bh"><h2>{bi(U['shops_h'])}</h2><p>{bi(span)}</p></div><ul class="sh">{"".join(shop_row(x, k) for x in L[:6])}</ul>{more}
+<p class="fk"><a href="../fake.html?m={k}">{bi(U['fake'])}</a></p></section>
+<section class="box spec"><h2>{bi(U['specs'])}</h2><dl>{specs(k)}</dl></section></div>
+<section class="cmp"><div class="ch"><h2>{bi(U['compare_h'])}</h2><a href="../comparer.html?a={k}">{bi(U['cmp_btn'])}</a></div><ul class="grid g4">{"".join(card(j, root="../", small=compare(k, j)) for j in alts(k))}</ul></section>""",
          root="../", ld={"@context": "https://schema.org", "@type": "Product", "name": p["name"], "description": V[k], "image": f"{SITE}assets/img/{k}.webp",
-                         "brand": {"@type": "Brand", "name": p.get("brand", "")},
-                         "offers": {"@type": "AggregateOffer", "priceCurrency": "MAD", "lowPrice": min(x["price"] for x in L),
-                                    "highPrice": max(x["price"] for x in L), "offerCount": len(L), "availability": "https://schema.org/InStock"}})
+                         "brand": {"@type": "Brand", "name": brand(k)},
+                         "offers": {"@type": "AggregateOffer", "priceCurrency": "MAD", "lowPrice": lo,
+                                    "highPrice": hi, "offerCount": len(L), "availability": "https://schema.org/InStock"}})
 for f in (ROOT / "souris").glob("*.html"):         # a mouse that sold out everywhere sends its visitors home
     if f.stem not in KEYS:
         f.write_text(f'<!DOCTYPE html><html lang="ary" dir="rtl"><meta charset="utf-8"><title>Setup Motafar</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../"><p><a href="../">{bi(G["nf_a"])}</a></p></html>', encoding="utf-8")
@@ -360,19 +412,36 @@ shops = "".join(f'<li data-city="{e(" ".join(sorted({NEAR.get(c, c) for c in SHO
                 for n in sorted(cnt, key=lambda n: (-cnt[n], n)))
 page("boutiques.html", "المحلات ديال les souris gaming ف المغرب: la livraison و le paiement | Setup Motafar",
      f"{len(cnt)} محل ف المغرب عندهم souris gaming ف stock: فين كاينين، كيفاش كتخلص، وشحال la livraison.",
-     f"""<section class="ph"><div class="in"><h1>{bi(G['shops_h1'])}</h1><p>{t(G['shops_p'], n=len(cnt))}</p></div></section>
-<section class="shops"><div class="in"><p class="fld"><label for="city">{bi(G['city'])}</label><select id="city"><option value="">{bi(G['city_all'])}</option>{opts}</select></p>
-<ul class="sh sl">{shops}</ul><p class="none" hidden>{bi(G['none_city'])}</p><p class="ck">{bi(G['shops_note'])}</p></div></section>""")
+     f"""<div class="ph"><h1>{bi(G['shops_h1'])}</h1><p>{t(G['shops_p'], n=len(cnt))}</p></div>
+<section><p class="fld box"><label for="city">{bi(G['city'])}</label><select id="city"><option value="">{bi(G['city_all'])}</option>{opts}</select></p>
+<ul class="sl">{shops}</ul><p class="none" hidden>{bi(G['none_city'])}</p><p class="ck">{bi(G['shops_note'])}</p></section>""")
+
+# ---------- two mice side by side ----------
+def cmp_data(k):
+    p, o = P[k], best(k)
+    hz = re.match(r"(?:Jusqu'à )?(\d+)", p.get("hz") or "")
+    h = re.search(r"~(\d+) h", p.get("battery") or "")
+    return {"n": nm(p["name"]), "p": o["price"], "s": o["shop"], "u": out(o).replace("&amp;", "&"), "c": bi(nshops(len(p["on"]))), "v": bi(V[k]),
+            "g": grams(k), "h": int(hz[1]) if hz else 0, "b": int(h[1]) if h else 0, "r": dict(spec_rows(k))}
+
+
+opt = "".join(f'<option value="{k}">{e(P[k]["name"])}</option>' for k in sorted(KEYS, key=lambda k: P[k]["name"]))
+ORDER = ["الوزن", "القياس", "اليد", "الشكل", "Boutons", "Capteur", "DPI", "Polling rate", "Connexion", "Batterie", "RGB"]
+page("comparer.html", "قارن بين جوج souris gaming: الثمن، الوزن و القياس | Setup Motafar", "ختار جوج souris gaming وشوف الفرق بيناتهم: الثمن ف المغرب، الوزن، القياس، le capteur و la batterie.",
+     f"""<div class="ph"><h1>{bi(U['cmp_h1'])}</h1><p>{bi(U['cmp_p'])}</p></div>
+<section class="box vs"><div class="vp"><select id="ca" dir="ltr" aria-label="{e(U['cmp_1'])}">{opt}</select><select id="cb" dir="ltr" aria-label="{e(U['cmp_2'])}">{opt}</select></div>
+<div id="vs" aria-live="polite"></div></section>
+<script type="application/json" id="cdata">{js({"m": {k: cmp_data(k) for k in KEYS}, "o": [[a, bi(a)] for a in ORDER], "d": [x for x in ("g305", "g309") if x in KEYS] + KEYS[:2], "t": {x: bi(U[x]).replace("} DH", "} DH") for x in ("c_price", "c_shops", "cta", "c_cheap", "c_light", "c_both", "c_same", "c_none", "verdict_h", "c_page")}})}</script>""")
 
 # ---------- fake or original ----------
 pc = {k: [price(k), best(k)["shop"]] for k in KEYS}
 mice = "".join(f'<option value="{k}">{e(P[k]["name"])}</option>' for k in sorted(KEYS, key=lambda k: P[k]["name"]))
 page("fake.html", "كيفاش تعرف souris gaming أصلية ولا مزورة ف المغرب | Setup Motafar",
      "شنو تشوف قبل ما تشري souris gaming من Marketplace ولا Instagram، وواش الثمن اللي عطاوك مزيان.",
-     f"""<section class="ph"><div class="in"><h1>{bi(G['fake_h1'])}</h1><p>{bi(G['fake_p'])}</p></div></section>
-<section class="tool"><div class="in"><h2>{bi(G['pc_h'])}</h2><div class="flds"><p class="fld"><label for="pm">{bi(G['pc_m'])}</label><select id="pm" dir="ltr">{mice}</select></p>
-<p class="fld"><label for="pp">{bi(G['pc_p'])}</label><input id="pp" type="number" inputmode="numeric" min="1" dir="ltr"></p></div><p class="res" id="pr" aria-live="polite" hidden></p></div></section>
-<section class="read"><div class="in">{"".join(f"<h2>{bi(a)}</h2><p>{bi(b)}</p>" for a, b in G['fk'])}<p class="end"><a href="boutiques.html">{bi(U['nav_shops'])}</a> <a href="./#list">{bi(U['nav_all'])}</a></p></div></section>
+     f"""<div class="ph"><h1>{bi(G['fake_h1'])}</h1><p>{bi(G['fake_p'])}</p></div>
+<section class="tool box"><h2>{bi(G['pc_h'])}</h2><div class="flds"><p class="fld"><label for="pm">{bi(G['pc_m'])}</label><select id="pm" dir="ltr">{mice}</select></p>
+<p class="fld"><label for="pp">{bi(G['pc_p'])}</label><input id="pp" type="number" inputmode="numeric" min="1" dir="ltr"></p></div><p class="res" id="pr" aria-live="polite" hidden></p></section>
+<section class="read">{"".join(f'<div class="box"><h2>{bi(a)}</h2><p>{bi(b)}</p></div>' for a, b in G['fk'])}</section>
 <script type="application/json" id="pdata">{js({"m": pc, "low": bi(G["pc_low"]), "ok": bi(G["pc_ok"]), "high": bi(G["pc_high"])})}</script>""")
 
 # ---------- what the pros use (prosettings.net, read on 19 Dec 2026) ----------
@@ -395,22 +464,23 @@ def pro_row(n, pct, k, near):
     return (f'<li class="no"><a href="souris/{j}.html">' if j else '<li class="no"><div>') + f'<span><b dir="ltr">{e(nm(n))}</b><small>{use}</small>{alt}</span>' + ("</a></li>" if j else "</div></li>")
 
 
-pros = "".join(f'<div><h2><bdi>{g}</bdi></h2><p class="ck"><a href="{src}" {EXT}>{t(G["pros_src"], n=n)}</a></p><ol class="rows">{"".join(pro_row(*r) for r in L)}</ol></div>' for g, n, src, L in PRO)
+pros = "".join(f'<div class="box"><h2><bdi>{g}</bdi></h2><p class="ck"><a href="{src}" {EXT}>{t(G["pros_src"], n=n)}</a></p><ol class="rows">{"".join(pro_row(*r) for r in L)}</ol></div>' for g, n, src, L in PRO)
 page("pros.html", "شنو كيستعملو les pros ف Valorant و CS2: la souris و les settings | Setup Motafar",
      "les souris اللي كثر عند les pros ف Valorant و CS2، شحال كيسواو ف المغرب، و les settings ديالهم.",
-     f"""<section class="ph"><div class="in"><h1>{bi(G['pros_h1'])}</h1><p>{bi(G['pros_p'])}</p></div></section>
-<section class="pros"><div class="in">{pros}</div></section>
-<section class="tool"><div class="in"><h2>{bi(G['edpi_h'])}</h2><div class="flds"><p class="fld"><label for="eg">{bi(G['edpi_g'])}</label><select id="eg" dir="ltr"><option value="v">Valorant</option><option value="c">CS2</option></select></p>
-<p class="fld"><label for="ed"><bdi>DPI</bdi></label><input id="ed" type="number" inputmode="numeric" value="800" min="100" dir="ltr"></p><p class="fld"><label for="es"><bdi>la sensibilité</bdi></label><input id="es" type="text" inputmode="decimal" value="0,35" dir="ltr"></p></div><p class="res" id="er" aria-live="polite"></p></div></section>
-<section class="read"><div class="in"><h2>{bi(G['set_h'])}</h2><p>{bi(G['set_v'])}</p><p>{bi(G['set_c'])}</p><p class="ck">{bi(G['pros_note'])}</p></div></section>
+     f"""<div class="ph"><h1>{bi(G['pros_h1'])}</h1><p>{bi(G['pros_p'])}</p></div>
+<section class="pros">{pros}</section>
+<div class="two e"><section class="tool box"><h2>{bi(G['edpi_h'])}</h2><div class="flds"><p class="fld"><label for="eg">{bi(G['edpi_g'])}</label><select id="eg" dir="ltr"><option value="v">Valorant</option><option value="c">CS2</option></select></p>
+<p class="fld"><label for="ed"><bdi>DPI</bdi></label><input id="ed" type="number" inputmode="numeric" value="800" min="100" dir="ltr"></p><p class="fld"><label for="es"><bdi>la sensibilité</bdi></label><input id="es" type="text" inputmode="decimal" value="0,35" dir="ltr"></p></div><p class="res" id="er" aria-live="polite"></p></section>
+<section class="box txt"><h2>{bi(G['set_h'])}</h2><p>{bi(G['set_v'])}</p><p>{bi(G['set_c'])}</p><p class="ck">{bi(G['pros_note'])}</p></section></div>
 <script type="application/json" id="edata">{js({"lo": bi(G["edpi_lo"]), "hi": bi(G["edpi_hi"]), "ok": bi(G["edpi_ok"])})}</script>""")
 
 # ---------- small pages ----------
-page("confidentialite.html", "Confidentialité | Setup Motafar", "", f"""<section class="ph"><div class="in"><h1><bdi>{G['priv_h1']}</bdi></h1></div></section>
-<section class="read"><div class="in">{"".join(f"<p>{bi(x)}</p>" for x in G['priv'])}</div></section>""", noindex=True)
-page("404.html", "Setup Motafar", "", f"""<section class="ph nf"><div class="in"><h1>{bi(G['nf_h1'])}</h1><a class="go" href="/"><span>{bi(G['nf_a'])}</span></a></div></section>""", root="/", noindex=True)
-page("stats.html", "Stats | Setup Motafar", "", """<section class="ph"><div class="in"><h1><bdi>Stats</bdi></h1></div></section>
-<section class="tool"><div class="in"><form id="sf"><p class="fld"><label for="sk"><bdi>Stats key</bdi></label><input id="sk" type="password" dir="ltr"></p><button class="go"><span>شوف</span></button></form><div id="so"></div></div></section>""", noindex=True)
+page("confidentialite.html", "Confidentialité | Setup Motafar", "", f"""<div class="ph"><h1><bdi>{G['priv_h1']}</bdi></h1></div>
+<section class="box txt">{"".join(f"<p>{bi(x)}</p>" for x in G['priv'])}</section>""", noindex=True)
+page("404.html", "Setup Motafar", "", f"""<div class="ph"><h1>{bi(G['nf_h1'])}</h1><p><a class="go" href="/"><span>{bi(G['nf_a'])}</span></a></p></div>
+<ul class="grid g4">{"".join(card(PICK[b], root="/") for b in sorted(PICK)[1:5])}</ul>""", root="/", noindex=True)
+page("stats.html", "Stats | Setup Motafar", "", """<div class="ph"><h1><bdi>Stats</bdi></h1></div>
+<section class="tool box"><form id="sf"><p class="fld"><label for="sk"><bdi>Stats key</bdi></label><input id="sk" type="password" dir="ltr"></p><button class="go"><span>شوف</span></button></form><div id="so"></div></section>""", noindex=True)
 
 for f in ("site.css", "site.js", "fonts/Inter-Bold.woff", "fonts/Inter-Medium.woff", "fonts/Inter-Regular.woff", "fonts/Inter-SemiBold.woff", "fonts/InterDisplay-BlackItalic.woff"):
     (ROOT / "assets" / f).unlink(missing_ok=True)     # files of the previous design
@@ -422,12 +492,12 @@ for f in ("claviers", "casques", "tapis", "ecrans", "setup"):
     for x in (ROOT / f).glob("*.html") if (ROOT / f).is_dir() else ():
         x.write_text(STUB.format(u="../"), encoding="utf-8")
 
-urls = ["", "boutiques.html", "fake.html", "pros.html"] + [f"souris/{k}.html" for k in KEYS]
+urls = ["", "comparer.html", "boutiques.html", "fake.html", "pros.html"] + [f"souris/{k}.html" for k in KEYS]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d['checked']}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 (ROOT / "manifest.webmanifest").write_text(json.dumps({
-    "name": "Setup Motafar", "short_name": "Setup Motafar", "lang": "ary", "dir": "rtl", "description": "أحسن souris gaming ف المغرب لكل budget",
-    "start_url": "./?r=app", "scope": "./", "display": "standalone", "background_color": "#ffd90a", "theme_color": "#ffd90a",
+    "name": "Setup Motafar", "short_name": "Setup Motafar", "lang": "ary", "dir": "rtl", "description": "أرخص أثمنة les souris gaming ف المغرب",
+    "start_url": "./?r=app", "scope": "./", "display": "standalone", "background_color": "#ffd90a", "theme_color": "#161512",
     "icons": [{"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
               {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
               {"src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
