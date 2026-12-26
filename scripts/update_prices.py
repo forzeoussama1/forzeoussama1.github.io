@@ -84,6 +84,10 @@ def read_offer(page):
     stock = None
     if av:
         stock = True if ("instock" in av or "limitedavailability" in av) else (False if ("outofstock" in av or "soldout" in av) else None)
+    # bestmark.ma keeps "InStock" in its hidden data when the page itself says "Rupture / fin de vie"
+    shown = re.search(r'bm-availability-card__status"[^>]*>\s*([^<]+)', page)
+    if shown:
+        stock = "rupture" not in shown.group(1).lower()
     if stock is None:
         if re.search(r'class="[^"]*nl-stock-text[^"]*"[^>]*>\s*EN STOCK', page):
             stock = True

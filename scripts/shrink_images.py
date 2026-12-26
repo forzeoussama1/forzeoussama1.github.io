@@ -10,8 +10,8 @@ for f in sorted(IMG.iterdir()):
         continue
     small = IMG / f"{f.stem}-s.webp"
     big = IMG / f"{f.stem}.webp"
-    if small.exists() and big.exists() and small.stat().st_mtime >= f.stat().st_mtime and f == big:
-        continue
+    if f == big and small.exists() and max(Image.open(f).size) <= 640:
+        continue                                 # already done: never compress a photo twice
     im = Image.open(f)
     im = im.convert("RGBA") if im.mode in ("P", "LA", "RGBA") else im.convert("RGB")
     for path, size in ((big, 640), (small, 320)):
