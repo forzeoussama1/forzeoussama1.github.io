@@ -3,12 +3,12 @@
  "short_name": "Setup Motafar",
  "lang": "ary",
  "dir": "rtl",
- "description": "أحسن souris gaming ف المغرب لكل budget",
+ "description": "أرخص أثمنة les souris gaming ف المغرب",
  "start_url": "./?r=app",
  "scope": "./",
  "display": "standalone",
  "background_color": "#ffd90a",
- "theme_color": "#ffd90a",
+ "theme_color": "#161512",
  "icons": [
   {
    "src": "assets/icon-192.png",
