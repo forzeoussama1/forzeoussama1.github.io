@@ -31,7 +31,7 @@
      "domain": "ultrapc.ma",
      "price": 129,
      "url": "https://www.ultrapc.ma/souris/10213-msi-forge-gm100.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -117,7 +117,7 @@
      "domain": "ultrapc.ma",
      "price": 199,
      "url": "https://www.ultrapc.ma/souris/4358-logitech-g102-lightsync-rgb-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "SetupGame",
@@ -131,7 +131,7 @@
      "domain": "nextlevelpc.ma",
      "price": 199,
      "url": "https://nextlevelpc.ma/souris-gamer/96988-logitech-g102-lightsync-rgb-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -363,14 +363,14 @@
      "domain": "ultrapc.ma",
      "price": 639,
      "url": "https://www.ultrapc.ma/souris/9292-razer-viper-v3-hyperspeed-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "NextLevel PC",
      "domain": "nextlevelpc.ma",
      "price": 639,
      "url": "https://nextlevelpc.ma/souris-gamer/93938-razer-viper-v3-hyperspeed-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -580,26 +580,18 @@
      "checked": "2026-12-27"
     },
     {
-     "shop": "GamingLab",
-     "domain": "gaminglab.ma",
-     "price": 1440,
-     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/",
-     "checked": "2026-12-27",
-     "oos": true
-    },
-    {
      "shop": "UltraPC",
      "domain": "ultrapc.ma",
      "price": 1449,
      "url": "https://www.ultrapc.ma/souris/8831-logitech-g-wireless-gaming-pro-x-superlight-2-black.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "NextLevel PC",
      "domain": "nextlevelpc.ma",
      "price": 1449,
      "url": "https://nextlevelpc.ma/souris-gamer/91573-logitech-g-pro-x-superlight-2-lightspeed-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -621,6 +613,14 @@
      "price": 1449,
      "url": "https://agagaming.ma/products/logitech-g-pro-x-superlight-2-lightspeed-blanc",
      "checked": "2026-12-26"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 1440,
+     "url": "https://gaminglab.ma/produit/logitech-g-wireless-gaming-pro-x-superlight-2/",
+     "checked": "2026-12-27",
+     "oos": true
     }
    ],
    "stores_in_stock": 17,
@@ -673,7 +673,7 @@
      "domain": "ultrapc.ma",
      "price": 1699,
      "url": "https://www.ultrapc.ma/souris/11077-razer-deathadder-v4-pro-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "SetupGame",
@@ -687,7 +687,7 @@
      "domain": "nextlevelpc.ma",
      "price": 1699,
      "url": "https://nextlevelpc.ma/souris-gamer/95719-razer-deathadder-v4-pro-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -1359,14 +1359,6 @@
    "img": "https://www.ultrapc.ma/49731-large_default/attack-shark-r1-red.jpg",
    "offers": [
     {
-     "shop": "GamingLab",
-     "domain": "gaminglab.ma",
-     "price": 279,
-     "url": "https://gaminglab.ma/produit/attack-shark-r1-wired-2-4g-bt5-2-connections-white/",
-     "checked": "2026-12-27",
-     "oos": true
-    },
-    {
      "shop": "PCStore",
      "domain": "pcstore.ma",
      "price": 289,
@@ -1378,7 +1370,7 @@
      "domain": "ultrapc.ma",
      "price": 299,
      "url": "https://www.ultrapc.ma/souris/9798-attack-shark-r1-red.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -1407,6 +1399,14 @@
      "price": 299,
      "url": "https://idergame.ma/produit/attack-shark-r1-souris-de-jeu-sans-fil/",
      "checked": "2026-12-27"
+    },
+    {
+     "shop": "GamingLab",
+     "domain": "gaminglab.ma",
+     "price": 279,
+     "url": "https://gaminglab.ma/produit/attack-shark-r1-wired-2-4g-bt5-2-connections-white/",
+     "checked": "2026-12-27",
+     "oos": true
     }
    ],
    "stores_in_stock": 7,
@@ -1460,7 +1460,7 @@
      "domain": "ultrapc.ma",
      "price": 399,
      "url": "https://www.ultrapc.ma/souris/3566-logitech-g305-lightspeed-wireless-gaming-noir.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "SetupGame",
@@ -1474,7 +1474,7 @@
      "domain": "nextlevelpc.ma",
      "price": 399,
      "url": "https://nextlevelpc.ma/souris/4642-logitech-g305-wireless-black.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Africa Gaming",
@@ -1526,14 +1526,6 @@
      "checked": "2026-12-27"
     },
     {
-     "shop": "MaxPC",
-     "domain": "maxpc.ma",
-     "price": 399,
-     "url": "https://maxpc.ma/index.php/product/logitech-g305-lightspeed-wireless-gaming-mouse-black/",
-     "oos": true,
-     "miss": 13
-    },
-    {
      "shop": "Osaka Gaming",
      "domain": "osaka.ma",
      "price": 399,
@@ -1574,6 +1566,14 @@
      "price": 449,
      "url": "https://myordi.ma/product/logitech-g305-lightspeed-wireless-souris-gaming/",
      "checked": "2026-12-27"
+    },
+    {
+     "shop": "MaxPC",
+     "domain": "maxpc.ma",
+     "price": 399,
+     "url": "https://maxpc.ma/index.php/product/logitech-g305-lightspeed-wireless-gaming-mouse-black/",
+     "oos": true,
+     "miss": 13
     }
    ],
    "stores_in_stock": 17,
@@ -1626,7 +1626,7 @@
      "domain": "ultrapc.ma",
      "price": 449,
      "url": "https://www.ultrapc.ma/souris/2262-logitech-g502-hero-rgb.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "SetupGame",
@@ -1640,7 +1640,7 @@
      "domain": "nextlevelpc.ma",
      "price": 449,
      "url": "https://nextlevelpc.ma/souris/7504-logitech-g502-hero.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
@@ -1713,6 +1713,20 @@
      "checked": "2026-12-27"
     },
     {
+     "shop": "ProGear",
+     "domain": "progear.ma",
+     "price": 499,
+     "url": "https://progear.ma/produit/logitech-g502-hero-rgb/",
+     "checked": "2026-12-27"
+    },
+    {
+     "shop": "Myordi",
+     "domain": "myordi.ma",
+     "price": 500,
+     "url": "https://myordi.ma/product/logitech-g502-hero-souris-de-gaming-910-005471/",
+     "checked": "2026-12-27"
+    },
+    {
      "shop": "MaxPC",
      "domain": "maxpc.ma",
      "price": 490,
@@ -1727,20 +1741,6 @@
      "url": "https://gaminglab.ma/produit/logitech-g502-hero/",
      "checked": "2026-12-27",
      "oos": true
-    },
-    {
-     "shop": "ProGear",
-     "domain": "progear.ma",
-     "price": 499,
-     "url": "https://progear.ma/produit/logitech-g502-hero-rgb/",
-     "checked": "2026-12-27"
-    },
-    {
-     "shop": "Myordi",
-     "domain": "myordi.ma",
-     "price": 500,
-     "url": "https://myordi.ma/product/logitech-g502-hero-souris-de-gaming-910-005471/",
-     "checked": "2026-12-27"
     }
    ],
    "stores_in_stock": 17,
@@ -1887,7 +1887,7 @@
      "domain": "ultrapc.ma",
      "price": 1199,
      "url": "https://www.ultrapc.ma/souris/8591-razer-deathadder-v3-hyperspeed.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "SetupGame",
@@ -1901,7 +1901,7 @@
      "domain": "nextlevelpc.ma",
      "price": 1199,
      "url": "https://nextlevelpc.ma/souris/88751-razer-deathadder-v3-hyperspeed.html",
-     "checked": "2026-12-26"
+     "checked": "2026-12-27"
     },
     {
      "shop": "Techspace",
