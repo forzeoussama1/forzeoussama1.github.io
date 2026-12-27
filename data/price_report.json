@@ -1,14 +1,20 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "applied": [],
- "out_of_stock": [],
+ "out_of_stock": [
+  {
+   "product": "g502xplus",
+   "name": "Logitech G502 X Plus",
+   "shop": "Espace Gamers"
+  }
+ ],
  "back_in_stock": [],
  "not_applied": [],
  "unreadable": [
   {
-   "product": "aerox5",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
+   "product": "basv3",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
   },
   {
    "product": "basv3",
@@ -19,16 +25,6 @@
    "product": "basv3",
    "shop": "Asus Store",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "basv3",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "basv3pro",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "basv3pro",
@@ -51,19 +47,9 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "basx",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "cobra",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "cobra",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "cobrapro",
@@ -76,19 +62,9 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "cobrapro",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "dae",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "dae",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "dav2x",
@@ -109,11 +85,6 @@
    "product": "dav3",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "dav3",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "dav3hs",
@@ -123,21 +94,6 @@
   {
    "product": "dav3hs",
    "shop": "NextLevel PC",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "dav3hs",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "dav3pro",
-   "shop": "ProGear",
    "why": "HTTPError 403"
   },
   {
@@ -177,18 +133,13 @@
   },
   {
    "product": "g305",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
+   "shop": "PCPortable",
+   "why": "HTTPError 429"
   },
   {
    "product": "g309",
    "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "g309",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "g309",
@@ -216,11 +167,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "g502h",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "g502ls",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
@@ -229,11 +175,6 @@
    "product": "g502x",
    "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "g502x",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "g502x",
@@ -257,13 +198,8 @@
   },
   {
    "product": "g502xplus",
-   "shop": "AgaGaming",
+   "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "g502xplus",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "gm100",
@@ -279,11 +215,6 @@
    "product": "gm300",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "gm300",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "gm51",
@@ -306,39 +237,14 @@
    "why": "no product data on page"
   },
   {
-   "product": "gpro2",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "harpoon",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "hxcore",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "hxcore",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
   {
    "product": "hxsurge",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "hxsurge",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "katar",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "nagav2",
@@ -351,14 +257,19 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "orochi",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
    "product": "r1",
    "shop": "UltraPC",
    "why": "HTTPError 403"
+  },
+  {
+   "product": "r5ultra",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "sl1",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
   },
   {
    "product": "sl2",
@@ -373,11 +284,6 @@
   {
    "product": "sl2dex",
    "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "Asus Store",
    "why": "HTTPError 429"
   },
   {
@@ -396,16 +302,6 @@
    "why": "no product data on page"
   },
   {
-   "product": "sl2dex",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
-  },
-  {
-   "product": "v3prose",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
    "product": "viper",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -417,6 +313,11 @@
   },
   {
    "product": "x11",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "x11",
    "shop": "Asus Store",
    "why": "HTTPError 429"
   },
@@ -424,11 +325,6 @@
    "product": "x2ss",
    "shop": "Techspace",
    "why": "HTTPError 429"
-  },
-  {
-   "product": "x2ss",
-   "shop": "ProGear",
-   "why": "HTTPError 403"
   },
   {
    "product": "x3",
@@ -442,5 +338,5 @@
   }
  ],
  "checked": 277,
- "read": 190
+ "read": 212
 }
