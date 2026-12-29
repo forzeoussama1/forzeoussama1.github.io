@@ -479,8 +479,11 @@ page("confidentialite.html", "Confidentialité | Setup Motafar", "", f"""<div cl
 <section class="box txt">{"".join(f"<p>{bi(x)}</p>" for x in G['priv'])}</section>""", noindex=True)
 page("404.html", "Setup Motafar", "", f"""<div class="ph"><h1>{bi(G['nf_h1'])}</h1><p><a class="go" href="/"><span>{bi(G['nf_a'])}</span></a></p></div>
 <ul class="grid g4">{"".join(card(PICK[b], root="/") for b in sorted(PICK)[1:5])}</ul>""", root="/", noindex=True)
-page("stats.html", "Stats | Setup Motafar", "", """<div class="ph"><h1><bdi>Stats</bdi></h1></div>
-<section class="tool box"><form id="sf"><p class="fld"><label for="sk"><bdi>Stats key</bdi></label><input id="sk" type="password" dir="ltr"></p><button class="go"><span>شوف</span></button></form><div id="so"></div></section>""", noindex=True)
+page("stats.html", "les stats ديالي | Setup Motafar", "", f"""<div class="ph"><h1>{bi("les stats ديالي")}</h1><p>{bi("هاد الصفحة كتبان غير ليك نتا.")}</p></div>
+<section class="box lock"><form id="sf"><p>{bi("دخل la clé ديالك مرة وحدة. من بعد، الصفحة غادي تحل بوحدها ف هاد l'appareil.")}</p>
+<input type="text" name="username" value="Setup Motafar" autocomplete="username" hidden><p class="fld"><label for="sk">{bi("la clé")}</label><input id="sk" name="password" type="password" dir="ltr" autocomplete="current-password" required></p><button class="go"><span>دخل</span></button></form><p id="se" role="alert"></p></section>
+<div id="so" hidden></div>
+<script type="application/json" id="names">{js({k: nm(p["name"]) for k, p in P.items()})}</script>""", noindex=True)
 
 for f in ("site.css", "site.js", "fonts/Inter-Bold.woff", "fonts/Inter-Medium.woff", "fonts/Inter-Regular.woff", "fonts/Inter-SemiBold.woff", "fonts/InterDisplay-BlackItalic.woff"):
     (ROOT / "assets" / f).unlink(missing_ok=True)     # files of the previous design
