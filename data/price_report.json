@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "applied": [],
  "out_of_stock": [],
  "back_in_stock": [],
@@ -11,6 +11,11 @@
    "why": "HTTPError 429"
   },
   {
+   "product": "basv3",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "basv3pro",
    "shop": "Techspace",
    "why": "HTTPError 429"
@@ -31,8 +36,8 @@
    "why": "no product data on page"
   },
   {
-   "product": "basx",
-   "shop": "AgaGaming",
+   "product": "cobra",
+   "shop": "SetupGame",
    "why": "HTTPError 429"
   },
   {
@@ -43,11 +48,6 @@
   {
    "product": "cobrapro",
    "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "cobrapro",
-   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -81,6 +81,11 @@
    "why": "HTTPError 403"
   },
   {
+   "product": "dav3pro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "dav4p",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -114,6 +119,11 @@
    "product": "g305",
    "shop": "MaxPC",
    "why": "no product data on page"
+  },
+  {
+   "product": "g309",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "g309",
@@ -142,6 +152,11 @@
   },
   {
    "product": "g502x",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "g502x",
    "shop": "MaxPC",
    "why": "no product data on page"
   },
@@ -159,11 +174,6 @@
    "product": "g502xplus",
    "shop": "MaxPC",
    "why": "no product data on page"
-  },
-  {
-   "product": "g502xplus",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
   },
   {
    "product": "gm100",
@@ -217,12 +227,17 @@
   },
   {
    "product": "nagav2",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "nagav2",
    "shop": "Asus Store",
    "why": "HTTPError 429"
   },
   {
    "product": "orochi",
-   "shop": "Asus Store",
+   "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
@@ -246,6 +261,21 @@
    "why": "HTTPError 429"
   },
   {
+   "product": "r5ultra",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "r5ultra",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "sl1",
+   "shop": "Maydan",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "sl2",
    "shop": "UltraPC",
    "why": "HTTPError 403"
@@ -258,11 +288,6 @@
   {
    "product": "sl2dex",
    "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "sl2dex",
-   "shop": "Maydan",
    "why": "HTTPError 429"
   },
   {
@@ -286,6 +311,16 @@
    "why": "HTTPError 429"
   },
   {
+   "product": "x11",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "x2ss",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
    "product": "x3",
    "shop": "Asus Store",
    "why": "HTTPError 429"
@@ -306,6 +341,6 @@
    "why": "HTTPError 429"
   }
  ],
- "checked": 280,
- "read": 220
+ "checked": 278,
+ "read": 211
 }
