@@ -1,10 +1,24 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "applied": [
+  {
+   "product": "basv3pro",
+   "name": "Razer Basilisk V3 Pro",
+   "shop": "SetupGame",
+   "from": 1299,
+   "to": 1399
+  },
+  {
+   "product": "basx",
+   "name": "Razer Basilisk V3 X HyperSpeed",
+   "shop": "MaxPC",
+   "from": 790,
+   "to": 799
+  },
   {
    "product": "cobra",
    "name": "Razer Cobra",
-   "shop": "SetupGame",
+   "shop": "Espace Gamers",
    "from": 439,
    "to": 499
   },
@@ -12,82 +26,65 @@
    "product": "cobra",
    "name": "Razer Cobra",
    "shop": "MaxPC",
-   "from": 490,
-   "to": 439
+   "from": 439,
+   "to": 499
   },
   {
    "product": "cobrapro",
    "name": "Razer Cobra Pro",
    "shop": "SetupGame",
-   "from": 1399,
-   "to": 1499
+   "from": 1499,
+   "to": 1399
+  },
+  {
+   "product": "dae",
+   "name": "Razer DeathAdder Essential",
+   "shop": "SetupGame",
+   "from": 249,
+   "to": 299
   },
   {
    "product": "dae",
    "name": "Razer DeathAdder Essential",
    "shop": "MaxPC",
-   "from": 299,
-   "to": 249
-  },
-  {
-   "product": "g309",
-   "name": "Logitech G309 Lightspeed",
-   "shop": "SetupGame",
-   "from": 449,
-   "to": 599
-  },
-  {
-   "product": "g502x",
-   "name": "Logitech G502 X",
-   "shop": "SetupGame",
-   "from": 499,
-   "to": 569
-  }
- ],
- "out_of_stock": [
-  {
-   "product": "g502xplus",
-   "name": "Logitech G502 X Plus",
-   "shop": "Bestmark"
-  }
- ],
- "back_in_stock": [
-  {
-   "product": "basx",
-   "name": "Razer Basilisk V3 X HyperSpeed",
-   "shop": "MaxPC"
-  },
-  {
-   "product": "cobra",
-   "name": "Razer Cobra",
-   "shop": "MaxPC"
-  },
-  {
-   "product": "dae",
-   "name": "Razer DeathAdder Essential",
-   "shop": "MaxPC"
+   "from": 249,
+   "to": 299
   },
   {
    "product": "dav3",
    "name": "Razer DeathAdder V3",
-   "shop": "MaxPC"
-  },
-  {
-   "product": "g305",
-   "name": "Logitech G305 Lightspeed",
-   "shop": "MaxPC"
+   "shop": "MaxPC",
+   "from": 799,
+   "to": 899
   },
   {
    "product": "g502h",
    "name": "Logitech G502 Hero",
-   "shop": "MaxPC"
+   "shop": "MaxPC",
+   "from": 490,
+   "to": 449
   },
   {
-   "product": "gm300",
-   "name": "MSI Forge GM300",
-   "shop": "MaxPC"
+   "product": "x2ss",
+   "name": "Logitech G Pro X2 Superstrike",
+   "shop": "SetupGame",
+   "from": 1899,
+   "to": 2099
   }
  ],
+ "out_of_stock": [
+  {
+   "product": "g102",
+   "name": "Logitech G102 Lightsync",
+   "shop": "CasaConfig"
+  },
+  {
+   "product": "g305",
+   "name": "Logitech G305 Lightspeed",
+   "shop": "CasaConfig"
+  }
+ ],
+ "back_in_stock": [],
  "not_applied": [
   {
    "product": "dav2x",
@@ -95,18 +92,21 @@
    "shop": "SetupGame",
    "site_price": 499,
    "shop_price": 829
-  },
-  {
-   "product": "dav3pro",
-   "name": "Razer DeathAdder V3 Pro",
-   "shop": "SetupGame",
-   "site_price": 1249,
-   "shop_price": 1799
   }
  ],
  "unreadable": [
   {
    "product": "basv3",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv3",
+   "shop": "AgaGaming",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "basv335k",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
@@ -126,33 +126,28 @@
    "why": "HTTPError 429"
   },
   {
-   "product": "basx",
+   "product": "cobra",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "cobrapro",
    "shop": "Techspace",
    "why": "HTTPError 429"
   },
   {
-   "product": "basx",
+   "product": "cobrapro",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
-   "product": "cobrapro",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "cobrapro",
+   "product": "dae",
    "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
    "product": "dav2x",
    "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "dav3",
-   "shop": "SetupGame",
    "why": "HTTPError 429"
   },
   {
@@ -171,14 +166,14 @@
    "why": "HTTPError 403"
   },
   {
-   "product": "dav4p",
-   "shop": "UltraPC",
-   "why": "HTTPError 403"
+   "product": "dav3pro",
+   "shop": "SetupGame",
+   "why": "HTTPError 429"
   },
   {
    "product": "dav4p",
-   "shop": "SetupGame",
-   "why": "HTTPError 429"
+   "shop": "UltraPC",
+   "why": "HTTPError 403"
   },
   {
    "product": "dav4p",
@@ -257,21 +252,16 @@
   },
   {
    "product": "gm100",
+   "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "gm100",
    "shop": "MaxPC",
    "why": "HTTPError 404"
   },
   {
    "product": "gm51",
-   "shop": "Techspace",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "gm51",
-   "shop": "Asus Store",
-   "why": "HTTPError 429"
-  },
-  {
-   "product": "gpro2",
    "shop": "Techspace",
    "why": "HTTPError 429"
   },
@@ -283,6 +273,11 @@
   {
    "product": "hxcore",
    "shop": "Asus Store",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "hxcore",
+   "shop": "AgaGaming",
    "why": "HTTPError 429"
   },
   {
@@ -377,6 +372,16 @@
   },
   {
    "product": "x11",
+   "shop": "Techspace",
+   "why": "HTTPError 429"
+  },
+  {
+   "product": "x11",
+   "shop": "AgaGaming",
+   "why": "no product data on page"
+  },
+  {
+   "product": "x11",
    "shop": "Asus Store",
    "why": "HTTPError 429"
   },
@@ -388,7 +393,7 @@
   {
    "product": "x3",
    "shop": "AgaGaming",
-   "why": "HTTPError 429"
+   "why": "no product data on page"
   },
   {
    "product": "x6",
@@ -401,6 +406,6 @@
    "why": "HTTPError 429"
   }
  ],
- "checked": 277,
- "read": 218
+ "checked": 278,
+ "read": 216
 }
